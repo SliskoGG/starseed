@@ -1,54 +1,61 @@
-# STARSEED · Peti ciklus
+# STARSEED | Game overview
 
-## Start here
+**Single-player narrative tactical roguelite · Science fiction · Earth, 2087**
 
-You are working on two related things: a playable browser expedition called *Peti ciklus* and a new English opening for the wider STARSEED story. They share a world but **do not yet share a script, cast list or build**. If asked to change one, do not silently migrate the other.
+Commander Bogdan Voss earns his living moving freight between settlements on a dying Earth. Mira needs an armed pilot to take her and an elderly guide to two buried machines. She can pay in fuel. Before long, Bogdan has to decide how much confidence to put in a man who can find water in the desert and seems to remember the last time the desert was a sea.
 
-**The pitch.** A veteran freight pilot on a dying Earth agrees to transport two strangers to ancient sites. The player budgets the journey in fuel, hull and trust. The passengers know more about the cargo than the pilot does. As evidence accumulates, the real decision shifts from whether he can deliver it to whether he should.
+The player commands the expedition. Choose where to fly, whom to risk on the ground, when to fight, what to salvage and which explanation of the past to believe. The ship is home between missions. The people who live there remember what the player did.
 
-### Read by task
+## What distinguishes it
 
-- **Plan a feature or tune combat:** [Design and player decisions](DESIGN.md). Check the implemented rules before borrowing a mechanic from the longer treatment.
-- **Build a route, ruin or discovery:** [Exploration brief](EXPLORATION.md). Includes an example encounter, its consequences and what to test.
-- **Write a chapter or ending:** [Story and reveal gates](STORY.md). Spoilers. Check which facts the player, pilot and passengers know at that point.
-- **Write dialogue or direct a performance:** [Character bible](CHARACTERS.md). Spoilers. Use character knowledge and motives, not exposition from the design notes.
-- **Edit the game or reproduce a bug:** [Development](DEVELOPMENT.md). Includes runtime ownership, persistence and regression paths.
-- **Edit or review the cinematic:** [Opening production guide](OPENING.md). Includes the separate local build, visual continuity, sound and review protocol.
+The strategic map is Earth. The most important discoveries are under familiar places. The crew have incompatible reasons to finish the journey. A machine that could restore a watershed may be part of a system capable of destroying a civilization. The question driving the campaign is whether humanity can choose its future if someone has already designed its choices.
 
-### Which source wins?
+The design draws on **Crying Suns** for the rhythm of command, expedition and discovery, and **FTL** for the cost of committing to a route. It pairs tactical decisions with an intimate story about a pilot and an investigator discovering how their lives have been arranged.
 
-1. Follow the latest explicit creative decision for the requested artifact. Record changes here and in the affected chapter. A rejected draft is not precedent.
-2. For current game behavior, verify the checked-out scripts. The playable demo is the reference for saves, economy, combat and existing endings.
-3. For campaign intent, use the story and character documents, synthesized from the full storyline and GDD. The current opening is the reference for the negotiation, not proof that its locations are playable.
-4. Treat gameplay ideas and proposed examples as experiments. Do not turn them into promises or retroactively describe them as shipped.
+## What the player does
 
-### Decisions still needed before integration
+1. On the bridge, compare routes against fuel, hull condition, crew readiness and the next objective. Talk to a passenger or inspect a lead before committing.
+2. Choose a destination. An easier flight may forfeit the chance to investigate a signal or help a settlement.
+3. Resolve the encounter through negotiation, investigation, an away team or tactical combat. Bring back a cost as well as a result.
+4. Repair, refit and interpret the evidence. A later conversation or a changed destination gives earlier choices consequences.
+5. Push toward the next artifact. Across attempts the player learns how the world works; within an attempt they live with the decisions of this crew.
 
-- **Continuity:** decide how the two Egyptian stops lead into, or replace, the demo's four regions. Do not present two names for the first destination in the same run.
-- **Player agency:** decide which parts of the original reset are inevitable and which the player can change. Preserve the demo's reachable choices until that is decided.
-- **Economy:** the fuel drums and depot key motivate the contract. No conversion to inventory units has been approved. Avoid granting both a scripted reward and the existing start kit by accident.
-- **Localization:** the English opening and the demo's existing language are separate deliverables. Choose subtitle, voice and fallback policy before wiring the opening into New Game. Continue should not replay recruitment.
+## Library
 
-## Design direction
+**Product and experience**
 
-STARSEED is a science-fiction game about exploration, tactical combat and managing scarce resources. The broader design calls for procedural variation and roguelite risk and reward. These are design goals, not a checklist of features already in the browser demo.
+- [Creative direction](DIRECTION.md) — audience, promise, reference games, look, sound and criteria for cutting features.
+- [Game design](DESIGN.md) — systems, player decisions, progression, failure and balancing.
+- [Exploration](EXPLORATION.md) — map, missions, discovery, risk and returns.
+- [World and factions](WORLD.md) — life on Earth, five constituencies, competing interests and how news travels.
+- [English names](NAMES.md) — geography, mission titles, refits and naming conventions.
 
-Give players reasons to weigh the cost of pressing on against what they might discover. Let them piece together connections between ancient myths and the world they explore. Leave room for questions before offering explanations.
+**Narrative** · internal spoilers
 
-## Opening and dialogue
+- [Campaign](STORY.md) — world history, cause and effect, revelations and ending.
+- [Characters](CHARACTERS.md) — lives, private motives, relationships and changes over the journey.
+- [Opening treatment](TREATMENT.md) — the experience from first image through the first playable mission.
+- [Spoken script](SCRIPT.md) — exact lines of the recorded English preview, separate from new scene proposals.
 
-Mira hires Bogdan to investigate two ancient sites.
+**Production**
 
-Bogdan is stoic. He accepts solitude. What he questions is the quality of the life he leads, not whether he can bear being alone. Keep his observations concrete and his dialogue spare. Avoid the boots and bowls imagery.
+- [Engineering](DEVELOPMENT.md) — browser implementation, save data, change constraints and regression tests.
+- [Cinematic production](OPENING.md) — local player, voice build, art assets and review checks.
+- [Source notes](SOURCES.md) — provenance, reference material and limits of the evidence.
 
-The old man remains unnamed. Use a descriptive speaker label and never give him a name in dialogue.
+## Decision boundaries
 
-## Browser demo
+**Established:** STARSEED, Bogdan Voss, Mira, the Earth setting, the expedition premise and the hidden history. The identity of the guide is a campaign revelation. The setting's speculative genetics and archaeology are fiction.
 
-The repository root is the demo root. Serve the directory containing `index.html` over local HTTP and open `/` to preview it.
+**Design target:** the bridge, route commitments, tactical battles, ground expeditions and recurring personal conversations. A feature described in the design is not necessarily playable. For a behavior report, inspect the running version.
 
-- `index.html` loads `world.js`, `sound.js`, `battle.js`, `signal.js` and `game.js` in that order. Preserve the order when testing script changes.
-- `style.css`, `voyage.css` and `mobile.css` load in sequence. Check later stylesheets for overrides when a layout change appears only on some screens.
-- `img/` and `fonts/` hold local assets. Keep their paths relative to the demo root.
+**Working proposals:** new English encounter titles, individual incidents added to flesh out biographies, exact economy values and the playable handoff in the treatment. Validate these by playing a short expedition before expanding content volume.
 
-A local preview shows the files in the directory being served. It can differ from GitHub’s `main` branch. To reproduce the published source, serve a clean checkout of the relevant commit. Refreshing a local preview does not publish changes, and a GitHub commit does not update a separate local copy.
+**Prototype boundary:** existing display names and plot variants are not a naming or continuity source. The browser prototype, standalone cinematic and written campaign are separate artifacts. Do not infer that the campaign has multiple canonical endings because the prototype offers several.
+
+## Decisions to prove in a vertical slice
+
+- Can a player explain the tradeoff between the three refits before launching, then point to a moment where the choice mattered?
+- Does someone who loses the first encounter have a meaningful recovery decision? What carries between attempts without making the mystery incoherent?
+- Does a player who skips optional lore still understand the immediate objective? Does someone who reads it gain a new interpretation rather than a longer recap?
+- Can a player distinguish what they changed for the crew from what the campaign fixes about Earth's fate? Resolve this before committing to the finale's branching budget.

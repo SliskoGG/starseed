@@ -1,101 +1,99 @@
-# STARSEED — character direction (full spoilers)
+# STARSEED — Characters
 
-Use with [STORY.md](STORY.md) for chronology, the opening ledger and reveal gates. **Bogdan Voss is stoic. Mira hires him. The old man remains unnamed.** Historical names below are writer references, not permission to identify the guide in dialogue, captions, portraits, logs, objectives or achievements. Example lines are writing tests, not new events or recorded dialogue.
+*Clothing, meals, private habits and small incidents of daily life are newly imagined. The final chapters of these lives follow the path where both agree to the reset. If either refuses, their lives diverge before activation.*
 
-## Commander Bogdan Voss — 58, pilot and viewpoint
+## Bogdan Voss
 
-**What shaped him.** A decorated commander in the Eastern European territorial wars, he lost his unit in a pointless campaign. His final order outlived headquarters. The opening does not establish that the headquarters strike killed his unit; keep those memories distinct. The design describes freelance protection work for civilians. At the start he flies freight, medicine north and scrap back. The escort is a credible extension of that work. “Commander” is how Mira reaches him, not evidence of an active chain of command.
+On the morning he takes Mira’s job, Bogdan wastes fuel for the first time in years. He sits on an overturned crate with his coffee between his knees and lets the port engine run. For six weeks there’s been a little hitch in the sound, just where a man listening for it would catch his breath. Today he can breathe straight through.
 
-**What he wants.** He can maintain a machine, price a trip and keep himself alive. He is less sure what the time he buys is for. Living alone suits him. He can take genuine pleasure in a clean-running engine and still question the quality of his life. His curiosity returns before Mira enters. She gives him a destination, not a cure for loneliness.
+At fifty-eight he still wears the heavy blue trousers issued to flight crews in the territorial wars. The map pocket opens across the thigh where he can get a hand in sitting down. He’s had three pairs copied from the last good pair. The tailor offered to take an inch off the waist and Bogdan declined. He has every intention of getting that inch back.
 
-**How to write him.**
+In better times he could eat a whole pan of potatoes fried with onions, turning the lot out onto a plate so the brown crust came up in one piece. These days he buys a sack on the northern run when the crop comes in. He knows which strips will take medicine in exchange and which ones need the medicine anyway. On those runs he makes up the weight coming home in scrap.
 
-- First-person narration in the opening. Put an observable fact before the feeling. Let the audience infer the loss from the height at which he could see the basement. A dry conclusion can replace a paragraph of anger.
-- In conversation, ask for the missing part of a plan. He notices the cost of the return leg, who has watched the hangar, who will handle radio. He can say a complete sentence. Don't reduce every reply to a grunt or military slogan.
-- Make decency visible in allocation of time, space, fuel and risk. Make trust visible in which decision he lets someone else make. His invitation to the adjacent seat is already a relationship beat.
-- Use pauses after concrete news. Keep the delivery level; a changed order or a question left unanswered can carry grief. Avoid sentimental inventories of an empty home, boots and bowls imagery, swagger, constant sarcasm or speeches about losing faith.
+He earned decorations commanding men in Eastern Europe. He lost his unit in a campaign whose purpose he couldn’t have explained to their families. Of all the orders he gave, the ones he remembers best are the small inconveniences he imposed on men who had very little time left. He once made a crew unload a truck in the rain because he wanted the inventory done before dark.
 
-**Arc.** Survival by habit → a job worth taking → confidence in a partner → a future he would mind losing → responsibility beyond his own return. His high concentration of resistance markers makes him skeptical of propaganda, not immune to persuasion, fear or manipulation. At the late reveal he should investigate the guide's authority as rigorously as he investigated fuel. Accepting responsibility is different from resuming obedience.
+The last order he received was to hold his position. Three days later he flew over headquarters. From twelve thousand feet he could see the basement.
 
-**Useful contrast:** Instead of “I've been alone so long I've forgotten how to live,” try “I had enough fuel for another week. I hadn't made plans for Monday.” Instead of announcing devotion, let him ask Mira, “Which frequency do you want me on?” and follow her lead.
+By 2087 he lives alone and likes it. He can leave an engine in pieces on the kitchen table and eat standing up for a week. What troubles him comes after the work is finished, when he’s done the sums and knows to the hour how much longer he can keep this up. Some nights the figure seems very large. That morning on the crate, listening to the motor, he finds himself thinking about where he’d like to go.
 
-## Mira — 31, cultural preservationist and co-protagonist
+Mira catches him in the mood to travel. She also catches him asking a question he usually reserves for the privacy of his own hangar. What gets them home? She’s already hidden a third drum under the windsock at the south airstrip. He finishes his cold coffee and gives her the seat beside him and the radio.
 
-**What shaped her.** Former university researcher of pre-war Slavic cultures and languages. She lost family in ethnic conflict. Preserving knowledge is a way of keeping relationships, practices and possibilities alive after communities have been broken apart. She has a settlement to answer to. Don't invent a surname, academic title, surviving relative or military rank.
+For the first few weeks he keeps reaching across to adjust the gain. One day she moves his hand back to the throttle without breaking off her conversation. He laughs so hard she has to cover the microphone. Much later, when he tries to remember when he first wanted her to stay, that’s the afternoon he comes back to.
 
-**What she knows at recruitment.** She needs a pilot capable of passing checkpoints. She has a route, two complementary objects, payment and a return cache. The guide's water prediction worked for her community. She believes the artifacts can help a dying world. She does **not** begin the long campaign knowing she is helping end it. The older demo's confession belongs to that story only.
+He’s been hired before to get civilians through dangerous country. He’s always had the considerable comfort of a last stop where they took their things and went on without him. By the time he learns what the old man wants from them, he’s begun to imagine a place where he and Mira might unload together.
 
-**How to write her.**
+His inherited resistance to authority has served him well enough against men with flags. The old man gets past him with something far more persuasive: a future Bogdan wants badly. Faced with the cost of the reversal, he goes back over their route, counting the places where somebody answered the radio. He elects to go on. Afterwards, among the survivors, he takes responsibility for finding out who can still answer. He knows how long an order can keep a man waiting for help.
 
-- Let her conduct the negotiation. She introduces the guide, supplies evidence and hands over a key so Bogdan can verify her offer. She anticipated his strongest objection. Hope and logistical competence coexist.
-- Give her a researcher's distinction between what she saw, what someone told her and what she thinks it means. She can correct a translation or revise a hypothesis aloud. Let her be wrong about implications without making her careless about evidence.
-- On radio she can obtain information, weigh testimony and make calls that alter the route. When a ruin matters, have her identify who used it and what would be lost by stripping it. Don't make her the button that delivers a lore paragraph.
-- Let warmth come through in a remembered detail about another person. Under pressure she can become very precise. She need not soothe every disagreement or explain Bogdan to himself.
+## Mira
 
-**Arc.** She initially seeks a usable past. As the cost of restoration becomes clear she must decide what deserves carrying forward and what must be made anew. The guide exploited both her good evidence and her concern for others. Give her time to re-evaluate his claims and confront him directly. Her complementary resistance markers are a reason he selected her, not the measure of her value.
+Mira can tell which end of a village a woman grew up in by the word she uses for the heel of a loaf. She used to be rather pleased with this trick until an old woman led her the length of a muddy street to meet a sister who used the other word. For years afterwards the two recordings sat side by side at the beginning of her university lectures.
 
-**Example:** “I saw the water come up. I didn't see how he found it.” Later, after the truth: “I gave them my word we'd bring something back. Did you know that when you picked me?” The second question belongs after selection is established.
+At thirty-one she’s a former researcher in prewar Slavic languages and customs. She lost her family in ethnic fighting. For a while afterwards she couldn’t bear to hear strangers singing songs she knew from home. She’d sit through an entire wedding recording with the sound down, watching people hand plates across the dancers. Eventually she turned the volume up to settle an argument about what went into the little folded pastries served at the end. Sour cherries, as it happened. She’d been wrong.
 
-## Old man — guide, engineer, instigator
+She wears a faded red overshirt with a square of finer cotton sewn inside the hem for cleaning lenses. On wash days she empties the pockets onto a saucer and generally finds enough sunflower seeds for breakfast. She likes them burnt at the edges. At the settlement she spends the cool hour before supper shelling them on the low wall by the well, where people come to exchange news and occasionally to get water.
 
-**Public presentation.** Speaker label: `Old man` in English; use the equivalent description in translation. Frail, observant, seemingly harmless. Mira calls him her guide. He notices the repaired left engine and answers a technical question with a memory of forty days of rain. Play both as statements of fact. No grand entrance, sinister laugh, supernatural title or knowing wink.
+She remembers the day the well came in by the sudden weight of the rope. The old man had told them where to dig. She’d been down the hole herself and come up with dirt packed so tight under her nails it hurt to button her shirt. Now a whole settlement drinks there. When he tells her about a copper disc beneath a pyramid at Giza and a stone farther south at Dahshur, she’s prepared to stake something of her own on his judgment.
 
-**Writer-only identity.** The full history identifies him with Enki, Anu's firstborn, an Anunnaki scientist and engineer more than 450,000 years old. He helped create human workers, supported their enhancement, destroyed their first civilization and remained after the withdrawal. He is the last guardian on Earth. This does not establish the extinction of his entire species. Reveal his deeds and nature without giving him a spoken proper name.
+She finds the pilot, watches him fly and puts the depot key in his hand. Two drums, a rifle and ammunition up front. She’s kept the return fuel separate because she’s seen what happens to a settlement when everybody who knows how to get somewhere leaves on the same trip. She means to come back with a way to make more wells.
 
-**His moral blind spot.** He wants humans free of compulsory obedience. He has decided for them what their freedom is worth. He arranged the meeting, concealed the function of the keys and chose the pair for their inheritance. His care is genuine; so is his willingness to sacrifice billions. A true statement about the well can be part of a profound deception. Don't absolve him because he dies or flatten him into someone who enjoys destruction.
+On the radio she’s willing to spend ten minutes hearing about a stranger’s bad teeth. It drives Bogdan half mad until the stranger mentions that the dentist has moved across the river and the ferry is still running. She enjoys the ten minutes quite apart from the ferry. On long flights she starts asking Bogdan about the places he flew before the borders moved. He draws her a street plan from memory, right down to the tram loop. She keeps it folded in her breast pocket long after they’ve flown beyond the edge of the map.
 
-**How to write him.**
+Falling in love with him makes her greedy for ordinary things. She wants to see him in a good shirt. She wants a whole evening to finish an argument without having to write down a bearing. When she discovers that the old man picked them for the way their rare inherited traits fit together, she spends a miserable night trying to remember how often he found reasons to leave them alone.
 
-- Early: answer the narrow question, omit the consequence. Use ordinary words, measured timing and specific sensory memories. He should be useful enough to follow. One unexpectedly accurate observation is stronger than a string of riddles.
-- Journey: let concern for an individual complicate his calculations. He may recognize a mechanism before Mira deciphers it. Don't grant him omniscience, unlimited repairs or the older demo's lightning powers by default.
-- Reckoning: move from passive history to first-person responsibility. Name the action and the people affected. He cannot hide the first destruction behind “we” or blame his brother for everything. Let the others interrupt.
-- End: transfer practical knowledge before the reversal consumes him. His final test is whether he can serve people who might refuse him. Sacrifice is a cost he pays, not an argument that wins consent.
+What she can hardly forgive is how freely she lent him her good name. Every time somebody doubted him she told them about the well. She makes him tell her how much he knew about the deaths to come while he stood beside her watching the first bucket rise.
 
-**Example progression:** Early: “Wait for the second sound.” Late: “I heard them building weapons. I brought the storms.” At commitment: “I can show you how to start it. I can't give you their permission.”
+Mira chooses to finish the journey with Bogdan. She survives the reversal carrying knowledge that could give the two of them enormous power over people desperate for instructions. Her first impulse is the old university one, to get everything down in a single reliable copy. Then she starts passing the pages around. By evening there are corrections in three hands and a long dispute in the margin about where to dig.
 
-## Relationship direction
+## The old man
 
-**Bogdan and Mira.** Both are of Slavic descent in the design. Their names evoke “god-given” and “peace”; keep that resonance in the notes unless a scene earns it. He tests the plan's margins. She tests the meaning of the evidence. Reverse the pattern occasionally: she planned the third drum; he is the one who asks what happens when the pieces fit.
+He travels in a wool coat much too warm for the country, with the lining coming loose under one arm. He keeps a spoon in the gap. At meals he fishes it out, wipes it on his cuff and goes patiently through his soup crushing every bean against the side of the bowl. Mira once offered to have his portion mashed in the kitchen. He likes doing it himself.
 
-Build attraction through repeated voluntary choices: delegation, respect for a correction, taking a watch, remembering a detail, allowing the other to see a cost. The GDD intends a romantic bond between two adults with a substantial age difference. Keep them professional equals with separate reasons to stay. Neither rank, rescue, accumulated trust nor genetic compatibility establishes consent. Give each a decision outside the romance. The revelation that the meeting was engineered should put the authenticity of their choices under pressure.
+He has a fine ear for machinery. Outside Bogdan’s hangar he can pick out the improvement in the left engine. He’s been listening long enough to know the difference, a fact that gives the pilot considerably more trouble than the compliment gives him pleasure.
 
-**Mira and the guide.** Trust starts with a working well, not faith in a legend. What hurts is that she became his credible witness. When the truth breaks, let her ask what he knew when he let her make promises. She can still value the people the well saved.
+Asked what happened the last time the pieces came together, he remembers forty days of rain. He can still hear the change in pitch as the water rose to the undersides of the roofs.
 
-**Bogdan and the guide.** One has seen what remains after an order outlives its issuer. The other has issued judgments that outlived whole societies. Bogdan's strongest objection is practical: who is still alive in the places the guide has written off?
+The Sumerians knew him as Enki. He was already old when they gave him that name. More than 450,000 years ago, the firstborn son of Anu came to Earth to help keep the sky over Nibiru from escaping into space. His father needed metals. The mines needed hands. When the miners rose against them, he and his half-sister Ninhursag made a creature capable of taking their place.
 
-**Three-way scene test, invented:** A damaged transmitter can make one call.
+He wanted the Adamu to think, to know themselves and to have children. He won the family vote. His brother Enlil quietly put obedience into the inheritance they would pass on. For much of his long life the old man took comfort in the secrecy of that act. It gave him a precise place to put the blame.
 
-> Bogdan: “We've got thirty seconds.”
->
-> Mira: “Put me through to the well. They change shifts at six.”
->
-> Old man: “The station to the south is closer.”
->
-> Mira: “I know who's listening at the well.”
+Then came the war, the loss of a brother and the sound of human workshops turning out weapons. In his grief he brought the storms down on the first civilization. Enlil, who had wanted a docile labor force, was appalled at what he’d done. In the later Deluge it was Enlil who got people out alive.
 
-The constraint belongs to the pilot, the decision to Mira, the alternate priority to the guide. No one needs to announce a personality trait.
+When the ships left Earth the old man stayed. He’s watched three civilizations spend themselves. He’s also spent whole afternoons getting a pump to draw for a handful of families who will be dead before the next turn of his home planet around its sun. He remembers which families came back the next morning to learn how to fix it.
 
-## Historical cast — late records only
+He believes the compulsion his brother planted will survive every law humans write against it. In Bogdan and Mira he’s found two complementary strains of resistance. He brings them together, encourages their intimacy and lets them carry the keys from one pyramid installation to another believing they’re gathering the means to heal the world. He knows the network will reverse Earth’s magnetic poles. He expects billions to die.
 
-- **Anu:** king facing atmospheric collapse on Nibiru. Sanctions extraction and later orders departure when critical supplies fail. The succession dispute turns on his household's rules, not scientific merit.
-- **Enki:** firstborn but excluded from succession because his mother was not the official wife. Advocate of intelligence, fertility and consciousness; later perpetrator of the first destruction. Grief explains his fear, not his authority.
-- **Enlil:** second-born, queen's son and lawful heir. Military order and hierarchy matter to him. Opposes intelligent workers, secretly imposes obedience, condemns the first destruction as irrational, later saves selected people from the Deluge. Preserve the reversal. He neither causes the flood nor becomes innocent of the earlier manipulation.
-- **Ninhursag:** Enki's half-sister and scientific collaborator on the original human project. Not a sixth voting brother.
-- **Nergal:** third brother, warrior and tactician. Votes with Enlil against enhancement.
-- **Adad:** unpredictable atmospheric specialist. Initially votes with Enki, changes allegiance after the first destruction. Expertise in storms does not make him the author of that catastrophe.
-- **Ninurta:** youngest, engineer and weapons specialist. Supports enhancement. The history does not reliably identify the brother lost in the war; assign no named death.
-- **Igigi, Adamu, Nephilim:** respectively the exploited miners who revolt, the first human prototypes, and later human–Anunnaki descendants with competing allegiances. They are not interchangeable enemy classes.
+At the control center, with his work laid bare and the possibility that they’ll walk away still open, he has to teach them everything he once intended to manage himself. How to keep the inheritance alive. How scattered communities might share what they need. How to run the machine. For once the two people listening know enough to argue with him.
 
-## Existing demo roles — adaptation boundary
+The energy of the reversal consumes him. He dies trusting their judgment about a world he’ll never see. The people at the well had trusted his about the world they already had.
 
-The older pilot is a placeholder viewpoint, not a second man to add to Bogdan's crew. The demo's guide has a named mythic identity, a clay pot and a progressive memory cost. Do not transplant the name or assume the same powers. Its Mira knows the price at signing. Importing that hesitation unchanged would imply a different betrayal.
+## The household of Anu
 
-The customs officer remembers Mira as a swimmer; the root guardian honors a promise; the archivist bargains with personal memories; Narcissus uses a mirrored contract and an offer of a shared future. These are useful models for opposition with personal leverage. They are not confirmed campaign encounters. When adapting a beat, preserve the pressure it puts on a choice and rebuild its evidence for the current continuity.
+### Anu
 
-## Before handing off a scene
+The king of Nibiru could look up in daylight and see the stars coming through. He sent his sons to secure gold and tantalum for an atmospheric shield and put the future of the royal house in the hands of the younger of his two eldest boys. The queen’s son had the lawful claim. His firstborn had the mind Anu turned to whenever a thing had to be made that had never existed before. He expected both sons to be satisfied with the distinction. When critical supplies failed, he ordered the withdrawal from Earth.
 
-1. Identify continuity and reveal gate. What does each speaker know, suspect, conceal or misread?
-2. Check whether a portrait, combat ability, journal entry or translated label leaks more than the scene.
-3. Give each participant a concrete objective. Remove exposition the listener already knows.
-4. Read Bogdan aloud. Is he questioning the worth of his time rather than complaining about solitude? Can one action replace a declaration?
-5. Check that Mira can change the outcome and the guide can be challenged. Treat inherited resistance as fictional potential, never a ranking of real peoples or a substitute for choice.
+### Enlil
+
+Second to be born and first in line, Enlil grew up having precedence made conspicuous for his benefit. At family meals a servant had to reach past his elder brother to fill his cup. He came to regard a settled order as a kindness to everyone at the table. A soldier could sleep because another soldier would stand his watch. He wanted that certainty from the workers in the mines and, having lost the vote on their intelligence, secured it in secret through their blood. Yet when his elder brother destroyed their cities he saw the madness of it plainly. During the Deluge he used his gift for organization to save the people he selected. Even at his most merciful he kept the list himself.
+
+### Ninhursag
+
+Anu’s daughter worked beside her half-brother on the first human bodies. She knew the Adamu individually by the way they walked. One swung an arm wide to keep his balance; another planted both feet before turning his head. In the language of the mines a worker was ready when he could carry a load. She wanted to see him put it down, straighten up and walk back across the room. The brothers who decided what those bodies would be allowed to become numbered five. She had spent longer with the Adamu than any of them save one.
+
+### Nergal
+
+The third brother was the tactician. He ate with the last watch because that was when men were tired enough to complain in front of him. He’d learned a great deal about the conduct of a war from the grievances of hungry soldiers. The revolt of the Igigi had taught him what an intelligent workforce could do to a distant king whose survival depended on deliveries arriving on time. He voted with Enlil.
+
+### Adad
+
+Adad studied atmospheres. He could spend a banquet watching the skin form on a cooling dish, delighted by the little currents visible in the fat. His brothers found him unreliable. He considered it a point of pride that fresh evidence could change his mind before supper was over. He voted to give humans intelligence. After he saw what his elder brother had done with storms whose workings he understood intimately, he crossed to Enlil’s side.
+
+### Ninurta
+
+The youngest made weapons and had the engineer’s weakness for anyone who could improve on a tool he’d made. He liked to leave a new mechanism on a crowded bench and come back a day later to see what the hands in the shop had done to it. He gave his elder brother the vote that made three for enhancement. In time human hands learned the trade he knew best.
+
+## The people of the mines
+
+The Igigi went underground for more than a hundred thousand years in the service of Nibiru. By the time they revolted, generations of their superiors had grown accustomed to thinking of the steady arrival of ore as a property of the Earth. The stoppage made the miners briefly indispensable. The royal household went to extraordinary lengths to make sure it never happened again.
+
+The Adamu inherited their work. The first of them had been assembled for a purpose; their children were born into it. In time there were children of humans and Anunnaki too, the Nephilim, with kin on either side of a quarrel over who owed service to whom. When the great households went to war, members of the same family carried weapons for opposing sides.

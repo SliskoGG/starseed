@@ -6,15 +6,15 @@ This guide describes the local multi-file demo. The GitHub `main` root tree has 
 
 From the demo root on Windows, run `py -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. Use `python` if the launcher is unavailable. Stop the server with Ctrl+C. No package installation or compilation is required for the multi-file version.
 
-Confirm the network panel shows separate requests for `game.js` and `world.js`. A standalone `Starseed-Peti-ciklus.html` copy is a different artifact. The opening preview and its build script are also separate from the checked GitHub root. Do not assume a dialogue edit in one appears in another. Record the artifact and revision when reporting problems.
+Confirm the network panel shows separate requests for `game.js` and `world.js`. The standalone HTML export and the opening preview are separate artifacts. Do not assume a dialogue edit in one appears in another. Record the artifact and revision when reporting problems.
 
-Keep host and port stable when testing resume: browser storage belongs to an origin. A different port or switching between `localhost` and `127.0.0.1` can look like a lost save. Use a disposable browser profile for destructive tests, especially Kapetan defeat.
+Keep host and port stable when testing resume: browser storage belongs to an origin. A different port or switching between `localhost` and `127.0.0.1` can look like a lost save. Use a disposable browser profile for destructive tests, especially permanent defeat.
 
 ## Code map
 
 `index.html` provides the screen containers and loads classic scripts in dependency order. Preserve `world.js` → `sound.js` → `battle.js` → `signal.js` → `game.js`. Moving a declaration into a module changes its visibility to later scripts.
 
-- `world.js`: authored content and ship definitions. Start here for Vidra, Soko, Zora, regional encounters and story text. Check consumers in `game.js` for behavior that depends on array position rather than a property.
+- `world.js`: authored content and ship definitions. Start here for regional encounters and story text. Check consumers in `game.js` for behavior that depends on array position rather than a property.
 - `sound.js`: audio implementation. `audioOn()` in `game.js` gates startup on preferences; `tuning()` applies music and effects levels. Test after a user gesture before diagnosing silence. Check music mode when leaving a battle or puzzle.
 - `battle.js`: `window.startBattle(field, options, callback)` owns the live tactical field. `fight()` in `game.js` supplies campaign state and handles the outcome. `practice()` is the simulator entry point. Check both callers when changing a combat option.
 - `signal.js`: `window.signalPuzzle` runs the scanner. A tile uses four direction bits; rotation wraps the high bit back to the low bit. Check reciprocal connections and side boundaries when changing path or hint logic. Fixed source and receiver are on opposite rails.
@@ -43,7 +43,7 @@ Randomness is only partly reproducible. `gen()` shuffles encounter indices with 
 ## Change constraints
 
 - **New encounter:** review the whole region's pairing. An odd encounter count places the gate in the same column as the last encounter. Check every layout can reach the intended record before the gate. Reordering authored arrays can change the meaning of saved indices; plan migration before shipping.
-- **New ship:** update art, selection, unlock rules and guide. Vidra's extra repair and Zora's early Perun are index checks in `fight()`, not consequences of their descriptions. Reordering ships also changes old saves.
+- **New ship:** update art, selection, unlock rules and guide. The first hull's extra repair and the third hull's early ability unlock are index checks in `fight()`, not consequences of their descriptions. Reordering ships also changes old saves.
 - **New deck action:** follow `personal()` and `speak()` for deferral versus commitment. `runSignal()` distinguishes abort from a completed loss, destroys the puzzle and restores the campaign screen. Prevent double invocation and test closing or re-entering the action.
 - **New region:** audit the four-record ending checks, chapter art, guardian hints, simulator, equipment ranks, journal, archive and dialogue. Increasing an array length alone is insufficient.
 - **New narrative branch:** store a durable outcome, not a rendered sentence or map position. For proposed callbacks, define the fallback for an older save with no decision. Keep proposed ground combat, crew XP and procedural mission generation out of current-feature documentation.

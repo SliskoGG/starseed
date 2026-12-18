@@ -1,72 +1,74 @@
-# STARSEED · Design and player decisions
+# STARSEED | Game design document
 
-**Scope:** Peti ciklus browser demo. The campaign and ending sections contain spoilers. “Implemented” describes the local source. “Direction” synthesizes the design document and gameplay notes; “experiment” means a suggestion to test, not a commitment.
+STARSEED is a single-player narrative tactical roguelite about commanding an expedition across a dying Earth. Mira hires Bogdan, a veteran commander, to reach two ancient sites. Keeping the ship airborne is the immediate problem. Deciding what to do with the machinery they discover becomes the purpose of the journey.
 
-## Direction: what does command cost?
+## Audience and player promise
 
-Mira hires Bogdan to investigate two ancient sites. Start with the practical question of getting there alive. Let the player discover why the mission matters through the things they choose to recover and the people they decide to help. The larger question is whether a person trained to obey orders can choose a different future for others.
+Strategy players should be able to explain a defeat and try a different plan. Roguelite players should find a familiar destination worth revisiting because the approach, crew and alternatives have changed. For science-fiction readers, the reward is reconstructing a history from physical evidence, contested accounts and conversations with people whose interests differ. Tactical pause gives all three audiences time to think.
 
-The older treatment places the expedition on a dying Earth in 2087. It uses ancient engineering, inherited obedience and recurring civilizational collapse as speculative fiction. Treat myths, tablets and unusual architecture as clues characters may interpret differently, not scientific or historical claims. The older reset story and the playable fifth-cycle finale disagree about cycle numbering and agency. Do not splice the older predetermined ending into the demo or reveal the old man's identity in the opening. Keep him unnamed. Bogdan accepts solitude; his concern is what his life amounts to.
+Three principles govern the game:
 
-The intended audience includes tactical players who want to plan under pressure and readers who want to reconstruct a mystery. Those interests can compete. A player who spends fuel pursuing a record should learn something worth the risk even if they never unlock the final option.
+- **Command has a cost.** The same parts can repair the hull or improve the ship. A diversion to secure evidence can mean passing up fuel.
+- **Discovery changes decisions.** A record should change how the player understands an order, a threat or the final choice. Essential instructions never depend on optional reading.
+- **People remember.** The player sees the consequences of command through crew performance, Mira’s responses and the communities that answer the radio.
 
-## Implemented: one expedition
+## Influences and identity
 
-Choose a ship, initial equipment and difficulty. Cross four regions, taking one station at each fork and confronting a guardian at the exit. Resolve encounters, trade at the shipyard, talk to Mira and recover signals. Victories feed resources back into travel. The archive and profile outlast the expedition; the final choice evaluates this expedition.
+The strongest mechanical reference is *Crying Suns*: a bridge connects branching routes, encounters, expeditions and real-time battles with pause. Deploying complementary units while protecting a command ship makes battle preparation matter. *FTL* informs the pressure of choosing a route with finite supplies. *Freelancer* informs the use of selectable locations rather than walking between services.
 
-### Exploration is a commitment
+STARSEED grounds those decisions in recognizable terrestrial geography. A water channel seen from the air can become evidence inside a pyramid and a subject of disagreement aboard ship. The player commands the journey and takes a position on what the evidence means. Recovering everything does not grant Bogdan the right to decide for everyone else.
 
-The map shuffles authored encounters within a region. It does not generate new mission scripts or a navigable planet. Inspecting a lit destination previews it. Confirming advances one column and closes the alternative, even if the player later withdraws from combat. The next flight to the guardian also costs fuel.
+## Campaign structure
 
-Three questions make a fork meaningful:
+1. **The contract.** Establish scarcity through a practical flight decision. Travel to Giza first, then south to Dahshur. A copper disc and a stone recovered across the two sites fit together. The second site gives the player a reason to reconsider the first.
+2. **The expedition.** Cross distinct regions of Earth. Settlements need help, competing groups want access to the sites, and guardians protect the route onward. Introduce the possibility of recurring collapse through evidence before asking the player to judge it. Mira and the unnamed guide need not agree.
+3. **The decision.** When the crew learns the network's purpose, give them time to compare their evidence with what the guide claims. Let the player continue or refuse. The [campaign](STORY.md) defines the reset path; the scope of the refusal ending remains open.
 
-- **Can I get out?** One flight costs one fuel. At zero fuel, emergency travel costs ten hull and requires more than ten remaining. With ten or less the shipyard opens instead. This is a safety check, not a guarantee the player can afford repairs.
-- **What am I giving up?** A record marked by an elongated diamond competes with the other station in its column. Missing it leaves the two standard endings available. A previous expedition's archive cannot fill the gap.
-- **What can I do before committing?** The shipyard exchanges parts for supplies, repairs and equipment. A conversation can be deferred. Signal offers another way to provision the ship without advancing the route.
+The campaign fixes the order of indispensable discoveries. Procedural variation changes the circumstances of reaching them. Ancient engineering and recurring cycles are speculative fiction; a character’s interpretation can be wrong.
 
-For example, at zero fuel and eleven hull, a reserve flight leaves one hull. Restoring Signal first earns two fuel and four parts before caps. Now the same destination costs one fuel and leaves the hull intact. That difference should be apparent before confirmation, not only in the results log.
+## Play loops
 
-### Economy and relationships
+- **Expedition:** choose a ship configuration and equipment → cross regions → decide whether to complete the network → review outcomes and discoveries → start again with new knowledge and unlocked options.
+- **Region:** read the objective → compare routes → provision and speak with crew → commit to a destination → resolve a mission → reassess readiness → defeat the guardian and advance.
+- **Mission:** observe → choose an approach → negotiate, investigate, salvage or fight → see the immediate cost and result → return to the bridge with a changed situation.
+- **Battle:** pause → inspect threats → spend energy and issue orders → resume → read the result → adjust before the next threat resolves.
 
-Hull is both survival and emergency range. Parts compete between short-term repairs and lasting improvements. Fuel caps at 12; crew at 6; morale and trust at 5; attack, armor and reactor at 3 each. Ship selection sets initial capacities and combat stats. Istraživač starts with six parts and one extra fuel; Kapetan starts with four parts. Both begin at morale three and trust zero.
+The bridge is the point of return. Give the player time to act on a discovery before demanding another irreversible choice. See [Exploration systems](EXPLORATION.md) for route generation, mission resolution and continuity.
 
-Crew accelerates energy recovery; morale increases damage. This makes a personnel decision relevant at the next fight. Faction relations can add supplies and affect the ending text. Trust is separate from faction reputation. Once per region, answering Mira records the exchange and applies the chosen effects. Deferring does not spend it. Signal consumes the regional attempt on success or failure, but not on abort.
+## Tactical combat
 
-Ordinary victory grants six parts, one fuel, five hull and one morale before caps and bonuses. Guardian victory grants four parts, three fuel, twenty hull and one morale. The first ship adds eight hull to either repair. This makes combat a potential source of range, but a costly win can still leave the ship worse off. Judge a fight by net hull after repairs, not just the victory screen.
+The player protects the command ship and destroys the opposing flagship. Battles open paused. Select a unit and a valid cell, or drag to deploy. Units move and engage automatically while time runs. Pause to inspect counters, available energy and incoming effects; accelerate uneventful exchanges.
 
-### Tactical combat
+Scouts counter levitating units, which counter armored units, which counter scouts. The best immediate counter may leave too little energy to answer the next wave. A concentrated strike punishes clustering, a shield buys time and a field-wide attack relieves pressure across multiple lanes. Show affected cells and valid targets before expenditure.
 
-Battle starts paused. Spend energy placing units by selecting a unit and a cell or dragging directly. Resume to let units move and fight automatically. Destroy the opposing mothership while protecting your own. Pause to revise deployment; double speed shortens periods where no new order is needed.
+Guardians change the decision rather than simply increasing enemy health. A transmitter threatens energy reserves; an immobilization countdown demands early action; a freeze effect rewards switching unit types; mirrors force a choice between managing copies and attacking their source. Each warning needs a visible source, time to respond and feedback when interrupted. A simulator supports practice without risking a campaign.
 
-Izviđač beats Levitator, Levitator beats Oklopnik, and Oklopnik beats Izviđač. Impuls targets a group, Štit protects the player's side and Perun hits enemy units across the field. Perun normally becomes available in region two; the third ship gets it earlier.
+**Proposed extensions:** selectable enemy weapons and defenses could give precision attacks a role. Direct squad combat on the ground would require a separate order and cover model. Neither is required to resolve an investigation or a ship battle.
 
-The four guardian lessons differ: protect energy or strike the transmitter; counter immobilization during the countdown; switch away from the unit being frozen; and defeat copies or strike the mirrors. The simulator lets players rehearse these without staking an expedition. A useful test of a warning is whether a player can name a counter before the effect resolves.
+## Resources and crew
 
-### Failure and finale
+Fuel buys movement. Hull absorbs combat damage and can substitute for fuel in an emergency. Parts pay for repairs, supplies and equipment. The shipyard shows the resulting balance before purchase. A victory can restore supplies without compensating for all damage taken; show net hull change alongside gross rewards.
 
-Istraživač offers a restored-hull retry or ending the run. Kapetan ends the expedition on defeat. Persistent discoveries and unlocks give a failed run value without carrying its supplies into the next one.
+Crew strength accelerates energy recovery. Morale improves damage. Losing people or exhausting them therefore changes what the commander can afford to do in the next battle. Trust measures Mira’s relationship with Bogdan, separately from morale and faction standing. A trusted commander can still be unpopular with a settlement.
 
-At the finale the player can initiate the sixth cycle or shut down the ring. Seeding life among the stars requires all four records in the same run **and** trust of at least three. Knowledge alone and closeness alone are insufficient. Present this as another decision, not an automatic replacement for either standard ending.
+Between missions, give Mira a specific action to question. Let Bogdan defend a costly rescue, explain a refusal or postpone the exchange. A philosophical question earns its place when the player has already acted on it. Faction responses can change supplies and closing accounts; make the responding group identifiable.
 
-## Direction beyond the demo
+**Proposed roster system:** recruit individuals and assign specialists before departure. A scavenger improves recovery, an engineer interprets machinery, a medic limits injuries and a scout identifies patrols. Survival, logistics, marksmanship and hazard expertise broaden the pool. Show the contribution of each assignment and what is lost by leaving someone behind. Experience should reward participation without making a particular recruit mandatory.
 
-The GDD proposes Earth regions subdivided into sectors and missions. The gameplay notes also pitch a procedural universe, six chapters and over 300 events. Those are competing scope references, not playable counts. A grounded route through distinct cultures and ruins supports the opening; a galaxy map would require explaining how and when the journey leaves Earth.
+## Progression, loss and replay
 
-Other proposals include individually skilled crew with experience, research, fleet logistics, ammunition, subsystem targeting and ground combat. The current crew count, equipment and deployment grid do not establish those systems. Before adding a resource, identify a choice it changes that fuel, parts or hull cannot already express. Before adding ground battles, decide whether the player commands the expedition or directly controls a squad.
+Within an expedition, ship selection establishes strengths, equipment changes available responses, and attack, armor and reactor improvements compete with immediate survival. New threats should make earlier tools useful in different combinations.
 
-### Experiment: one sector with a remembered consequence
+**Proposed technology progression:** award expedition experience for missions, discoveries and encounter resolution. At milestones offer two or three improvements to range or recovery. Choose one for this expedition; return unchosen options to the pool. Compare concrete effects such as extra tank capacity versus hull restored after a sector. Keep a chronological technology log. Avoid fractional travel discounts unless the map can show exactly when they save a flight.
 
-1. At a fork, show a failing settlement relay and a sealed altar. Explain the opportunity cost and leave the contents uncertain.
-2. At the relay, offer a repair for parts or salvage for the ship. At the altar, recover a fragment that casts doubt on the mission briefing. Keep mandatory navigation information available on either path.
-3. On deck, let Mira ask how Bogdan decides who gets help. Refer to the actual action, including salvage. Give him a concrete answer and the option to postpone. Avoid making every sympathetic line a free trust increase.
-4. At the exit, play a short transmission reflecting the relay's fate or let the fragment change how the guardian warning is read. Keep the exit reachable on every branch.
+On the forgiving difficulty, defeat offers a restored-hull retry or the end of the expedition. On the strict difficulty, defeat ends the run. Explain the policy at selection. The results screen should identify the final threat, losses, discoveries and unlocks. Archive entries and profile unlocks persist; supplies, current relationships and expedition evidence do not.
 
-This tests the notes' proposal for philosophical scenes between missions without building a new crew simulation. Record the choice explicitly: shuffled encounter position alone cannot identify what happened.
+The player does not need a perfect collection to understand or refuse the reset. Evidence can change whom the crew can warn and how they challenge the guide. Trust affects what Mira volunteers and how the two reach an agreement; it cannot buy her consent. A previous playthrough's archive does not give the current crew firsthand knowledge.
 
-## Playtest questions
+## Interface and presentation
 
-- Ask a first-time player to inspect both destinations. Before they depart, ask which station becomes unavailable and what the flight costs. Record prediction and actual result separately.
-- Follow one player pursuing records and another prioritizing survival. Note skipped records, fuel emergencies, unused deck actions and whether the shipyard offered an affordable recovery. Distinguish a deliberate sacrifice from a missed icon.
-- After a guardian loss, ask what happened and what the player would change. Separate unreadable warnings from insufficient energy or an ineffective counter.
-- Before the finale, ask what Mira remembers and why the third option is available or locked. If players only remember a meter, revise the conversation before increasing its rewards.
-- Repeat with a different layout and on a narrow touch screen. Check that changed pairings create different decisions without breaking the order in which the mystery makes sense.
+The commander interacts with bridge stations directly. Keep hull, fuel, parts, crew, morale and the current objective visible during planning. The map answers where to go; the shipyard answers what can be afforded; the crew view explains readiness and relationships; the archive separates recovered evidence from interpretation.
+
+In battle, prioritize pause state, energy, unit matchups, ship integrity and imminent threats. Pair color with symbols and labels. Provide a selection alternative to dragging, readable text at narrow widths and visual equivalents for audio warnings.
+
+Detailed pixel art contrasts worn machinery with precise instrument overlays. Reserve comic-style sequences for major reversals; use portraits and concise exchanges for routine decisions. Let engine noise, radio interference and the resonance of a chamber establish location. Silence before a reply can carry more weight than another explanatory line.
