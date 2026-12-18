@@ -28,7 +28,6 @@ The design draws on **Crying Suns** for the rhythm of command, expedition and di
 - [Game design](DESIGN.md) — systems, player decisions, progression, failure and balancing.
 - [Exploration](EXPLORATION.md) — map, missions, discovery, risk and returns.
 - [World and factions](WORLD.md) — life on Earth, five constituencies, competing interests and how news travels.
-- [English names](NAMES.md) — geography, mission titles, refits and naming conventions.
 
 **Narrative** · internal spoilers
 
@@ -40,7 +39,6 @@ The design draws on **Crying Suns** for the rhythm of command, expedition and di
 **Production**
 
 - [Engineering](DEVELOPMENT.md) — browser implementation, save data, change constraints and regression tests.
-- [Cinematic production](OPENING.md) — local player, voice build, art assets and review checks.
 - [Source notes](SOURCES.md) — provenance, reference material and limits of the evidence.
 
 ## Decision boundaries
