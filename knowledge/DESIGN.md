@@ -37,13 +37,21 @@ The bridge is the point of return. Give the player time to act on a discovery be
 
 ## Tactical combat
 
+### Ground missions — campaign design target
+
+Command a small human squad on an isometric or top-down grid. The design reference is simplified X-COM: read cover, move people into position and resolve a specific objective quickly. Crying Suns informs the surrounding bridge and command interface, not the identity of the pieces on the ground.
+
+**Timing is undecided.** The GDD describes both simplified turns and real-time orders with tactical pause. Compare the same extraction in both modes: one exposed crossing, one covered detour, a wounded teammate and a closing exit. Measure time to issue the first order, whether players understand incoming damage and whether they can recover from a mistake. Neither timing model is approved for ground combat yet.
+
+### Ship battles — playable prototype
+
 The player protects the command ship and destroys the opposing flagship. Battles open paused. Select a unit and a valid cell, or drag to deploy. Units move and engage automatically while time runs. Pause to inspect counters, available energy and incoming effects; accelerate uneventful exchanges.
 
 Scouts counter levitating units, which counter armored units, which counter scouts. The best immediate counter may leave too little energy to answer the next wave. A concentrated strike punishes clustering, a shield buys time and a field-wide attack relieves pressure across multiple lanes. Show affected cells and valid targets before expenditure.
 
 Guardians change the decision rather than simply increasing enemy health. A transmitter threatens energy reserves; an immobilization countdown demands early action; a freeze effect rewards switching unit types; mirrors force a choice between managing copies and attacking their source. Each warning needs a visible source, time to respond and feedback when interrupted. A simulator supports practice without risking a campaign.
 
-**Proposed extensions:** selectable enemy weapons and defenses could give precision attacks a role. Direct squad combat on the ground would require a separate order and cover model. Neither is required to resolve an investigation or a ship battle.
+**Proposed extension:** selectable enemy weapons and defenses could give precision attacks a role. Whether ship battles and ground encounters both ship as full tactical systems remains a scope decision.
 
 ## Resources and crew
 
