@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+ <defs>
+ <radialGradient id="field" cx=".51" cy=".3" r=".73"><stop stop-color="#44251f"/><stop offset=".56" stop-color="#12202c"/><stop offset="1" stop-color="#040910"/></radialGradient>
+ <linearGradient id="metal" x2=".12" y2="1"><stop stop-color="#ffe4b3"/><stop offset=".5" stop-color="#ff994b"/><stop offset="1" stop-color="#d85227"/></linearGradient>
+ <linearGradient id="light" x2=".17" y2="1"><stop stop-color="#fff9df"/><stop offset=".55" stop-color="#fff2cc"/><stop offset="1" stop-color="#ff9e61"/></linearGradient>
+ <radialGradient id="sun"><stop offset=".67" stop-color="#ff5e10" stop-opacity="0"/><stop offset=".77" stop-color="#ff6b20" stop-opacity=".65"/><stop offset="1" stop-color="#ee4211" stop-opacity="0"/></radialGradient>
+ </defs>
+ <path d="M0 0h512v512H0z" fill="url(#field)"/>
+ <circle cx="256" cy="256" r="174" fill="url(#sun)"/>
+ <circle cx="256" cy="256" r="137" fill="#0b1118" stroke="url(#metal)" stroke-width="10"/>
+ <g transform="rotate(-32 256 256)">
+ <path d="M125 307C0 274 14 199 256 199C499 199 512 274 387 307" fill="none" stroke="url(#metal)" stroke-width="10"/>
+ <circle cx="256" cy="256" r="131" fill="#0c131b"/>
+ <path d="M50 259C51 337 462 337 462 259" stroke="url(#metal)" stroke-width="11" fill="none"/>
+ <circle cx="425" cy="292" r="18" fill="#fff2c8" stroke="#161a1e" stroke-width="6"/>
+ </g>
+ <path d="M256 68L279 224 360 256 279 284 256 444 233 284 152 256 233 224Z" fill="url(#light)"/>
+ <path d="M256 226L266 255 256 286 246 255Z" fill="#f38949"/>
+</svg>

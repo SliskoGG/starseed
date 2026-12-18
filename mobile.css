@@ -1,0 +1,316 @@
+/* Keep taps inside the live Safari viewport, including where its toolbars move. */
+.ctrlCaption{display:none}
+html,body{overscroll-behavior:none}
+@supports(height:100dvh){#app{height:100dvh;max-height:100%}}
+@media(max-width:980px),(pointer:coarse){
+ :root{
+  --side:max(12px,4vw);
+  --pad:max(var(--side),calc(env(safe-area-inset-left) + 8px),calc(env(safe-area-inset-right) + 8px));
+  --top:max(12px,2.2dvh,calc(env(safe-area-inset-top) + 6px));
+  --bt:max(12px,2.2dvh,calc(env(safe-area-inset-bottom) + 5px))
+ }
+ .coverFooter{display:none}
+ button{-webkit-touch-callout:none}
+ button:active:not([disabled]){filter:brightness(1.28)}
+ img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
+ .titleTools button,.round{width:44px;height:44px}
+ .titleTools{gap:7px;right:var(--pad);z-index:3}
+ .simwrap,.sheet,.hangar,.scenePage,.ending,.arrival,.resultwrap{overscroll-behavior:contain;scrollbar-width:none;scroll-padding-block:60px 22px}
+ .simwrap::-webkit-scrollbar,.sheet::-webkit-scrollbar,.hangar::-webkit-scrollbar,.scenePage::-webkit-scrollbar{display:none}
+ #notice{width:max-content;max-width:90%;font-size:.9rem;top:max(14%,var(--top));padding:10px 17px}
+ #over{padding:var(--top) var(--pad) var(--bt);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+ .sheet{padding:0 16px 16px;background:linear-gradient(135deg,#122934,#07131e 65%);border:1px solid #98d2dc54}
+ .sheet .sheetHead{position:sticky;top:0;z-index:3;margin:0 -16px 14px;gap:8px;padding:9px 12px 9px 16px;border-bottom:1px solid var(--line);background:#10232efd}
+ .sheetHead h2{font-size:clamp(1.48rem,6vw,2rem);letter-spacing:.024em;overflow-wrap:anywhere}
+ .sheet h3{font-size:1.25rem}.sheet p{font-size:1rem;line-height:1.4}.sheet .log{padding-block:10px}
+ .sheet .option{padding:12px;min-height:48px;gap:8px;font-size:1rem;line-height:1.25}
+ .sheet .option small{font-size:.76rem;text-align:right;letter-spacing:0;flex-shrink:0;max-width:38%}
+ .sheet .option em{font-size:.88rem}
+ .sheet .buttons{margin-top:16px;gap:8px}
+ .sheet .buttons button{min-height:46px;padding:10px 14px;letter-spacing:.045em}
+ .tabs{justify-content:space-between;overflow:visible;gap:6px;margin-bottom:12px}
+ .tabs button{font-size:clamp(.93rem,4.15vw,1.12rem);min-height:44px;letter-spacing:.04em}
+ .tabs button:only-child{flex:1}
+ .tabs .selected{border-bottom-width:3px}
+ .readouts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px}
+ .meter{min-width:0;gap:4px}.meter span{font-size:.75rem;letter-spacing:-.025em}
+ .meter strong{font-size:1.42rem}
+ .volume{margin:6px 0;grid-template-columns:60px minmax(0,1fr) 43px;gap:12px}
+ .volume input{min-width:0;height:44px;margin:0;touch-action:pan-y}
+ .node>i:after{content:"";position:absolute;top:50%;left:50%;width:max(44px,100%);height:max(44px,100%);transform:translate(-50%,-50%)}
+ .node.done span,.node.ship:not(.here) span{display:none}
+ .maptool{letter-spacing:.04em}
+ .sceneContent .option{min-height:48px}
+ .dialogRow .skip{min-height:44px;padding:6px;font-size:.95rem}
+ .dialogRow .action{min-height:46px}
+ .arrival{align-items:safe end}
+ .seg button{letter-spacing:.01em}
+ .best{font-size:.81rem}
+ .simwrap>*,.hangar>*{min-width:0}
+ .hangarBottom .row button{letter-spacing:.04em}
+ .tgt:hover:not(:disabled):not(.chosen),.vessel:hover:not(:disabled):not(.chosen){border-color:var(--line)}
+ .tgt:hover:not(.chosen) img{transform:none}
+ .sheet .artPreview .storyArt{height:auto;max-height:none}
+}
+@media(max-width:540px){
+ #over{align-items:flex-end;padding:var(--top) 0 0}
+ .sheet{width:100%;border-width:1px 0 0;box-shadow:0 -10px 60px #01091399;padding:0 var(--pad) var(--bt)}
+ .sheet .sheetHead{margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad)}
+ .sheet .sheetHead:before{content:'';position:absolute;top:0;left:calc(50% - 22px);width:44px;height:2px;background:var(--b)}
+ .sheet .tabs{position:sticky;top:63px;background:#0f222c;z-index:2;margin-inline:calc(-1 * var(--pad));padding-inline:var(--pad)}
+ .sheet .tabs button{white-space:normal}
+ .sheet .buttons{position:sticky;bottom:calc(-1 * var(--bt));padding:12px var(--pad) var(--bt);margin:14px calc(-1 * var(--pad)) calc(-1 * var(--bt));background:#081720fa;border-top:1px solid var(--line);z-index:1}
+ .sheet .slotRow{gap:10px}.slotRow img,.slotRow .startPlus{height:68px}
+ .sheet .slotRow small{letter-spacing:.025em}
+ .sheet .archiveZones .tgt span{padding:8px}.sheet .archiveZones .tgt strong{font-size:1.2rem}
+ .sheet .archiveZones .tgt small{font-size:.75rem}
+ .sheet .archiveMods p{font-size:.93rem}
+ .sheet .readouts{margin:12px 0}
+ .sheet .dockgrid .sceneStats{margin-block:10px;justify-content:space-between;gap:5px}
+ .sheet .dockgrid h2{font-size:1.5rem}
+ .sheet .shop .option{padding:10px}
+ .sheet .shop .option small{font-size:.9rem}
+ .sheet .dockgrid>div:first-child{position:sticky;top:63px;background:#0f222c;z-index:1;margin:-14px calc(-1 * var(--pad)) 8px;padding:11px var(--pad) 1px;border-bottom:1px solid var(--line)}
+ .sheet .dockgrid h2{display:none}
+ .sheet .dockgrid .sceneStats{margin-top:2px}
+ .sheet .storyArt{max-height:25dvh;object-position:68% 40%}
+}
+@media(max-width:358px){
+ .readouts .meter span{font-size:.75rem;letter-spacing:-.06em}
+ .sheet .option{font-size:.94rem;padding:11px 10px}
+ .sheet .option small{max-width:34%}
+ .option .row{gap:5px}
+ .sheet .archiveZones .tgt span{padding:8px 6px}
+ .tabs button{letter-spacing:.01em}
+ .sceneContent .sceneStats{gap:9px}
+}
+@media(max-aspect-ratio:4/5),(max-width:580px) and (orientation:portrait){
+ #app[data-page=menu] .titlePage{bottom:calc(var(--bt) + clamp(39px,7dvh,80px));top:auto;width:84%;transform:none;left:8%}
+ .menu{width:100%;margin-top:clamp(14px,3.8dvh,45px);gap:1px}
+ .menu button{height:clamp(44px,6.75dvh,64px);font-size:clamp(1.17rem,2.55dvh,1.5rem);letter-spacing:.135em}
+ .seal .mono{font-size:.75rem;letter-spacing:.09em}
+ .seal{gap:9px;left:8%}
+ .titleTools button{background:#0610169c}
+ .wordmark{margin-bottom:1.8dvh}
+ .hangar{padding:var(--top) var(--pad) var(--bt);display:flex;flex-direction:column;justify-content:safe center;gap:clamp(9px,1.85dvh,22px)}
+ .hangarHead{align-items:center}
+ .hangarHead h1{font-size:clamp(2rem,4.9dvh,3.2rem);margin-top:4px}
+ .hangarHead .eyebrow{font-size:.75rem}
+ .fleet{margin:0;grid-template-columns:1fr;gap:clamp(6px,1.1dvh,12px)}
+ .hangar .vessel{padding:clamp(8px,1.3dvh,14px) 12px;display:grid;grid-template-columns:41% 1fr;gap:0 10px;align-items:center}
+ .hangar .vessel img{grid-row:1/4;grid-column:1;width:100%;height:clamp(67px,11.5dvh,136px)}
+ .vessel .between{gap:6px}
+ .vessel h2{font-size:clamp(1.4rem,3.6dvh,2rem)}
+ .vessel small{font:400 .84rem/1.16 DM;letter-spacing:0;text-transform:none;margin:3px 0 6px}
+ .shipstat{font-size:.9rem;padding:5px 0 0;gap:2px}
+ .shipstat span{gap:3px}.shipstat svg{width:17px;height:17px}
+ .hangarBottom{display:grid;gap:clamp(8px,1.4dvh,16px);grid-template-columns:1fr}
+ .hangarBottom p{line-height:1.35;text-wrap:pretty}
+ .hangarBottom .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .hangarBottom .row .outline{font-size:1rem;min-height:54px;padding:6px;gap:.48em}
+ .hangarBottom .row .outline span{display:grid;gap:3px}
+ .ctrlCaption{display:block;letter-spacing:.07em;font-size:.75rem}
+ .hangarBottom .row .action{grid-column:1/-1;min-height:49px}
+ .simwrap{padding:var(--top) var(--pad) var(--bt);gap:clamp(10px,1.8dvh,22px)}
+ .simwrap .eyebrow{font-size:.75rem}.simwrap h1{font-size:clamp(1.8rem,4.5dvh,2.5rem)}
+ .targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .targets .tgt{height:clamp(80px,15dvh,164px)}
+ .tgt span{padding:9px}.tgt small{font-size:.75rem;letter-spacing:.01em}.tgt strong{font-size:clamp(1.17rem,5vw,1.55rem);margin-top:3px}
+ .simdetail{display:block}.simdetail article>p{line-height:1.37;font-size:1rem;margin:5px 0}
+ .simdetail h2{font-size:1.6rem}.simdetail aside{gap:6px;margin-top:10px}
+ .simdetail aside .seg button{min-height:42px}.simdetail aside .action{min-height:48px}
+ .scenePage .sceneNav{top:var(--top);right:var(--pad)}
+ .sceneNav .round{background:#07141fc9}
+ .sceneContent{padding-inline:5%;padding-bottom:var(--bt)}
+ .hasportrait .portrait{height:clamp(206px,45dvh,550px);background-position:50% 31%}
+ .hasportrait .sceneContent{padding-top:clamp(174px,37dvh,440px);justify-content:safe center}
+ .scenePage:not(.hasportrait) .sceneContent{padding-top:max(15dvh,calc(var(--top) + 52px));justify-content:safe center}
+ .sceneContent .prose{font-size:clamp(1rem,2.14dvh,1.24rem);line-height:1.44}
+ .sceneContent .option{padding:11px;gap:9px;font-size:1rem}
+ .sceneContent .option small{font-size:.77rem;letter-spacing:.005em}
+ .sceneContent .sceneStats{justify-content:space-between;gap:5px}
+ .sceneContent .sceneStats span{font-size:.89rem;gap:4px}
+ .sceneContent .dialogRow{gap:8px}.dialogRow .pager i{width:12px}
+ .sceneContent .dialogRow .action{max-width:none}
+ .ending .row{flex-wrap:wrap}.ending .row button{flex:auto;padding-inline:14px}
+ .ending,.resultwrap,.arrival{padding-inline:var(--pad)}
+ .resultwrap .action,.arrival .action{width:100%;min-height:48px}
+ .resultbody .readouts{margin-block:12px}
+ .resultbody h1,.arrivalText h1{font-size:clamp(2rem,5.8dvh,3.6rem)}
+}
+@media(max-height:685px) and (orientation:portrait){
+ .hangar{gap:9px}.hangar .vessel{padding:7px 10px;grid-template-columns:38% 1fr}
+ .vessel small{font-size:.79rem;margin:2px 0 4px}
+ .hangar .vessel img{height:66px}.shipstat{font-size:.85rem}
+ .hangarHead .eyebrow{display:none}
+ .hangarBottom{gap:9px}
+ .hangarBottom .row .outline{min-height:48px;padding:4px}
+ .hangarBottom .row .action{min-height:45px}
+ .simwrap .eyebrow{display:none}.simwrap h1{margin-top:0}
+ .simwrap{gap:8px}
+ .targets .tgt{height:clamp(69px,13dvh,94px)}
+ .targets .tgt strong{font-size:1.12rem;letter-spacing:.02em}.targets .tgt span{padding:6px 8px}
+ .targets .tgt:after{background:linear-gradient(0deg,#020a10fa 2%,#071119a8 50%,transparent)}
+ .simdetail article>p{font-size:.96rem;line-height:1.28}
+ .simdetail h2{font-size:1.4rem}
+ .simdetail aside .seg button{min-height:40px}
+ .hasportrait .sceneContent{padding-top:29dvh}
+ .hasportrait .portrait{height:37dvh}
+ .sceneContent h1{font-size:1.9rem}
+ .sceneContent .prose{line-height:1.35;margin-bottom:12px}
+ .sceneContent .option{font-size:.95rem;min-height:44px;padding:9px 10px}
+ .sceneContent .dialogRow .pager{display:none}
+}
+@media(max-width:355px){
+ .menu button{letter-spacing:.105em}.seal .mono{letter-spacing:.045em}
+ .hangarBottom .row .outline .icon{display:none}.shipstat span{gap:2px}
+ .sceneContent .option small{font-size:.75rem}
+ .simwrap .targets .tgt small{display:none}
+ .sceneContent .sceneStats span{font-size:.81rem}
+}
+
+/* Reserve real space for the instruments and the lower controls. Only the route scales. */
+@media(max-aspect-ratio:4/5),(max-width:580px) and (orientation:portrait){
+ .map{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;padding:var(--top) var(--pad) var(--bt);row-gap:clamp(5px,1dvh,11px);overflow-y:auto;scrollbar-width:none}
+ .map .mapHead,.map .plot,.map .mapHint,.map .mapFooter{position:relative;inset:auto}
+ .mapHead{display:flex;flex-direction:column;gap:clamp(7px,1.3dvh,15px);align-items:stretch}
+ .mapHead .row{flex-direction:row-reverse;justify-content:space-between}
+ .mapHead .row h2{font-size:clamp(1.67rem,4.1dvh,2.4rem)}
+ .mapHead .eyebrow{font-size:.75rem}
+ .map .hud{display:grid;grid-template-columns:repeat(5,1fr);justify-content:space-around;padding:6px 0;gap:1px;background:#07141dd6;width:100%;min-height:44px}
+ .hud>span{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:center;gap:3px 4px}
+ .hud .hudTxt{display:block;grid-column:1/-1;grid-row:2;color:#c4d0d3;font-size:.75rem;line-height:1.12}
+ .hud svg{width:18px;height:18px}.hud b{font-size:1rem}
+ .map .plot{margin-inline:-1.8vw;container-type:size;--dia:clamp(35px,5.1dvh,51px)}
+ .plot .node span,.plot.extended .node span{font-size:clamp(.83rem,1.78dvh,1rem);padding:3px 6px;top:calc(100% + 6px);max-width:46vw;letter-spacing:0}
+ .plot .node.boss span{top:calc(100% + 6px)}
+ .plot .node.here span{display:none}
+ .mapHint{font-size:.88rem;gap:8px;line-height:1.23;text-wrap:balance;min-height:22px}
+ .mapHint:before{display:none}
+ .map .mapFooter{flex-direction:column;padding:0;gap:clamp(5px,1dvh,12px)}
+ .shipStrip{max-width:none;width:100%;gap:12px}
+ .shipStrip img{height:clamp(28px,5.25dvh,53px)}
+ .shipStrip .between{gap:5px}.shipStrip h3{font-size:1.15rem}
+ .shipStrip small{font-size:.85rem}.hpbar{height:6px;margin-top:4px}
+ .navItems{width:100%;gap:6px}
+ .maptool{flex:1;flex-direction:column;height:clamp(48px,6.7dvh,63px);gap:4px;min-width:0;font-size:.91rem;padding:3px 0;background:#10212ad4}
+ .maptool .icon{width:21px;height:21px}
+ .maptool:disabled{opacity:.63}
+ .maptool.used .icon{color:var(--b)}
+ .plot .paths line{stroke-width:1.35}
+ .plot .paths .active{stroke-width:2.55}
+ @container (min-height:390px){
+  .plot .node{--dia:clamp(36px,9.4cqh,52px)}
+  .plot .node.boss span{top:calc(100% + 4px)}
+ }
+ @container (max-height:389.98px){
+  .plot .node:not(.skipnode,.done,.here,.ship){
+   width:45%;height:clamp(40px,14cqh,49px);flex-direction:row;gap:6px;padding:3px 7px;
+   background:linear-gradient(112deg,#132937f5,#06131eed);border:1px solid #6e919880;
+   clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,7px 100%,0 calc(100% - 7px));
+   justify-content:start
+  }
+  .plot .node.avail:not(.here){background:linear-gradient(110deg,#1a444c,#0c222d);border-color:currentColor;box-shadow:inset 3px 0 currentColor}
+  .plot .node.boss:not(.here){justify-content:center;color:#ffc393;background:linear-gradient(110deg,#452d22,#231914);border-color:#ee9857b5}
+  .plot .node:not(.skipnode,.done,.here,.ship) i{width:24px;height:25px;background:none;border:0;box-shadow:none;flex:none}
+  .plot .node:not(.skipnode,.done,.here,.ship) i svg{width:22px;height:22px}
+  .plot .node:not(.skipnode,.done,.here,.ship) span{display:block;position:static;max-width:100%;width:auto;border:0;background:none;box-shadow:none;font-size:.86rem;line-height:1.07;text-align:left;padding:0}
+  .plot .node.boss:after,.plot .node.avail:before{display:none}
+  .plot .node.here,.plot .node.done,.plot .node.skipnode{--dia:30px}
+  .plot .node.here:before,.plot.extended .node.here:before{inset:-6px}
+ }
+}
+@media(max-height:690px) and (orientation:portrait){
+ .mapHead .eyebrow{display:none}.mapHead .row h2{margin-top:0;font-size:1.56rem}
+ .map .hud .hudTxt{display:none}.map .hud{padding:1px;min-height:38px}
+ .map .mapHead{gap:4px}
+ .map .mapHint{font-size:.84rem}
+ .mapFooter .shipStrip img{height:30px}.mapFooter .shipStrip h3{font-size:1rem}
+ .mapFooter .shipStrip .hpbar{margin-top:3px}
+ .maptool{font-size:.87rem;gap:3px;height:46px}
+}
+@media(max-height:525px) and (orientation:portrait){
+ .map .shipStrip{display:none}.seal{display:none}
+ #app[data-page=menu] .titlePage{bottom:var(--bt)}
+}
+@media(max-height:590px) and (orientation:landscape){
+ :root{--top:max(6px,env(safe-area-inset-top));--bt:max(7px,env(safe-area-inset-bottom));--side:3vw}
+ .titlePage{left:var(--pad)}
+ .seal{left:auto;right:var(--pad)}.seal .mono{font-size:.75rem}
+ .titleTools{top:max(10px,var(--top));right:var(--pad)}
+ #app[data-page=menu] .titlePage{width:44vw;top:50%}
+ .menu{gap:0;margin-top:clamp(9px,4.5dvh,23px);width:100%}
+ .menu button{height:clamp(37px,11.5dvh,48px);font-size:clamp(1rem,4.85dvh,1.25rem);letter-spacing:.12em}
+ .map{display:grid;padding:var(--top) var(--pad) var(--bt);grid-template-rows:auto minmax(0,1fr) auto auto;gap:4px}
+ .map .mapHead,.map .plot,.map .mapHint,.map .mapFooter{position:relative;inset:auto}
+ .map .mapHead{gap:6px}.mapHead .row{gap:9px}.mapHead .row h2{font-size:1.55rem}.mapHead .eyebrow{font-size:.75rem;letter-spacing:.08em}
+ .map .hud{min-height:42px;padding:6px 10px;gap:2.3vw}
+ .map .hud>span{gap:4px}
+ .map .hud b{font-size:.94rem}
+ .map .plot{--dia:clamp(31px,9.3dvh,44px);margin-inline:1%;container-type:size}
+ .plot .node span,.plot.extended .node span{font-size:.84rem;top:calc(100% + 5px);max-width:17cqw;padding:3px 4px;letter-spacing:.005em;text-wrap:balance}
+ .plot .node.here span{display:none}
+ .map .mapHint{font-size:.88rem;line-height:1.2;gap:8px}
+ .map .mapFooter{padding-top:4px;gap:8px}
+ .shipStrip{max-width:28%;gap:9px}.shipStrip .between{gap:4px}
+ .mapFooter .shipStrip img{height:clamp(30px,10dvh,43px)}
+ .mapFooter .shipStrip small{font-size:.78rem}
+ .mapFooter .shipStrip h3{font-size:1.01rem}
+ .mapFooter .shipStrip .hpbar{height:5px}
+ .map .navItems{flex:1;gap:6px;justify-content:end}
+ .maptool{height:44px;padding:3px 11px;gap:7px;font-size:.94rem}
+ .maptool .icon{width:19px;height:19px}
+ .hangar,.simwrap{padding:var(--top) var(--pad) var(--bt);gap:8px;justify-content:safe center}
+ .hangarHead{align-items:center}
+ .hangarHead .eyebrow,.simwrap .eyebrow{display:none}
+ .hangarHead h1{margin:0;font-size:1.85rem}
+ .hangar .vessel img{height:clamp(52px,20dvh,82px)}
+ .hangar .vessel{padding:7px 10px}.hangar .vessel small{font:400 .82rem DM;letter-spacing:0;text-transform:none}
+ .hangar .vessel h2{font-size:1.4rem}
+ .hangarBottom .row .action,.hangarBottom .row .outline{min-height:44px;padding:7px 10px;font-size:1rem}
+ .hangarBottom p{font-size:.93rem;line-height:1.26}
+ .simwrap .targets .tgt{height:clamp(74px,25dvh,128px)}
+ .simwrap .tgt strong{font-size:1.15rem}
+ .simdetail .seg button{min-height:36px;font-size:.94rem}.simdetail .action{min-height:42px}
+ .simdetail article p{font-size:.96rem;margin-block:6px}
+ .sheet .sheetHead{padding-block:5px;margin-bottom:10px}
+ .sheet .sheetHead h2{font-size:1.58rem}
+ .sceneContent{margin-left:var(--pad);padding-block:var(--top) var(--bt);width:57vw;max-width:calc(100vw - var(--pad) * 2 - 56px)}
+ .sceneContent .prose{line-height:1.31}
+ .sceneContent .option{min-height:44px;font-size:.96rem}
+ .sceneContent .option small{font-size:.76rem}
+ .ending,.resultwrap,.arrival{padding:var(--top) var(--pad) var(--bt)}
+ #app[data-page=ending] .ending p{max-width:73vw}
+ .ending{gap:14px}
+}
+@media(max-height:590px) and (orientation:landscape) and (max-width:760px){
+ .mapFooter .shipStrip img,.mapHead .eyebrow{display:none}
+ .map .maptool{flex:1;gap:4px;padding-inline:3px;font-size:.88rem}
+ .map .maptool .icon{height:17px;width:17px}
+ .mapFooter .shipStrip{width:22%}.mapFooter .shipStrip small{letter-spacing:.015em}
+ .map .mapHead h2{font-size:1.38rem}.map .hud{padding:6px 4px;gap:1.55vw}
+ .plot .node span,.plot.extended .node span{font-size:.79rem}
+ .hangarBottom{gap:8px}.hangarBottom .row button{max-width:15vw}
+ .hangarBottom .row .action,.hangarBottom .row .outline{font-size:.93rem;padding:7px}
+ .hangar .vessel small{margin:2px 0}
+ .simdetail{gap:12px}
+ .simwrap .tgt strong{font-size:1rem}.simwrap .tgt small{display:none}
+ .simdetail article p{font-size:.94rem}
+ .titlePage .menu button{font-size:1.01rem;letter-spacing:.07em}
+}
+@media(max-height:345px) and (orientation:landscape){
+ .map .plot{--dia:29px}.map .plot .node span{top:calc(100% + 4px);padding:2px 3px}
+ .simwrap .targets .tgt{height:21dvh}
+ .simwrap .tgt small{display:none}
+ .simwrap .simdetail aside{gap:4px}
+ .simwrap .simdetail .seg button{min-height:34px}
+ .simwrap .simdetail .action{min-height:40px}
+ .hangar .vessel img{height:16dvh}
+ .hangar .vessel small{font-size:.78rem}
+}
+@media(max-height:290px) and (orientation:landscape){
+ .map .mapHint,.titlePage .subtitle{display:none}.map{grid-template-rows:auto minmax(0,1fr) auto}
+ .map .plot .node:not(.avail,.boss) span{display:none}
+ .menu button{height:34px}
+}
+

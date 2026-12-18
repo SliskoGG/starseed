@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# Local dev server logs
+*.log
+
+# Python cache (if using python -m http.server)
+__pycache__/
