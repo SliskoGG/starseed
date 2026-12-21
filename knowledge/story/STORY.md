@@ -1,4 +1,4 @@
-# STARSEED — full campaign story bible
+# STARSEED — wok in progress campaign story bible
 
 **Writer access · full spoilers.** This document owns the hidden history, the order of revelations and the endings. The [character bible](../characters/CHARACTER_BIBLE.md) owns Bogdan and Mira. [The Old Man](../characters/THE_OLD_MAN.md) owns the guide. The [Egypt treatment](CAMPAIGN_TREATMENT_EGYPT.md) owns the opening and the first mission. Passages marked **Proposal** are suggested scenes or connective tissue, not fixed missions, mechanics or dialogue.
 
