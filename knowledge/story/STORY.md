@@ -4,7 +4,7 @@
 
 ## The promise
 
-In 2087, Mira hires former commander Bogdan Voss to fly her and a frail old man past the checkpoints to two pyramids in Egypt. She thinks the sites will prove that someone has been steering human history. Bogdan wants to know how they're getting back.
+In 2087, Mira hires former commander Bogdan Voss to fly her and a frail old man past the checkpoints to two sites in Egypt, Giza and then Aswan, 800 kilometers south. She thinks the sites will prove that someone has been steering human history. Bogdan wants to know how they're getting back.
 
 The old man has spent thousands of years waiting for this flight. His ancestors made humanity. He destroyed its first cities himself, then stayed behind to help the survivors of its second civilization. He is dying. Before he goes he wants to settle that account, and he needs the two people most capable of refusing an order to help him end the third civilization.
 
@@ -64,13 +64,13 @@ The [Egypt treatment](CAMPAIGN_TREATMENT_EGYPT.md) gives the scenes, stops and n
 
 Bogdan's last order was to hold. Three days later he flew over a cratered headquarters. Now he flies freight alone. After six weeks of repairs his port engine idles clean.
 
-Clients come to his hangar all the time, so he stays calm when footsteps approach. Mira keeps it businesslike: an armed pilot, Giza, then Dahshur. Bogdan does not ask what she is looking for. He asks about the route, the checkpoints and the payment. The old man makes one remark strange enough that Bogdan wonders whether Mira has brought a senile drifter along. Paid fuel is paid fuel. He takes the contract and tells both passengers to stay away from his controls.
+Clients come to his hangar all the time, so he stays calm when footsteps approach. Mira keeps it businesslike: an armed pilot, Giza, then Aswan, 800 kilometers south. Bogdan does not ask what she is looking for. He asks about the route, the checkpoints and the payment. The old man makes one remark strange enough that Bogdan wonders whether Mira has brought a senile drifter along. Paid fuel is paid fuel. He takes the contract and tells both passengers to stay away from his controls.
 
 ### Mission 1 — The Egypt Run
 
-Five flights: the south airstrip, a fork on the approach to Giza, the Giza plateau, a fork on the road south, and the Dahshur vault with the sector guardian.
+Five flights: the south airstrip, a fork on the approach to Giza, the Giza plateau, a fork on the road south, and the Aswan vault with the sector guardian.
 
-At Giza, recovering the copper disc starts a pulse on the cockpit instruments. Mira pushes into the cockpit uninvited and Bogdan is too rattled to throw her out. On the road south the two share their first doubt about the old man. At Dahshur the disc and the stone lock together and a far stronger signal answers from other continents. Mira separates them. The local hum stops. The distant signals keep coming.
+At Giza, recovering the copper disc starts a pulse on the cockpit instruments. Mira pushes into the cockpit uninvited and Bogdan is too rattled to throw her out. On the road south the two share their first doubt about the old man. At Aswan the disc and the stone lock together and a far stronger signal answers from other continents. Mira separates them. The local hum stops. The distant signals keep coming.
 
 ### The contract ends
 

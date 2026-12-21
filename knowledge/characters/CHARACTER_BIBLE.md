@@ -87,7 +87,7 @@ Solitude suits him. He can strip an engine down across his workbench, sleep when
 
 ## 1.5 Character Arc Across the Campaign
 
-1. **Act I — The Calling (The Mercenary Contract):** Accepts Mira’s job strictly on verifiable terms—fuel up front, return reserve confirmed. Keeps both passengers at arm’s length; they are clients, not crew. Giza and Dahshur shatter the illusion that this is a routine relic run.
+1. **Act I — The Calling (The Mercenary Contract):** Accepts Mira’s job strictly on verifiable terms—fuel up front, return reserve confirmed. Keeps both passengers at arm’s length; they are clients, not crew. Giza and Aswan shatter the illusion that this is a routine relic run.
 2. **Act II — The Journey (From Skeptic to Reluctant Ally):** Stays past Egypt because the activated hardware proves the threat is real, hostile factions are now closing in, and the evidence points directly at the hidden system behind the wars that ruined his life. Across dangerous runs, he and Mira slowly move past mutual suspicion—learning how the other thinks under fire, trading guarded honesty, and beginning to build real trust.
 3. **Plot Point 2 — The Betrayal (The Triggered Wound):** Discovering the old man’s true identity and that he engineered their meeting hits Bogdan’s deepest scar: *he was following someone else’s orders all along.*
 4. **Act III — The Decision (No Clean Answers):** Stripped of illusions, Bogdan faces the final choice shaped by the evidence and decisions accumulated across the campaign:
@@ -112,7 +112,7 @@ Watching institutions protect comfortable lies right up until the world tore its
 ### Crossing Paths With the Old Man
 As far as Mira knows, she met the old man **by accident** while chasing one of her own historical leads in the wasteland—both turning up at the same half-buried ruin where he casually corrected a damaged inscription she had spent a year decoding.
 
-What hooked her was not blind faith—it was **verification**. The old man knew structural and historical details that existed in no surviving archive, details that lined up directly with the anomalies she had spent years trying to prove. When he pointed her toward Giza and Dahshur, she saw the chance to uncover physical, undeniable proof that her thesis was right. Hiring Bogdan was a calculated, practical move: she needed an armed pilot who could get them past the checkpoints and out alive.
+What hooked her was not blind faith—it was **verification**. The old man knew structural and historical details that existed in no surviving archive, details that lined up directly with the anomalies she had spent years trying to prove. When he pointed her toward Giza and Aswan, she saw the chance to uncover physical, undeniable proof that her thesis was right. Hiring Bogdan was a calculated, practical move: she needed an armed pilot who could get them past the checkpoints and out alive.
 
 ### The Lone Wolf
 Like Bogdan, Mira is a **lone wolf**. She has spent years operating independently, moving between ruins, archives and hostile territories without belonging to any faction or institution. She helps people when they are in immediate danger. Her engine is **proving the truth**: that human history has been orchestrated by an invisible hand of gods, demigods or ancient architects, and exposing the machinery behind it.
@@ -152,7 +152,7 @@ Like Bogdan, Mira is a **lone wolf**. She has spent years operating independentl
 
 ## 2.5 Character Arc Across the Campaign
 
-1. **Act I — The Calling (The Obsessive Client):** Hires Bogdan strictly as a skilled, armed pilot to get her and the old man past the checkpoints to Giza and Dahshur. Guards her research and keeps professional distance. When the Giza and Dahshur pieces react as a live global system, her life’s thesis stops being a theory and becomes terrifyingly real.
+1. **Act I — The Calling (The Obsessive Client):** Hires Bogdan strictly as a skilled, armed pilot to get her and the old man past the checkpoints to Giza and Aswan. Guards her research and keeps professional distance. When the Giza and Aswan pieces react as a live global system, her life’s thesis stops being a theory and becomes terrifyingly real.
 2. **Act II — The Journey (From Rival Lone Wolves to Real Allies):** Pushes the expedition across continents to trace the full scope of the hidden history—from ancient mining operations to engineered obedience and previous collapses. As the danger escalates, she and Bogdan slowly drop their guards: she learns to respect his tactical judgment and survival instincts, while he starts taking her historical evidence seriously. By late Act II, mutual recognition and hard-earned trust have formed—just in time for her own forensic work to expose the old man’s slip on the first destruction.
 3. **Plot Point 2 — The Betrayal (The Weaponized Obsession):** Realizing the old man didn’t just answer her questions—he staged their "accidental" meeting, used her obsession, selected her for her bloodline, and steered her into assembling a planet-killing reset—shatters her confidence in her own independence.
 4. **Act III — The Decision (Facing the Consequences of Truth):** Proving the invisible hand exists was never the finish line. Now Mira has to confront the moral cost of what she uncovered—weighing Reset, Refusal or stepping back on her own terms, independent of both the old man’s design and Bogdan’s final call.
@@ -236,5 +236,5 @@ Use this matrix as the default filter whenever designing a new mission, faction 
 
 - **Bogdan’s visual grammar:** Warm amber/gold instrument light across weathered features; worn flight gear; scarred, oil-stained hands on throttles, weapons and charts; framed often in the cockpit or against open hangar light.
 - **Mira’s visual grammar:** Worn red overshirt; copper/bronze warm tones; field satchel, notebooks and annotated maps; intense forward posture when inspecting a site or catching a contradiction.
-- **Splash / comic-panel triggers:** Reserve full-width illustrated panels for major turning points (first live activation at Giza/Dahshur, the first real drop of armor between two lone wolves in Act II, the old man’s unmasking, and the Act III decision at the controls).
+- **Splash / comic-panel triggers:** Reserve full-width illustrated panels for major turning points (first live activation at Giza/Aswan, the first real drop of armor between two lone wolves in Act II, the old man’s unmasking, and the Act III decision at the controls).
 - **Audio cues:** Bogdan is anchored to engine rhythm, mechanical switches and deliberate silence; Mira is anchored to turning pages, boots on stone, field equipment and the low acoustic resonance of ancient chambers.

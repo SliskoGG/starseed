@@ -91,7 +91,7 @@ This is the single most important writing rule for the old man:
 ### Uncanny Slips (Foreshadowing for Attentive Players)
 On Run 1, these sound bizarre or senile; on Run 2 (or after the Act II unmasking), every one of them clicks into place:
 1. **Acoustic ear:** Outside Bogdan’s hangar, he hears the subtle repair on the port engine before anyone opens the door.
-2. **Weather memory:** Asked what happens when the Giza disc and Dahshur stone meet, he says *"The last time, it rained here for forty days"*—and leaves a strange silence, as if hearing water rise against roofs nobody alive has seen.
+2. **Weather memory:** Asked what happens when the Giza disc and Aswan stone meet, he says *"The last time, it rained here for forty days"*—and leaves a strange silence, as if hearing water rise against roofs nobody alive has seen.
 3. **Instant alignment:** At Giza, he rotates Mira’s sketch without looking at the compass until a carved edge lines up with a cut in the bedrock, then walks straight toward the shadow.
 4. **The Unmasking Slip (Late Act II):** While Mira reconstructs a damaged record of the first civilization’s destruction, he casually corrects the sequence of two technical steps *before* she finishes translating the broken section. When she freezes and demands to know how he knew, the mask finally drops.
 
@@ -106,7 +106,7 @@ On Run 1, these sound bizarre or senile; on Run 2 (or after the Act II unmasking
 
 ### With Bogdan
 - **What he sees in him:** A global war veteran who knows the real cost of spending lives—and whose allergy to authority makes him impossible to command.
-- **How he nudges him:** He leaves Bogdan his rank and his pride. He steers Mira to the hangar, knowing that live hardware under Giza and Dahshur will keep Bogdan flying: a loaded weapon, left in the dark.
+- **How he nudges him:** He leaves Bogdan his rank and his pride. He steers Mira to the hangar, knowing that live hardware under Giza and Aswan will keep Bogdan flying: a loaded weapon, left in the dark.
 - **His constant doubt:** Bogdan’s default read for most of Act I and early Act II is that the old man is either a dangerous con artist running an op or a senile lunatic Mira dragged onto his deck.
 
 ### With Both Together
@@ -119,7 +119,7 @@ On Run 1, these sound bizarre or senile; on Run 2 (or after the Act II unmasking
 
 | Phase | How He Plays the Room | What Bogdan & Mira Think | What He Actually Reveals |
 |---|---|---|---|
-| **Act I: The Calling** | Frail, cryptic passenger; speaks rarely and often sideways | *"Is this guy a fraud, a senile drifter, or someone who knows something dangerous?"* | Engine remark, forty-day rain line, silent spatial alignment at Giza/Dahshur |
+| **Act I: The Calling** | Frail, cryptic passenger; speaks rarely and often sideways | *"Is this guy a fraud, a senile drifter, or someone who knows something dangerous?"* | Engine remark, forty-day rain line, silent spatial alignment at Giza/Aswan |
 | **Early–Mid Act II: The Journey** | Unreadable guide; drops high-level observations that only make sense much later | Growing unease—his "ramblings" keep predicting real hazards and buried machinery | Fragmented clues about resonance, ancient mines and recurring collapses—never the full picture |
 | **Late Act II: The Unmasking** | Cornered by Mira’s translation and Archive contradictions; stops deflecting | Shock and betrayal—realizing his "senility" was distance, not confusion, and that he nudged them here deliberately | His Anunnaki origins, the obedience gene, past collapses, why he is dying, and what the pyramid network really does |
 | **Act III: The Last Decision** | A dying elder, stripped of tricks, facing two equals | Forced to judge his "one good decision" on its real cost, not his authority | Dies regardless of their choice. On **Reset**: passes on rebuilding knowledge as the immediate shift begins. On **Refusal / Inaction**: dies quietly without forcing their hand—his era of deciding for humanity is over |

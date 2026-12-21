@@ -14,7 +14,7 @@ A clean, scene-by-scene treatment and Mission 1 gameplay breakdown covering the 
 ### Scene 2 — The Contract *(Opening Cinematic)*
 - **Location:** Bogdan’s hangar.
 - **Goal:** Introduce Mira and the old man, establish the paid Egypt contract cleanly, and show their distinct personalities without forced drama.
-- **What happens:** Clients come to Bogdan for transport jobs all the time, so when footsteps approach the hangar, he stays calm and wipes his hands on a rag. **Mira** walks in first with a field satchel, followed by **the old man** in a heavy wool coat. Mira keeps it businesslike: she needs an armed pilot to fly them south to two sites in Egypt—**Giza**, then **Dahshur**. Bogdan does not interrogate her about what she is looking for or why; he is a paid pilot, not a researcher. He asks only about the route, checkpoints, and payment. Mira offers fuel canisters, a rifle, and ammunition up front, plus an extra hidden fuel canister waiting at the south airstrip. While Bogdan checks the numbers, the old man wanders near the cruiser’s hull and makes one strange, high-altitude remark about the metal and the desert below—something so sideways that Bogdan briefly wonders if Mira brought a senile old drifter along, then shrugs it off. Paid fuel is paid fuel. He accepts the contract and tells both passengers to keep to the passenger bay away from his flight controls.
+- **What happens:** Clients come to Bogdan for transport jobs all the time, so when footsteps approach the hangar, he stays calm and wipes his hands on a rag. **Mira** walks in first with a field satchel, followed by **the old man** in a heavy wool coat. Mira keeps it businesslike: she needs an armed pilot to fly them south to two sites in Egypt—**Giza**, then **Aswan**, 800 kilometers south. Bogdan does not interrogate her about what she is looking for or why; he is a paid pilot, not a researcher. He asks only about the route, checkpoints, and payment. Mira offers fuel canisters, a rifle, and ammunition up front, plus an extra hidden fuel canister waiting at the south airstrip. While Bogdan checks the numbers, the old man wanders near the cruiser’s hull and makes one strange, high-altitude remark about the metal and the desert below—something so sideways that Bogdan briefly wonders if Mira brought a senile old drifter along, then shrugs it off. Paid fuel is paid fuel. He accepts the contract and tells both passengers to keep to the passenger bay away from his flight controls.
 
 ### Scene 3 — Beginning of the Game: Starting Ship & Map Launch *(Interactive — Hangar → Bridge)*
 - **Location:** Hangar bay → Commander’s Bridge (Egypt Sector Map).
@@ -40,15 +40,15 @@ A clean, scene-by-scene treatment and Mission 1 gameplay breakdown covering the 
 
 ### Scene 7 — The Road South *(Leg 4 · 2-Option Parallel Fork)*
 - **Location:** Choose **1 of 2** parallel destinations (**Seventeen Seconds** *or* **The Red Dune**). Choosing one permanently blocks the other for this run.
-- **Goal:** Force a clean discovery-vs.-resources choice before Dahshur and give Bogdan and Mira their first shared doubt about the old man.
+- **Goal:** Force a clean discovery-vs.-resources choice before Aswan and give Bogdan and Mira their first shared doubt about the old man.
 - **What happens:**
-  - **Option A — Seventeen Seconds (Dry Spillway Relay):** A lone pump pings every 17 seconds above a dry channel while a deeper pulse answers underground. Repair the relay for Guardian intel, record the echo (**Archive Entry #3**, stabilizing Dahshur’s vault), or leave. Afterward, Mira admits to Bogdan she still isn’t sure if the old man is brilliant or losing his mind.
+  - **Option A — Seventeen Seconds (Dry Spillway Relay):** A lone pump pings every 17 seconds above a dry channel while a deeper pulse answers underground. Repair the relay for Guardian intel, record the echo (**Archive Entry #3**, stabilizing Aswan’s vault), or leave. Afterward, Mira admits to Bogdan she still isn’t sure if the old man is brilliant or losing his mind.
   - **Option B — The Red Dune (Unlisted Wreckage Camp):** Half-buried survey wreck surrounded by Unlisted scavengers. Trade quietly for Fuel and Parts, register their camp for medical aid (exposing them to collectors later), or fight rival raiders for Parts and a Ship Equipment Module.
 
-### Scene 8 — Dahshur Vault & Sector Climax *(Leg 5 · Mandatory)*
-- **Location:** Lower vault of the Bent Pyramid → Dust-storm airspace → Commander’s Bridge.
+### Scene 8 — Aswan Vault & Sector Climax *(Leg 5 · Mandatory)*
+- **Location:** Lower vault in the Aswan quarries, 800 kilometers south of Giza → Dust-storm airspace → Commander’s Bridge.
 - **Goal:** Join the two artifacts, trigger the global signal, test tactical mastery in the Sector Guardian battle, and pivot from a paid transport job into the wider campaign.
-- **What happens:** Both Leg 4 paths converge at Dahshur (**-1 Fuel**). Inside the lower vault, the Giza copper disc and Dahshur stone lock together—awakening a vastly stronger answering pulse from across multiple continents. Separating them stops the local hum, **but the distant signals keep pulsing back.** The old man shows a fleeting moment of exhausted relief (*"Still awake. Good"*). Exiting Dahshur, the cruiser faces the **Egypt Sector Guardian** in tactical combat.
+- **What happens:** Both Leg 4 paths converge at Aswan (**-1 Fuel**). Inside the lower vault, the Giza copper disc and Aswan stone lock together—awakening a vastly stronger answering pulse from across multiple continents. Separating them stops the local hum, **but the distant signals keep pulsing back.** The old man shows a fleeting moment of exhausted relief (*"Still awake. Good"*). Exiting Aswan, the cruiser faces the **Egypt Sector Guardian** in tactical combat.
 - **Ending Beat (Bridge Debrief):** Escaping Egypt awards the first **XP Technology Upgrade Choice** and opens the Global Earth Map. Bogdan says the contract is done—until Mira plots the answering pings and three of the strongest signals light up the exact theaters where Bogdan fought his global wars, including his cratered headquarters. The old man mutters: *"You thought they were fighting over border lines. Look at where they dug the foundations."* With hostile factions now broadcasting Bogdan’s ship signature, the Egypt contract ends and the real expedition begins.
 
 ---
@@ -94,7 +94,7 @@ Starting ship begins with **6 Fuel** (plus **+1 Fuel** canister recovered at Sou
 - **Flight 2 (Leg 2 — 2-Option Fork):** South Airstrip → **Gate Four** *OR* **Sister Miriam’s Cistern** *(-1 Fuel; unchosen stop is blocked)*
 - **Flight 3 (Leg 3):** Leg 2 → **The Giza Plateau** *(-1 Fuel)*
 - **Flight 4 (Leg 4 — 2-Option Fork):** Giza → **Seventeen Seconds** *OR* **The Red Dune** *(-1 Fuel; unchosen stop is blocked)*
-- **Flight 5 (Leg 5):** Leg 4 → **Dahshur Vault & Egypt Sector Guardian Climax** *(-1 Fuel)*
+- **Flight 5 (Leg 5):** Leg 4 → **Aswan Vault & Egypt Sector Guardian Climax** *(-1 Fuel)*
 
 ---
 
@@ -132,13 +132,13 @@ Starting ship begins with **6 Fuel** (plus **+1 Fuel** canister recovered at Sou
 - **Cockpit Beat:** The disc emits a rhythmic low-frequency pulse across Bogdan’s instruments; Mira pushes through the cockpit hatch uninvited, and Bogdan is too rattled by the live hardware to throw her out.
 - **Mandatory Combat Warm-Up:** Departing Giza, two lightweight recon drones intercept the cruiser—teaching Tactical Pause and counters before the sector boss.
 
-### LEG 4 — The Road South to Dahshur *(Flight 4 · Choose 1 of 2 Parallel Stops)*
+### LEG 4 — The Road South to Aswan *(Flight 4 · Choose 1 of 2 Parallel Stops)*
 
 #### Option A — **Seventeen Seconds (The Dry Spillway)** *(Discovery / Archive Node)*
 - **Observable Cue:** A lone pump turning above a dry channel, pinging every **17 seconds**, with a deeper pulse answering underground.
 - **Choices:**
   - *Repair the Relay (-3 Parts):* Restores local warning frequency; operator provides tactical intel on the Guardian’s opening cooldown.
-  - *Record the Subterranean Echo (Risk Patrol Contact):* Captures **Expedition Evidence + Archive Entry #3 (Dual-Frequency Resonance)**—stabilizes Dahshur’s vault in *this run*.
+  - *Record the Subterranean Echo (Risk Patrol Contact):* Captures **Expedition Evidence + Archive Entry #3 (Dual-Frequency Resonance)**—stabilizes Aswan’s vault in *this run*.
   - *Leave Immediately:* Zero cost, forfeits intel and Archive entry.
 - **Blocked if skipped:** The Red Dune becomes unreachable.
 
@@ -150,9 +150,9 @@ Starting ship begins with **6 Fuel** (plus **+1 Fuel** canister recovered at Sou
   - *Aggressive Salvage (Combat):* Fight rival raiders for **+6 Parts** and a **Ship Equipment Module**.
 - **Blocked if skipped:** Seventeen Seconds becomes unreachable.
 
-### LEG 5 — Dahshur: The Bent Pyramid Vault & Sector Climax *(Mandatory · Flight 5)*
-- **Part 1 — Joining the Stone:** Bringing the Giza copper disc close to the Dahshur stone wakes the matching interval (stabilized if *Seventeen Seconds* was recorded this run; otherwise **-4 Hull** or **-3 Parts** dampener). When joined, a vastly stronger signal answers from across multiple continents—and keeps pulsing even after Mira separates them. The old man shows exhausted relief: *"Still awake. Good."*
-- **Part 2 — Egypt Sector Guardian Battle:** Departing Dahshur, an awakened ancient sentinel intercepts the cruiser, testing telegraphed **Transmitter / Energy Drain** interruption via Tactical Pause.
+### LEG 5 — Aswan: The Quarry Vault & Sector Climax *(Mandatory · Flight 5 · 800 kilometers south of Giza)*
+- **Part 1 — Joining the Stone:** Bringing the Giza copper disc close to the Aswan stone wakes the matching interval (stabilized if *Seventeen Seconds* was recorded this run; otherwise **-4 Hull** or **-3 Parts** dampener). When joined, a vastly stronger signal answers from across multiple continents—and keeps pulsing even after Mira separates them. The old man shows exhausted relief: *"Still awake. Good."*
+- **Part 2 — Egypt Sector Guardian Battle:** Departing Aswan, an awakened ancient sentinel intercepts the cruiser, testing telegraphed **Transmitter / Energy Drain** interruption via Tactical Pause.
 - **Part 3 — Chapter I Debrief:** Grants the first **XP Technology Upgrade Choice** and opens the Global Earth Map. Three of the strongest answering signals light up the exact global theaters where Bogdan fought—including his cratered headquarters. The old man mutters: *"You thought they were fighting over border lines. Look at where they dug the foundations."*
 
 ---
@@ -165,5 +165,5 @@ Starting ship begins with **6 Fuel** (plus **+1 Fuel** canister recovered at Sou
 |---|---|---|---|
 | **#1 — Aquifer & Shaft Survey** | Sister Miriam’s Cistern | Reveals Giza’s shafts are industrial, not tombs | Cross-references with Chapter II–III water/power nodes in the Archive reader |
 | **#2 — Resonant Housing Schematic** | Giza (Clean Braced Extraction) | Shows the copper disc is a tuning key | Unlocks a new **Hangar Starting Equipment** option for future runs |
-| **#3 — Dual-Frequency Resonance** | Seventeen Seconds (Record Echo) | Stabilizes the Dahshur vault safely in *this run* | Connects to global resonance entries in the Archive |
-| **#4 — Global Network Ping** | Dahshur (Mandatory) | Proves distant continents are answering Egypt | Anchors the Global Earth Map & Archive timeline |
+| **#3 — Dual-Frequency Resonance** | Seventeen Seconds (Record Echo) | Stabilizes the Aswan vault safely in *this run* | Connects to global resonance entries in the Archive |
+| **#4 — Global Network Ping** | Aswan (Mandatory) | Proves distant continents are answering Egypt | Anchors the Global Earth Map & Archive timeline |

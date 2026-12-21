@@ -4,9 +4,9 @@ Single-player. You command a freight ship on Earth in 2087. Fuel is short. The m
 
 ## The opening job
 
-Bogdan Voss, 58, flies freight alone from his hangar. Mira, 31, a historian working on her own, hires him to fly her and an old man to two pyramids in Egypt: **Giza first, then Dahshur**. A copper disc is buried under one. A stone is buried under the other. She says the two pieces fit. She pays with fuel, a rifle and ammunition, and tells him one more fuel canister is hidden at the south airstrip.
+Bogdan Voss, 58, flies freight alone from his hangar. Mira, 31, a historian working on her own, hires him to fly her and an old man to two sites in Egypt: **Giza first, then Aswan, 800 kilometers south**. A copper disc is buried under the pyramid at Giza. A stone is buried in the quarries at Aswan. She says the two pieces fit. She pays with fuel, a rifle and ammunition, and tells him one more fuel canister is hidden at the south airstrip.
 
-That trip is the first playable sector. Five flights. Twice you pick one stop and the other stays closed for this attempt. The sector ends at Dahshur, where the pieces are joined and the ship fights the sector guardian.
+That trip is the first playable sector. Five flights. Twice you pick one stop and the other stays closed for this attempt. The sector ends at Aswan, where the pieces are joined and the ship fights the sector guardian.
 
 ## What you do on a flight
 
@@ -20,7 +20,7 @@ That trip is the first playable sector. Five flights. Twice you pick one stop an
 
 ## After Egypt
 
-Joining the disc and the stone wakes answering signals on other continents, including places where Bogdan fought his wars. The paid job ends on the bridge after Dahshur. The campaign follows those signals. The history, who the old man is, and the three endings are in the [campaign](story/STORY.md). That file contains the full plot.
+Joining the disc and the stone wakes answering signals on other continents, including places where Bogdan fought his wars. The paid job ends on the bridge after Aswan. The campaign follows those signals. The history, who the old man is, and the three endings are in the [campaign](story/STORY.md). That file contains the full plot.
 
 ## If you lose, and if you finish
 

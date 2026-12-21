@@ -368,7 +368,7 @@ const NODES = [
     blocks: [],
     location: "Bogdan’s lone hangar (2087)",
     goal: "Accept Mira’s Egypt contract and launch the playable game with the basic starting ship.",
-    summary: "Mira hires Bogdan on straight mercenary terms to fly her and the old man to Giza and Dahshur. On the first run, only the Standard Freight Cruiser with basic gear is available—nothing else is configurable yet. Launching opens the Egypt Sector Map.",
+    summary: "Mira hires Bogdan on straight mercenary terms to fly her and the old man to Giza and Aswan. On the first run, only the Standard Freight Cruiser with basic gear is available—nothing else is configurable yet. Launching opens the Egypt Sector Map.",
     choices: [
       { name: "Launch Starting Ship", effect: "Starts Egypt Run with 6 Fuel, 30 Hull, 5 Parts. Directs player to the Egypt Sector Map." }
     ],
@@ -490,14 +490,14 @@ const NODES = [
     type: "Fork",
     fuelCost: 1,
     fuelDelta: 0,
-    next: ["dahshur"],
+    next: ["aswan"],
     blocks: ["reddune"],
     location: "Lone pump pinging every 17 seconds above a dry channel",
-    goal: "Reward investigation with Dahshur vault protection and Archive evidence.",
+    goal: "Reward investigation with Aswan vault protection and Archive evidence.",
     summary: "A relay pings every 17 seconds while a deeper pulse answers from underground. Choosing Seventeen Seconds permanently blocks The Red Dune for this run.",
     choices: [
-      { name: "Repair the Relay (-3 Parts)", effect: "Operator provides tactical intel on the Dahshur Guardian’s opening cooldown." },
-      { name: "Record Subterranean Echo", effect: "Captures Archive #3 & stabilizes the Dahshur vault safely in this run (patrol risk)." },
+      { name: "Repair the Relay (-3 Parts)", effect: "Operator provides tactical intel on the Aswan Guardian’s opening cooldown." },
+      { name: "Record Subterranean Echo", effect: "Captures Archive #3 & stabilizes the Aswan vault safely in this run (patrol risk)." },
       { name: "Leave Immediately", effect: "Zero cost, forfeits intel and Archive entry." }
     ],
     trio: {
@@ -516,7 +516,7 @@ const NODES = [
     type: "Fork",
     fuelCost: 1,
     fuelDelta: 0,
-    next: ["dahshur"],
+    next: ["aswan"],
     blocks: ["seventeen"],
     location: "Half-buried survey aircraft surrounded by Unlisted scavengers",
     goal: "Provide resource recovery, a visibility-vs.-survival dilemma, or combat gear.",
@@ -534,19 +534,19 @@ const NODES = [
     archive: "None (Resource/Equipment Focus)"
   },
   {
-    id: "dahshur",
+    id: "aswan",
     col: 5,
     legLabel: "LEG 5 · CLIMAX",
-    title: "Dahshur Vault",
+    title: "Aswan Vault",
     subtitle: "Joining & Sector Guardian",
     type: "Climax",
     fuelCost: 1,
     fuelDelta: 0,
     next: [],
     blocks: [],
-    location: "Lower vault of the Bent Pyramid → Dust-storm airspace → Bridge",
+    location: "Lower vault in the Aswan quarries, 800 kilometers south of Giza → Dust-storm airspace → Bridge",
     goal: "Join the artifacts, trigger the global signal, defeat the Sector Guardian, and launch Chapter II.",
-    summary: "Both Leg 4 paths converge at Dahshur. Joining the Giza copper disc and Dahshur stone wakes a vastly stronger pulse from across continents—and it keeps answering even after Mira separates them. Exiting Dahshur triggers the Egypt Sector Guardian battle.",
+    summary: "Both Leg 4 paths converge at Aswan. Joining the Giza copper disc and Aswan stone wakes a vastly stronger pulse from across continents—and it keeps answering even after Mira separates them. Exiting Aswan triggers the Egypt Sector Guardian battle.",
     choices: [
       { name: "Join the Artifacts", effect: "Clean if Seventeen Seconds was recorded this run; otherwise -4 Hull or -3 Parts dampener." },
       { name: "Egypt Sector Guardian (Boss)", effect: "Telegraphed Transmitter/Energy Drain battle testing Tactical Pause mastery." },
@@ -717,7 +717,7 @@ function renderDetail() {
 
     <div class="actions">
       ${status === "available" ? `<button class="btn" id="commit-btn" ${canCommit ? "" : "disabled"}>Commit Flight (-${node.fuelCost} Fuel)</button>` : ""}
-      ${node.id === "dahshur" && status === "visited" ? `<button class="btn secondary" id="replay-btn">Test Another Path</button>` : ""}
+      ${node.id === "aswan" && status === "visited" ? `<button class="btn secondary" id="replay-btn">Test Another Path</button>` : ""}
     </div>
 
     <div class="section">

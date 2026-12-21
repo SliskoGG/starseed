@@ -20,7 +20,7 @@ STARSEED grounds those decisions in recognizable terrestrial geography. A water 
 
 ## Campaign structure
 
-1. **The contract.** Establish scarcity through a practical flight decision. Travel to Giza first, then south to Dahshur. A copper disc and a stone recovered across the two sites fit together. The second site gives the player a reason to reconsider the first.
+1. **The contract.** Establish scarcity through a practical flight decision. Travel to Giza first, then 800 kilometers south to Aswan. A copper disc and a stone recovered across the two sites fit together. The second site gives the player a reason to reconsider the first.
 2. **The expedition.** Cross distinct regions of Earth. Settlements need help, competing groups want access to the sites, and guardians protect the route onward. Introduce the possibility of recurring collapse through evidence before asking the player to judge it. Mira and the unnamed guide need not agree.
 3. **The decision.** When the crew learns the network's purpose, give them time to compare their evidence with what the guide claims. The [campaign](../story/STORY.md) defines three endings: Reset, Refusal and conditional Inaction. Refusal and Inaction still need their own treatments.
 
@@ -71,7 +71,7 @@ Within an expedition, ship selection establishes strengths, equipment changes av
 
 ### Failure: the sector is the run
 
-A run is one attempt at a sector. Egypt is the first sector. Losing a run restarts that sector from its first stop with the optional stops reshuffled. The story, the sectors already cleared and everything the crew carried into the sector are kept. Nobody replays the opening because they lost at Dahshur.
+A run is one attempt at a sector. Egypt is the first sector. Losing a run restarts that sector from its first stop with the optional stops reshuffled. The story, the sectors already cleared and everything the crew carried into the sector are kept. Nobody replays the opening because they lost at Aswan.
 
 On the forgiving difficulty, defeat first offers a restored-hull battle retry. On the strict difficulty, defeat ends the run. Explain the policy at selection. The results screen should identify the final threat, losses, discoveries and unlocks.
 

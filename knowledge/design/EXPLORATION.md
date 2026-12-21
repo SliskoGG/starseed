@@ -6,7 +6,7 @@ Exploration asks the commander to choose which part of Earth to investigate, wha
 
 The Earth map establishes geography and the expedition objective. The journey crosses sectors in story order, Egypt first; "region" in this document means the same thing. A sector presents reachable destinations, called stops; a stop resolves into an authored mission or encounter. The bridge connects these scales without requiring the player to walk between controls.
 
-Giza precedes Dahshur. The journey south connects two discoveries: a copper disc and a stone that fit together. Preserve that sequence across every route. The first visit must establish a question the second can answer even if the player skips every optional investigation.
+Giza precedes Aswan, 800 kilometers south. The journey south connects two discoveries: a copper disc and a stone that fit together. Preserve that sequence across every route. The first visit must establish a question the second can answer even if the player skips every optional investigation.
 
 Use fixed landmarks for story continuity and variable approaches for replay. A settlement, distress signal, wreck or patrol can compete for the same stop. A guardian controls regional passage. A region should be recognizable through its terrain, inhabitants, hazards and available supplies before its name appears.
 
@@ -67,7 +67,7 @@ A useful consequence has an immediate result and a later witness. Show the parts
 
 ## Worked example: Seventeen Seconds
 
-The stop on the road south from Giza is specified in the [Egypt treatment](../story/CAMPAIGN_TREATMENT_EGYPT.md). It illustrates the rules above: it opens on an observable cue, pairs an uncertain record against dependable salvage, always offers a way to leave, and changes what the player recognizes at Dahshur without deciding whether the instrument works.
+The stop on the road south from Giza is specified in the [Egypt treatment](../story/CAMPAIGN_TREATMENT_EGYPT.md). It illustrates the rules above: it opens on an observable cue, pairs an uncertain record against dependable salvage, always offers a way to leave, and changes what the player recognizes at Aswan without deciding whether the instrument works.
 
 ## Resolution and validation
 

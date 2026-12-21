@@ -80,11 +80,11 @@ Long enough to see you can fly. We need you to get us past the checkpoints.
 
 **01:32   Mira**
 
-First stop, Giza. Then south to Dahshur.
+First stop, Giza. Then south to Aswan.
 
 **01:37   Mira**
 
-A copper disc under one pyramid. A stone under the other. They fit together.
+A copper disc under the pyramid at Giza. A stone in the quarries at Aswan, 800 kilometers south. They fit together.
 
 **01:45   Bogdan**
 
