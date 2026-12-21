@@ -137,7 +137,7 @@ Like Bogdan, Mira is a **lone wolf**. She has spent years operating independentl
 - **In the field:** Focused, sharp and fearless around ruins and anomalies. She will step into an unstable chamber to verify an alignment or copy a damaged inscription before worrying about the exit clock.
 - **With people:** Direct, guarded and unsentimental at first. She does not waste time on small talk, though she pays close attention to local myths, oral histories and faction lore because they often hide real historical clues. When innocents are in immediate danger, she steps up to help or protect them—without pretending she is out here to save everyone.
 - **Coping mechanisms:** Burying herself in evidence, cross-referencing timelines, arguing with theories out loud, turning fear into analytical focus.
-- **Primary flaw (Obsession over caution):** Her need to prove she was right can pull the expedition into unnecessary danger, and it blinds her during Act I and early Act II to the fact that the old man isn’t merely a source—he is the author of the system she is investigating.
+- **Primary flaw (Obsession over caution):** Her need to prove she was right can pull the expedition into unnecessary danger, and it blinds her during Act I and early Act II to the fact that the old man isn’t merely a source—he is the last steward of the system she is investigating.
 - **Red line:** **Being used to bury or rewrite the truth.** Once she realizes the old man manipulated her obsession to assemble a doomsday machine, she refuses to let anyone—the old man or Bogdan—control the narrative or lie about what happened.
 
 ## 2.4 Voice, Speech Patterns & Dialogue Rules
@@ -234,7 +234,7 @@ Use this matrix as the default filter whenever designing a new mission, faction 
 | **Crew injury, exhaustion or casualties** | Hits his oldest military scar—tightens risk tolerance immediately, pulls back into grim silence and mechanical work | Balances genuine grief with a stubborn refusal to let someone’s sacrifice yield nothing |
 | **Recruiting a crew specialist** | Judges strictly by field competence, discipline under fire and whether they create dead weight aboard ship | Judges by what specialized knowledge they bring (tech, ruins, factions) and whether they can think for themselves |
 | **Uncovering contradictory Archive records** | Skeptical until tied to working hardware or tactical impact—*"Show me what it actually does."* | Energized—cross-references the contradiction immediately and uses it to pressure the old man’s version of events |
-| **Confronting the old man’s evasions** | Treats him like an officer withholding mission intelligence; demands straight operational terms | Treats him like a primary source who is editing the record; catches his historical slips and corners him on facts |
+| **Confronting the old man’s evasions** | Treats him like either a senile drifter or an officer running a hidden op; demands straight operational terms | Torn between awe at his impossible knowledge and deep suspicion that he is steering her—or losing his mind; pins him down on hard facts |
 
 ## 4.3 Presentation, Portrait & Audio Cues (For Art & UI Teams)
 

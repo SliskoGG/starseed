@@ -35,6 +35,7 @@ The design draws on **Crying Suns** for the rhythm of command, expedition and di
 - [Characters](CHARACTERS.md) — narrative portraits of the cast, the household of Anu and the people of the mines.
 - [Character Bible (Bogdan & Mira)](CHARACTER_BIBLE.md) — deep behavioral, psychological, relationship and interaction baseline for the two human leads.
 - [The Old Man](THE_OLD_MAN.md) — standalone spoiler dossier covering the guide's dual identity, history, manipulation dynamics and writing rules.
+- [Campaign treatment & Mission 1 (Egypt)](CAMPAIGN_TREATMENT_EGYPT.md) — updated storyline treatment, opening sequence revision, three ship configurations and the complete Egypt vertical slice.
 - [Opening treatment](TREATMENT.md) — the experience from first image through the first playable mission.
 - [Spoken script](SCRIPT.md) — exact lines of the recorded English preview, separate from new scene proposals.
 

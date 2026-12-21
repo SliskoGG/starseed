@@ -2,7 +2,7 @@
 
 **STANDALONE WRITER & DESIGNER REFERENCE · FULL SPOILERS**
 
-This document is the deep behavioral, psychological and narrative baseline for STARSEED’s third traveler: **the old man**. It is kept separate from [the Character Bible](CHARACTER_BIBLE.md) because his true identity is a campaign-level revelation and his dramatic function—mentor, architect, manipulator and penitent—operates on a completely different scale from Bogdan and Mira.
+This document is the deep behavioral, psychological and narrative baseline for STARSEED’s third traveler: **the old man**. It is kept separate from [the Character Bible](CHARACTER_BIBLE.md) because his true identity is a campaign-level revelation and his dramatic function—unreadable architect, quiet manipulator and dying elder—operates on a completely different plane from Bogdan and Mira.
 
 ---
 
@@ -10,147 +10,130 @@ This document is the deep behavioral, psychological and narrative baseline for S
 
 > **THE NAME "ENKI" BELONGS IN WRITERS’ HISTORY ONLY.**
 
-Even after he confesses what he is, what he built and what he destroyed, he remains **the old man** in:
+Even after his origins and role become clear, he remains **the old man** in:
 - All spoken dialogue and voice-over
 - Subtitles, captions and comic panels
 - UI labels, Archive entries and mission logs
 - In-world credits and settlement reports
 
-**Why this rule exists:** STARSEED’s climax is not a mythology trivia reveal. Calling him "Enki" in dialogue turns a devastating moral confrontation into a comic-book name-drop. The recognition that matters to Bogdan, Mira and the player is **whose hands built the machine, broke the first cities, fed Mira the buried evidence and arranged the room they are standing in**.
+**Why this rule exists:** STARSEED’s climax is not a mythology trivia reveal. Calling him "Enki" in dialogue turns a haunting moral confrontation into a comic-book name-drop. The recognition that matters to Bogdan, Mira and the player is **whose lineage built the machine, whose hands kept it waiting, and who quietly nudged both of them into the room they are standing in**.
 
-*(Within this internal dossier, "Enki" is used only when referring to his ancient pre-2087 history.)*
+*(Within this internal dossier, "Enki" is used only when referring to his ancient Anunnaki lineage and pre-2087 history.)*
 
 ---
 
-## 2. Dual Identity: The Mask vs. The Reality
+## 2. Age, Timeline & What He Actually Is
 
-### The Mask (What the Player Meets in Act I)
+> **CRITICAL CANON CORRECTION:** **He is NOT 450,000 years old.**
+
+Keep the timeline crisp and accurate across all future documents:
+- **Around 450,000 years ago** is when the **Anunnaki era on Earth began**. They arrived, brought genetic material, and ran biological and environmental experiments for **thousands of years** before the Igigi miners revolted.
+- Only **after** the Igigi rebellion created the need for a more servant-oriented humanoid did they engineer modern humans—mixing DNA within the Anunnaki line and instilling the **obedience and religion gene** into human DNA.
+- **The old man himself** is an ancient surviving Anunnaki carrying that institutional memory, guilt and lineage—not a 450,000-year-old immortal. Keep a clear boundary between **institutional/lineage memory** (the initial arrival, the early genetic experiments, the Igigi revolt and the Genesis Project) and **what he personally lived through and maintained** (later-era network upkeep, guiding the Danube resistance communities, and watching the third civilization decay toward 2087). Crucially, **he is now at the natural end of his life cycle.**
+
+### Not a Martyr — A Dying Elder Making One Good Decision
+Do **not** write him as a dramatic martyr sacrificing himself to power a machine. He is **already dying of natural old age** at the end of his life cycle—and his life ends regardless of whether Bogdan and Mira choose **Reset**, **Refusal**, or **Inaction**.
+
+That biological deadline is *why* he is moving now. Before his time runs out, he wants to make **one good decision** for humanity—a species he genuinely believes has immense potential as a **standalone civilization**, if it can finally shake off the obedience programming his people planted in its blood.
+
+---
+
+## 3. Dual Identity: The Mask vs. The Reality
+
+### What Bogdan, Mira and the Player Experience
 - **Appearance:** A frail, unhurried elderly man traveling in a heavy wool coat far too warm for the climate, with the lining coming loose under one arm.
-- **Presence:** Quiet, observant, physically non-threatening. Never raises his voice, never pulls rank, never demands to be believed.
-- **Credentials:** He does not ask for faith; he supplies precise, verifiable structural and historical details about buried sites that match Mira’s suppressed research—details no surviving archive contains. That concrete verification hooks Mira’s obsession, which leads her to hire Bogdan’s ship on verifiable mercenary terms.
+- **The Perpetual Doubt:** Throughout Acts I and II, **both Mira and Bogdan are constantly unsure what he is actually about and what his background really is.** One minute he drops an impossibly precise structural detail about a buried chamber; the next minute he makes an offhand remark so cryptic, sideways or disconnected from the immediate crisis that **both characters—and the player—are left thinking: *"What the hell is he talking about? Is he just a senile, crazy old guy?"***
+- **Credentials:** He never asks for faith. He simply knows specific, verifiable details about ancient sites that line up with Mira’s suppressed research—just enough to keep her hooked, even while his behavior makes Bogdan suspect he’s either losing his mind or running a con.
 
-### The Reality (What Exists Behind the Eyes)
-- **True nature:** The last surviving Anunnaki on Earth—over **450,000 years old**, firstborn son of King Anu of Nibiru, master geneticist, engineer and former co-architect of humanity.
-- **Historical weight:** He won the vote to give humans intelligence and consciousness. He also destroyed the first human civilization in grief and rage. He stayed behind when his people abandoned Earth, guided the Danube/Slavic renaissance, watched three civilizations burn down to 2087, and has now engineered one final, catastrophic reset—knowing it will kill billions and consume his own life to power it.
-
----
-
-## 3. 450,000 Years of Psychology: Deep Background
-
-To write the old man well, never play him as a flat "wise sage" or a mustache-twirling "secret villain." He is an **ancient engineer carrying four layers of unresolved guilt**, each of which still shapes how he speaks and acts in 2087.
-
-### Layer 1: The Disinherited Firstborn (Nibiru & the Household of Anu)
-Enki was Anu’s eldest son and greatest mind—the one his father turned to whenever something had to be invented that had never existed before. Yet his mother was not Anu’s official queen, so his younger brother **Enlil** held lawful succession. At family meals, servants literally reached *past* Enki to fill Enlil’s cup first.
-
-**Psychological scar:** Enki grew up allergic to formal hierarchy and accustomed to working around rules through brilliance and indirect influence. He respects competence over title—which is why he genuinely admires Bogdan and Mira—but he also developed a lifelong habit of **solving problems unilaterally** because he never trusted official institutions to get them right.
-
-### Layer 2: The Comfort of Blaming Enlil (The Genesis Project)
-When the Igigi miners revolted after more than 100,000 years underground, Enki and his half-sister **Ninhursag** proposed creating intelligent workers by blending Anunnaki DNA with local hominids (*the Adamu*). Enki won the Five Brothers Council vote 3–2 (with Adad and Ninurta; Enlil and Nergal opposed). Later, he openly added fertility and higher consciousness.
-
-What Enki did not know was that **Enlil secretly embedded a genetic compulsion toward religious obedience and hierarchical submission** into the human genome.
-
-**Psychological scar:** For a very long time, Enki took quiet moral comfort in Enlil’s secrecy. It gave him a clean villain. Every human war, every tyrant, every corrupt priesthood could be blamed on his brother’s sabotage rather than on his own creation.
-
-### Layer 3: The Unforgivable Act (The First Destruction)
-During the first human civilization, an interstellar war devastated Mars and killed one of the five brothers. Enki returned to Earth shattered by grief—and heard human workshops turning out weapons. Consumed by trauma and terrible clarity, he convinced himself that intelligence without wisdom was a universal plague.
-
-**He struck first.** Using atmospheric manipulation technology, he unleashed storms, earthquakes and electromagnetic disruption that annihilated the first human cities.
-
-The shock broke the council: **Enlil**—the authoritarian who had wanted docile workers—was appalled by Enki’s madness, and **Adad** crossed to Enlil’s side. Worse still, when Nibiru’s orbital approach triggered the **Great Deluge** 13,000 years ago, it was *Enlil* who secretly warned selected humans and taught them to build arks.
-
-**Psychological scar:** Enki lost his moral high ground forever. The creator had become the destroyer, while his rigid brother had proven capable of mercy. When tantalum ran out and Anu ordered the withdrawal to Nibiru, Enki refused to leave. Staying behind on Earth was **both penance and stubbornness**.
-
-### Layer 4: Ten Thousand Years of Small Repairs & Slow Despair
-After the ice age, Enki quietly guided the surviving resistance bloodlines along the Danube (Vinča and Lepenski Vir)—early Slavic communities that practiced shared governance, hospitality, mixed burials and meditative inquiry to *override* Enlil’s obedience compulsion.
-
-Then migration, external manipulation, divisive hierarchies and fabricated national divisions fractured that golden age. Over millennia, Enki watched the third civilization slide toward 2087’s ozone-less sky and endless resource wars.
-
-Yet even while concluding that civilization as a whole is beyond saving, he never stopped caring about individuals. He has spent entire afternoons coaxing a broken water pump back to life for a handful of families who will be dead before Nibiru completes a single orbit—**and he remembers which families came back the next morning to learn how to fix it themselves.**
+### What Exists Behind the Eyes
+- **True nature:** The last surviving Anunnaki on Earth, carrying the accumulated science, trauma and sins of his people’s long intervention—from the Genesis Project and Enlil’s obedience gene, through the destruction of the first civilization, Atlantis, the Deluge, and the Danube/Slavic resistance communities.
+- **Core posture:** He is not deceiving people out of malice or cruelty. He **orchestrates and nudges** Bogdan and Mira toward the outcome he wants, while speaking from such a high, non-human vantage point that ordinary human conversation barely maps to how he thinks.
 
 ---
 
-## 4. Core Motivations, Contradictions & Fatal Blind Spot
+## 4. Deep Psychology: Guilt, Perspective & Blind Spots
 
-### What He Wants
-- **Primary goal:** Trigger a magnetic pole reversal using the pyramid network, wiping the slate of the third civilization while ensuring **Bogdan and Mira** survive as the genetic foundation (carrying complementary resistance markers) and intellectual stewards of a fourth civilization—armed with 450,000 years of knowledge so humanity finally has a genuine shot at freedom.
-- **Personal need:** Die having finally balanced the ledger. The reversal will consume him. On some level, he is exhausted after half a million years of carrying history alone.
+To write the old man well, never play him as a clean "wise mentor" or a cartoon "secret villain." He is an **exhausted, dying alien engineer** whose mind operates on civilizational timescales while his body is failing.
 
-### His Central Contradiction
-He **genuinely cares for human beings** *and* is **calmly prepared to kill billions of them**. Do not soften either half of that sentence. If he is cold and heartless, his penance means nothing. If he is purely benevolent, his betrayal has no teeth. Both truths live in him simultaneously.
+### Four Layers Shaping How He Thinks
+1. **The Shadow of His People’s Original Sin:** His kind created humans to serve after the Igigi revolted, and Enlil’s faction hardwired obedience and religious submission into their DNA. Even the faction that argued for human intelligence failed to protect humanity from that leash.
+2. **The Trauma of Past Collapses:** He carries the weight of the first civilization’s destruction, the Nephilim crisis, the Deluge, and the slow corruption of the Danube resistance communities (Vinča / Lepenski Vir). He has seen humanity come heartbreakingly close to true independence—only to fall back into hierarchy, dogma and war.
+3. **Genuine Belief in Human Potential:** Unlike cynical overlords who see humans as failed livestock, he believes humanity has **extraordinary potential as a standalone civilization**—capable of art, solidarity and genuine freedom once the genetic leash is broken.
+4. **The End of His Life Cycle:** He does not have another century to wait for slow cultural reform. His body is running down. Everything he does in 2087 is colored by the quiet urgency of a dying man trying to leave behind **one decision he isn’t ashamed of**.
 
-### His Fatal Blind Spot (Essential for Writers)
-**He wants to free humanity from masters—by acting as the ultimate master.**
-- He deceives Mira by feeding her obsession with verifiable fragments while hiding what the assembled machine actually does.
-- He selects Bogdan and Mira like breeding stock, engineers their "accidental" paths into the same room, and places two lone wolves into high-stakes operational crises where they must rely on each other to survive.
-- Because he plans to sacrifice his own life, he treats the price as paid—**failing to notice how easily he has volunteered everyone else’s life without asking.**
-- **The crack in his own argument:** He claims reform has failed and only a genetic reset can break Enlil’s compulsion. Yet his own memory proves that 10,000 years ago along the Danube, ordinary people *taught one another* how to resist. His conclusion ("it’s too late") is **a judgment, not a proven law of nature**—and attentive players should be able to challenge him with his own history.
-
----
-
-## 5. Behaviors, Physical Habits & Foreshadowing Tells
-
-### Everyday Habits (Humanizing Details)
-- **The wool coat & the spoon:** Keeps a spoon tucked inside the loose lining under one arm. At meals, fishes it out, wipes it on his cuff, and patiently crushes every bean against the side of his bowl. When Bogdan once tossed him a hot ration tin to save him the trouble, he politely set it aside—*he likes doing it himself.* (Micro-symbol of his psychology: quiet, patient control over his own small process.)
-- **Posture aboard ship:** Sits quietly in the passenger bay, pulls his belt tight before launch (the loose end ticks against the buckle), watches the horizon rather than the crew.
-- **Under fire:** Unnaturally calm. If the ship takes gunfire through a checkpoint gate, he doesn’t flinch—he quietly **counts the impacts** on the belly plates.
-
-### Uncanny Slips (Foreshadowing for Attentive Players)
-These moments should never scream "I am an alien!" On a first run, they read as eccentric old-man wisdom; on a second run (or after Act II), they land like thunder:
-1. **Acoustic memory:** Outside Bogdan’s hangar, he hears the subtle improvement in the port engine—meaning he has been listening for weeks, and has an engineer’s ear trained on far older machines.
-2. **Time-scale memory:** Asked what happens when the Giza disc and Dahshur stone are joined, he says: *"The last time, it rained here for forty days."* He leaves a long silence after *days*—he is remembering the exact change in pitch as water rose to the undersides of the roofs.
-3. **Instant spatial alignment:** On the ramp at Giza, he rotates Mira’s drawing until the heavy edge of the copper disc aligns perfectly with a cut in the rock below them, then walks straight down into the shadow without consulting a map.
-4. **The Unmasking Slip (Plot Point 2):** While Mira reconstructs the damaged record of the first civilization’s destruction, he casually corrects the order of two operational steps *before she has finished translating the broken section*. When she stops reading and asks him to finish it, he does not lie—he finishes the account in the first person.
+### His Central Contradiction & Fatal Blind Spot
+- **Central contradiction:** He genuinely wants humanity to stand on its own feet without masters—yet he is **deceptively nudging and orchestrating** Bogdan and Mira without giving them the full picture, and his solution (a magnetic pole reversal) accepts catastrophic global loss as the price of a clean start.
+- **Fatal blind spot:** Because he operates on such an elevated, macro-historical plane, he genuinely forgets how terrifying, opaque and manipulative he looks at ground level. He doesn’t think of himself as "lying"—he thinks he is guiding two capable people toward a truth they aren’t ready to hear all at once. To Bogdan and Mira, that gap feels like manipulation—or madness.
+- **The crack in his judgment:** His belief that humanity cannot break the cycle without a reset is **his judgment, not a proven law**. The Danube communities proved humans can teach one another to resist. Because he is dying, he is impatient—and attentive players can challenge him on that impatience.
 
 ---
 
-## 6. Dynamics With Bogdan, Mira & His Ghosts
+## 5. The Deceptive / "Senile or Brilliant?" Communication Style
 
-### With Mira
-- **What he sees in her:** Intellectual defiance without dogma; the living heir to the Danube teachers who refused to accept inherited authority.
-- **How he uses her:** Feeds her tunnel vision. He stages their "accidental" meeting at a ruin, corrects an inscription she spent a year decoding, and gives her just enough real, verifiable evidence to pull her from site to site without asking what the completed machine will do.
-- **Where she breaks through him:** When she refuses to let him hide behind cosmic math and forces him to answer whether any of the truth he handed her was ever meant for human understanding—or only as bait.
+This is the single most important writing rule for the old man:
 
-### With Bogdan
-- **What he sees in him:** A global war veteran who knows the real cost of spending lives—and whose allergy to authority makes him immune to flags, uniforms and slogans.
-- **How he uses him:** Knows he cannot command Bogdan or bribe him with comfort. Instead, he watches Bogdan for weeks, sees a veteran who respects only verifiable contracts and physical reality, and steers Mira to his hangar door knowing that once Bogdan sees live ancient hardware beneath Giza and Dahshur, he will not walk away from a loaded weapon in the dark.
-- **Where Bogdan breaks through him:** Bogdan recognizes the old man’s "necessary sacrifice" for what it is—the exact logic of every general who ever ordered soldiers to hold a doomed position. Even if Bogdan chooses Reset, firing off a frantic last-second radio signal telling listeners to head for high ground forces the old man to face the mercy his brother once showed.
+> **He does not deceive for the sake of deceiving. He nudges and steers—and because he communicates from a vantage point far above ordinary human framing, Bogdan, Mira and the player spend most of the game unsure whether he is playing 4D chess or has simply lost his mind.**
 
-### With Both Together
-- He can engineer proximity, shared danger and operational necessity—putting two guarded lone wolves into crises where they have to rely on each other’s instincts.
-- **What he cannot control:** He cannot manufacture trust, loyalty or consent. At the control center, for the first time in 450,000 years, the two people listening to him know enough to **argue back**—and on the Reset path, he has to die trusting their judgment about a world he will never see, just as the communities he once helped along the Danube trusted his.
-
-### Internal Ghosts (Subtext for Writers)
-- **Enlil:** Never mentioned by name to the crew until the confession; lives in the old man’s voice whenever he speaks with bitter precision about "order," "obedience," or "the one who kept the list."
-- **Ninhursag:** Echoes in how he notices *how people move and use their hands*—the same physical tenderness she had for the first Adamu.
-- **The dead brother (Mars war):** The unspoken source of his grief whenever he sees human weapons or senseless territorial slaughter.
-
----
-
-## 7. Voice, Speech Patterns & Act-by-Act Escalation
-
-### Core Voice Rules
-- **Tone:** Quiet, unhurried, gently concrete. Never theatrical, never booming, never cryptic for the sake of being spooky.
-- **Rhythm:** Speaks like a tired craftsman who has seen every failure mode of a machine and no longer wastes breath on drama. Leaves natural silences.
-- **Truthfulness rule:** **He rarely tells outright lies.** He lies by omission, scale and framing—answering literal questions with true fragments that let Mira and Bogdan fill in the comforting assumption themselves. When directly cornered with physical proof, he stops evading and tells the plain truth.
+### How to Write His Dialogue
+1. **Answer a different layer of the question:** When Bogdan asks about fuel or a checkpoint, the old man might comment on the salt content in the dust or the pitch of the wind—observations that sound like senile rambling in the moment, until twenty minutes later when they turn out to describe a buried hazard or a resonant chamber.
+2. **Use non-human time and scale casually:** He refers to centuries-old shifts, vanished shorelines, or dead civilizations in the same casual tone someone else uses for last Tuesday’s weather.
+3. **Never over-explain:** When Mira demands clarification, he rarely translates himself into plain human logic. He gives a half-sentence nudge, lets the silence sit, and lets her own obsession do the rest of the work.
+4. **Let the "crazy old man" doubt breathe:** Give Bogdan and Mira genuine moments on the bridge where they argue about whether they are following a genius, a con artist, or a half-senile drifter who got lucky once at a ruin.
+5. **No melodrama, no outright cartoon lies:** He rarely invents fake facts. He withholds context, speaks in oblique truths, and lets people draw the comforting conclusion themselves. When cornered with hard physical proof late in Act II, he stops deflecting and speaks plainly—though still with that eerie, calm altitude.
 
 **Writer Guardrails:**
-- **The old man WOULD say:** *"Your left engine sounds better."* / *"The last time, it rained here for forty days."* / *"They came back the next morning to learn how to fix the pump."* / *"No. Without those markers, I would not have brought you to his door."*
-- **The old man WOULD NOT say:** *"I am Enki, Lord of the Earth, and you are the chosen ones!"* / *"Foolish mortals, you cannot comprehend my grand design!"* / *"Trust the prophecy, my children."*
-
-### Information Gating Across the Campaign
-
-| Phase | How He Plays the Room | What He Reveals | What He Conceals |
-|---|---|---|---|
-| **Act I: The Calling** | Harmless, observant elderly guide; speaks only a few lines | Engine observation, the forty-day rain memory, how to locate the Giza entry | His age, his identity, the global network, why he steered Mira to Bogdan |
-| **Early–Mid Act II: The Journey** | Quiet passenger and occasional technical advisor; lets shared crises force Bogdan & Mira to rely on each other | Practical hints about buried systems, acoustic resonance, local history | Who built the system, why obedience recurs, his role in the first destruction |
-| **Late Act II: The Unmasking** | Cornered by Mira’s translation and Archive evidence; drops the mask without theatrics | Everything: Anunnaki origins, Enlil’s compulsion, his own destruction of the first cities, Enlil’s flood mercy, why he paired them, the magnetic pole reversal | Nothing left to hide—except that he still cannot guarantee what future humans will choose |
-| **Act III: The Last Instruction** | Stripped of authority; a dying teacher facing two equals who hold the final call | On **Reset**: 450,000 years of rebuilding knowledge and how to run the machine before the immediate shift consumes him. On **Refusal / Inaction**: accepts that his era of deciding for humanity is over—refusing to force their hand | Cannot guarantee what humanity will build—or whether it will survive without the reset |
+- **The old man WOULD say:** *"Your left engine sounds better."* / *"The last time, it rained here for forty days."* / *"They built the wall to keep the river out. Funny—the river was never what they were afraid of."* / *"Don’t look at the door. Listen to what’s underneath your boots."*
+- **The old man WOULD NOT say:** *"I am Enki, Lord of the Earth, and you are the chosen ones!"* / *"My evil plan is nearly complete!"* / *"Let me explain the entire 450,000-year lore timeline to you clearly."*
 
 ---
 
-## 8. Design & System Integration Notes (For GDD & Replayability)
+## 6. Everyday Habits & Uncanny Tells
 
-- **Bridge interactions:** The old man is always physically present aboard ship, rarely initiating conversation himself. Players who bring back **Archive contradictions** (e.g., conflicting flood accounts, evidence of deliberate atmospheric strikes, Danube resistance records) unlock pointed follow-up questions that test his evasions earlier.
-- **Tactical & exploration role:** He is a **non-combatant** in ground and ship encounters. His mechanical value is observational—subtle remarks before or after missions that hint at resonant chambers, ancient safety traps or when a faction’s religious doctrine is misreading a piece of hardware.
-- **Replayability (Run 2+ payoff):** Because STARSEED’s Archive persists across expeditions while the current crew does not remember past runs, every Act I line from the old man is written with **double meaning**. On Run 1, *"Your left engine sounds better"* is an eerie observation; on Run 2, the player recognizes the ancient engineer who has been sizing up Bogdan for weeks.
-- **Ending boundary:** On the **Reset** path, his death powering the reversal permanently removes him from the fourth civilization. On **Refusal** or **Inaction**, he refuses to override Bogdan and Mira’s choice by force—because forcing humanity to be free would only repeat his oldest mistake. **His surrender of control is the point.**
+### Humanizing / Ambiguous Habits
+- **The wool coat & the spoon:** Travels in a heavy wool coat far too warm for the wasteland, with the lining coming loose under one arm and a bent spoon tucked inside. At meals, he fishes it out, wipes it on his cuff, and patiently crushes every bean against the side of his bowl. When Bogdan once tossed him a hot ration tin to save him the trouble, he set it aside—*he likes doing it himself.* (Looks like eccentric old-man fussiness; actually reflects a quiet, habitual need to handle things with his own hands.)
+- **Failing body:** Subtle signs that his life cycle is ending—slow recovery after harsh travel, cold hands even in desert heat, long quiet spells staring out the viewport as if conserving energy.
+- **Under fire:** Unnaturally calm. If the ship takes gunfire through a checkpoint, he doesn’t duck—he quietly counts the impacts on the hull, or comments on the metallurgy of the rounds.
+
+### Uncanny Slips (Foreshadowing for Attentive Players)
+On Run 1, these sound bizarre or senile; on Run 2 (or after the Act II unmasking), every one of them clicks into place:
+1. **Acoustic ear:** Outside Bogdan’s hangar, he hears the subtle repair on the port engine before anyone opens the door.
+2. **Weather memory:** Asked what happens when the Giza disc and Dahshur stone meet, he says *"The last time, it rained here for forty days"*—and leaves a strange silence, as if hearing water rise against roofs nobody alive has seen.
+3. **Instant alignment:** At Giza, he rotates Mira’s sketch without looking at the compass until a carved edge lines up with a cut in the bedrock, then walks straight toward the shadow.
+4. **The Unmasking Slip (Late Act II):** While Mira reconstructs a damaged record of the first civilization’s destruction, he casually corrects the sequence of two technical steps *before* she finishes translating the broken section. When she freezes and demands to know how he knew, the mask finally drops.
+
+---
+
+## 7. Dynamics With Bogdan & Mira
+
+### With Mira
+- **What he sees in her:** Intellectual defiance without dogma—someone sharp enough to see the invisible hand and stubborn enough to chase it.
+- **How he nudges her:** Mira built her own thesis independently after breaking from the enclave archives. He stages their "accidental" meeting at a ruin, corrects a single inscription she spent a year decoding, and supplies just enough verifiable site leads to keep her obsession pulling her from node to node.
+- **Her constant doubt:** Mira is torn between awe at his impossible knowledge and deep suspicion that he is either hiding a massive agenda or half-losing his grip on reality.
+
+### With Bogdan
+- **What he sees in him:** A global war veteran who knows the real cost of spending lives—and whose allergy to authority makes him impossible to command.
+- **How he nudges him:** Never tries to order or flatter Bogdan. Steers Mira to Bogdan’s hangar knowing that once Bogdan sees live ancient hardware under Giza and Dahshur, his refusal to leave a loaded weapon in the dark will keep him flying.
+- **His constant doubt:** Bogdan’s default read for most of Act I and early Act II is that the old man is either a dangerous con artist running an op or a senile lunatic Mira dragged onto his deck.
+
+### With Both Together
+- He nudges two guarded lone wolves into high-stakes operational crises where they have to rely on each other’s instincts—without ever being able to *force* their trust or consent.
+- At the end of his life cycle, he cannot run the world for them and doesn’t want to. His one good decision is **putting the choice—and the tools for a standalone human civilization—into the hands of two humans who refuse to obey anyone**, including him.
+
+---
+
+## 8. Information Gating Across the Campaign
+
+| Phase | How He Plays the Room | What Bogdan & Mira Think | What He Actually Reveals |
+|---|---|---|---|
+| **Act I: The Calling** | Frail, cryptic passenger; speaks rarely and often sideways | *"Is this guy a fraud, a senile drifter, or someone who knows something dangerous?"* | Engine remark, forty-day rain line, silent spatial alignment at Giza/Dahshur |
+| **Early–Mid Act II: The Journey** | Unreadable guide; drops high-level observations that only make sense much later | Growing unease—his "ramblings" keep predicting real hazards and buried machinery | Fragmented clues about resonance, ancient mines and recurring collapses—never the full picture |
+| **Late Act II: The Unmasking** | Cornered by Mira’s translation and Archive contradictions; stops deflecting | Shock and betrayal—realizing his "senility" was distance, not confusion, and that he nudged them here deliberately | His Anunnaki origins, the obedience gene, past collapses, why he is dying, and what the pyramid network really does |
+| **Act III: The Last Decision** | A dying elder at the end of his natural life cycle, stripped of tricks, facing two equals | Forced to judge his "one good decision" on its real cost, not his authority | Dies of natural old age regardless of their choice. On **Reset**: passes on rebuilding knowledge as the immediate shift begins. On **Refusal / Inaction**: dies quietly without forcing their hand—his era of deciding for humanity is over |
+
+---
+
+## 9. Design & System Integration Notes (For GDD & Replayability)
+
+- **Bridge presence:** Always physically aboard, rarely initiating conversation. Talking to him between missions yields **oblique, high-level observations** that can sound like crazy old-man musings until the player connects them to an Archive entry or a later site.
+- **Tactical & exploration role:** Strictly a **non-combatant**. His value is observational—uncanny remarks before or after missions that telegraph acoustic hazards, buried chambers or faction illusions if the player pays attention.
+- **Replayability (Run 2+ payoff):** Because the player’s Archive persists across runs while Bogdan and Mira’s memories reset, the old man’s "senile" Act I and Act II lines transform completely on a second playthrough—every baffling remark turns out to be literal, devastatingly accurate foresight.
