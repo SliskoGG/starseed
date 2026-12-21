@@ -1,62 +1,77 @@
 # STARSEED | Game overview
 
-**Single-player narrative tactical roguelite · Science fiction · Earth, 2087**
+Single-player. You command a freight ship on Earth in 2087. Fuel is short. The map is the real planet.
 
-Commander Bogdan Voss earns his living moving freight between settlements on a dying Earth. Mira needs an armed pilot to take her and an elderly guide to two buried machines. She can pay in fuel. Before long, Bogdan has to decide how much confidence to put in a man who can find water in the desert and seems to remember the last time the desert was a sea.
+## The opening job
 
-The player commands the expedition. Choose where to fly, whom to risk on the ground, when to fight, what to salvage and which explanation of the past to believe. The ship is home between missions. The people who live there remember what the player did.
+Bogdan Voss, 58, flies freight alone from his hangar. Mira, 31, a historian working on her own, hires him to fly her and an old man to two pyramids in Egypt: **Giza first, then Dahshur**. A copper disc is buried under one. A stone is buried under the other. She says the two pieces fit. She pays with fuel, a rifle and ammunition, and tells him one more fuel canister is hidden at the south airstrip.
 
-## What distinguishes it
+That trip is the first playable sector. Five flights. Twice you pick one stop and the other stays closed for this attempt. The sector ends at Dahshur, where the pieces are joined and the ship fights the sector guardian.
 
-The strategic map is Earth. The most important discoveries are under familiar places. The crew have incompatible reasons to finish the journey. A machine that could restore a watershed may be part of a system capable of destroying a civilization. The question driving the campaign is whether humanity can choose its future if someone has already designed its choices.
+## What you do on a flight
 
-The design draws on **Crying Suns** for the rhythm of command, expedition and discovery, and **FTL** for the cost of committing to a route. It pairs tactical decisions with an intimate story about a pilot and an investigator discovering how their lives have been arranged.
+1. On the bridge, read fuel, hull, parts, crew and the next objective.
+2. Inspect a stop before you pay. The preview names the cost and the stop that will close.
+3. Commit. One fuel. One flight.
+4. On the ground, look, talk, trade or fight. Combat starts paused, so you can read the threat first.
+5. Return to the bridge. The ship, Mira and the settlements you dealt with carry what you chose into the next stop.
 
-## What the player does
+**Crying Suns** is the reference for the shape of a session: bridge, route, encounter, battle. **FTL** is the reference for paying for one route and losing the other.
 
-1. On the bridge, compare routes against fuel, hull condition, crew readiness and the next objective. Talk to a passenger or inspect a lead before committing.
-2. Choose a destination. An easier flight may forfeit the chance to investigate a signal or help a settlement.
-3. Resolve the encounter through negotiation, investigation, an away team or tactical combat. Bring back a cost as well as a result.
-4. Repair, refit and interpret the evidence. A later conversation or a changed destination gives earlier choices consequences.
-5. Push toward the next artifact. Across attempts the player learns how the world works; within an attempt they live with the decisions of this crew.
+## After Egypt
 
-## Library
+Joining the disc and the stone wakes answering signals on other continents, including places where Bogdan fought his wars. The paid job ends on the bridge after Dahshur. The campaign follows those signals. The history, who the old man is, and the three endings are in the [campaign](story/STORY.md). That file contains the full plot.
 
-**Product and experience**
+## If you lose, and if you finish
 
-- [Creative direction](DIRECTION.md) — audience, promise, reference games, look, sound and criteria for cutting features.
-- [Game design](DESIGN.md) — systems, player decisions, progression, failure and balancing.
-- [Exploration](EXPLORATION.md) — map, missions, discovery, risk and returns.
-- [World and factions](WORLD.md) — life on Earth, five constituencies, competing interests and how news travels.
+Lose inside a sector and you restart that sector. The optional stops come back in a new arrangement. Sectors you already cleared stay cleared.
 
-**Narrative** · internal spoilers
+Finish the story and you have one playthrough and one ending: **Reset**, **Refusal**, or **Inaction** once the campaign has earned it. A later playthrough is how you reach a different ending. The rules are in [game design](design/DESIGN.md).
 
-- [Campaign](STORY.md) — world history, cause and effect, revelations and ending.
-- [Characters](CHARACTERS.md) — narrative portraits of the cast, the household of Anu and the people of the mines.
-- [Character Bible (Bogdan & Mira)](CHARACTER_BIBLE.md) — deep behavioral, psychological, relationship and interaction baseline for the two human leads.
-- [The Old Man](THE_OLD_MAN.md) — standalone spoiler dossier covering the guide's dual identity, history, manipulation dynamics and writing rules.
-- [Campaign treatment & Mission 1 (Egypt)](CAMPAIGN_TREATMENT_EGYPT.md) — updated storyline treatment, opening sequence revision, three ship configurations and the complete Egypt vertical slice.
-- [Opening treatment](TREATMENT.md) — the experience from first image through the first playable mission.
-- [Spoken script](SCRIPT.md) — exact lines of the recorded English preview, separate from new scene proposals.
+## Where things live
 
-**Production**
+**Design** · `design/`
 
-- [Engineering](DEVELOPMENT.md) — browser implementation, save data, change constraints and regression tests.
-- [Source notes](SOURCES.md) — provenance, reference material and limits of the evidence.
+- [Creative direction](design/DIRECTION.md) — who it is for, what it should feel like, and what to cut.
+- [Game design](design/DESIGN.md) — decisions, resources, combat, failure and replay.
+- [Exploration](design/EXPLORATION.md) — map, stops, evidence and what a choice costs.
+- [World and factions](design/WORLD.md) — Earth in 2087 and the five groups the crew meets.
 
-## Decision boundaries
+**Story** · full plot · `story/`
 
-**Established:** STARSEED, Bogdan Voss, Mira, the Earth setting, the expedition premise and the hidden history. The identity of the guide is a campaign revelation. The setting's speculative genetics and archaeology are fiction.
+- [Campaign](story/STORY.md) — history, revelations and the three endings.
+- [Egypt](story/CAMPAIGN_TREATMENT_EGYPT.md) — the opening and the first sector, scene by scene.
+- [Spoken script](story/SCRIPT.md) — an earlier recording. The Egypt treatment replaces it.
 
-**Design target:** the bridge, route commitments, tactical battles, ground expeditions and recurring personal conversations. A feature described in the design is not necessarily playable. For a behavior report, inspect the running version.
+**Characters** · full plot · `characters/`
 
-**Working proposals:** new English encounter titles, individual incidents added to flesh out biographies, exact economy values and the playable handoff in the treatment. Validate these by playing a short expedition before expanding content volume.
+- [Bogdan and Mira](characters/CHARACTER_BIBLE.md) — how they think, speak and respond.
+- [The old man](characters/THE_OLD_MAN.md) — who he is, and how to write him.
+- [The old man's ancestors](characters/CHARACTERS.md) — the household of Anu and the miners.
 
-**Prototype boundary:** existing display names and plot variants are not a naming or continuity source. The browser prototype, standalone cinematic and written campaign are separate artifacts. Do not infer that the campaign has multiple canonical endings because the prototype offers several.
+**Production** · `production/`
 
-## Decisions to prove in a vertical slice
+- [Engineering](production/DEVELOPMENT.md) — the browser build, saves and what to retest.
+- [Source notes](production/SOURCES.md) — where each document came from.
 
-- Can a player explain the tradeoff between the three refits before launching, then point to a moment where the choice mattered?
-- Does someone who loses the first encounter have a meaningful recovery decision? What carries between attempts without making the mystery incoherent?
-- Does a player who skips optional lore still understand the immediate objective? Does someone who reads it gain a new interpretation rather than a longer recap?
-- Can a player distinguish what they changed for the crew from what the campaign fixes about Earth's fate? Resolve this before committing to the finale's branching budget.
+## What is settled
+
+- The name is STARSEED. The year is 2087. The place is Earth.
+- The pilot is Bogdan Voss. The client is Mira. The third passenger is the old man.
+- The first sector is the Egypt run in the Egypt treatment.
+- The endings are Reset, Refusal, and Inaction once unlocked.
+- The playable build at the live link is an earlier test. Its names and plot stay there. The written campaign is the design.
+
+## Words
+
+- **Sector.** One stretch of the journey, with its own map and a guardian at the end. Egypt is the first.
+- **Stop.** One destination inside a sector.
+- **Run.** One attempt at a sector.
+- **Playthrough.** The story from the hangar to an ending.
+
+## What the first playable Egypt has to show
+
+- The player can name the stop they skipped, and a later moment where that skip mattered.
+- Losing the first fight still leaves a decision. Restarting the sector keeps the mystery intact for the crew.
+- Skipping the optional records still leaves the next objective clear. Reading them changes what those records mean.
+- The player can point to something they changed for the crew, and separately to the ending the campaign commits to.

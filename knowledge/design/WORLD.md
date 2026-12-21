@@ -10,7 +10,7 @@ Climate collapse, depleted resources, toxic storms and the failure of infrastruc
 
 - **The surface:** a settlement with an empty tank, a checkpoint changing hands, a clinic waiting for medicine. Ordinary people have reasons to help or refuse the crew without knowing anything about ancient history.
 - **The buried system:** passages, resonant chambers, mineral deposits and linked installations. An observation should be repeatable before the player is asked to accept a theory. Removing a component, measuring a pulse and hearing it continue elsewhere make stronger evidence than a lecture.
-- **The hidden history:** the same network means different things to its builders, the people who have lived over it and the crew now carrying its components. The [story bible](STORY.md) establishes the underlying events. A faction's explanation may be sincere and wrong.
+- **The hidden history:** the same network means different things to its builders, the people who have lived over it and the crew now carrying its components. The [story bible](../story/STORY.md) establishes the underlying events. A faction's explanation may be sincere and wrong.
 
 ## Five constituencies
 

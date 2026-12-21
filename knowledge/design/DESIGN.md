@@ -22,14 +22,14 @@ STARSEED grounds those decisions in recognizable terrestrial geography. A water 
 
 1. **The contract.** Establish scarcity through a practical flight decision. Travel to Giza first, then south to Dahshur. A copper disc and a stone recovered across the two sites fit together. The second site gives the player a reason to reconsider the first.
 2. **The expedition.** Cross distinct regions of Earth. Settlements need help, competing groups want access to the sites, and guardians protect the route onward. Introduce the possibility of recurring collapse through evidence before asking the player to judge it. Mira and the unnamed guide need not agree.
-3. **The decision.** When the crew learns the network's purpose, give them time to compare their evidence with what the guide claims. Let the player continue or refuse. The [campaign](STORY.md) defines the reset path; the scope of the refusal ending remains open.
+3. **The decision.** When the crew learns the network's purpose, give them time to compare their evidence with what the guide claims. The [campaign](../story/STORY.md) defines three endings: Reset, Refusal and conditional Inaction. Refusal and Inaction still need their own treatments.
 
 The campaign fixes the order of indispensable discoveries. Procedural variation changes the circumstances of reaching them. Ancient engineering and recurring cycles are speculative fiction; a character’s interpretation can be wrong.
 
 ## Play loops
 
-- **Expedition:** choose a ship configuration and equipment → cross regions → decide whether to complete the network → review outcomes and discoveries → start again with new knowledge and unlocked options.
-- **Region:** read the objective → compare routes → provision and speak with crew → commit to a destination → resolve a mission → reassess readiness → defeat the guardian and advance.
+- **Playthrough:** cross the sectors in story order → reach the decision → see one ending → review outcomes and discoveries → play again toward a different ending with new knowledge and unlocked options.
+- **Sector (one run):** read the objective → compare routes → provision and speak with crew → commit to a destination → resolve a mission → reassess readiness → defeat the guardian and advance.
 - **Mission:** observe → choose an approach → negotiate, investigate, salvage or fight → see the immediate cost and result → return to the bridge with a changed situation.
 - **Battle:** pause → inspect threats → spend energy and issue orders → resume → read the result → adjust before the next threat resolves.
 
@@ -69,9 +69,28 @@ Within an expedition, ship selection establishes strengths, equipment changes av
 
 **Proposed technology progression:** award expedition experience for missions, discoveries and encounter resolution. At milestones offer two or three improvements to range or recovery. Choose one for this expedition; return unchosen options to the pool. Compare concrete effects such as extra tank capacity versus hull restored after a sector. Keep a chronological technology log. Avoid fractional travel discounts unless the map can show exactly when they save a flight.
 
-On the forgiving difficulty, defeat offers a restored-hull retry or the end of the expedition. On the strict difficulty, defeat ends the run. Explain the policy at selection. The results screen should identify the final threat, losses, discoveries and unlocks. Archive entries and profile unlocks persist; supplies, current relationships and expedition evidence do not.
+### Failure: the sector is the run
 
-The player does not need a perfect collection to understand or refuse the reset. Evidence can change whom the crew can warn and how they challenge the guide. Trust affects what Mira volunteers and how the two reach an agreement; it cannot buy her consent. A previous playthrough's archive does not give the current crew firsthand knowledge.
+A run is one attempt at a sector. Egypt is the first sector. Losing a run restarts that sector from its first stop with the optional stops reshuffled. The story, the sectors already cleared and everything the crew carried into the sector are kept. Nobody replays the opening because they lost at Dahshur.
+
+On the forgiving difficulty, defeat first offers a restored-hull battle retry. On the strict difficulty, defeat ends the run. Explain the policy at selection. The results screen should identify the final threat, losses, discoveries and unlocks.
+
+### Replay: three endings, earned across playthroughs
+
+The story is told once per playthrough. The reason to start another is to reach a different ending and to hear the guide's early remarks knowing what they mean.
+
+- Reset and Refusal are always reachable, with the cost explained. Inaction depends on the stance Bogdan has taken.
+- The strongest evidence for challenging the guide sits on stops that exclude each other, so one playthrough cannot gather it all. What the crew holds changes what Mira and Bogdan can say at the decision and how each ending plays out.
+- The player's memory of where evidence lies may steer the next playthrough. The crew must still recover it first-hand.
+- Ship configurations and recruitable specialists give a second playthrough a different way of solving familiar sectors.
+
+The target is three meaningful playthroughs of a short campaign, not endless runs. **Open:** whether losing a run needs an in-story explanation, and which records gate which ending variant.
+
+### What persists
+
+Archive entries and profile unlocks persist across runs and playthroughs. Within a playthrough, cleared sectors, story progress and Trust persist across a lost run. Supplies spent inside the failed run, Trust and expedition evidence do not carry into a new playthrough.
+
+The player does not need a perfect collection to understand or refuse the reset. Evidence can change how they challenge the guide. Trust affects what Mira volunteers and how the two reach an agreement; it cannot buy her consent. A previous playthrough's archive does not give the current crew firsthand knowledge.
 
 ## Interface and presentation
 

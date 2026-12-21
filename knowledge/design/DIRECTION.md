@@ -50,4 +50,4 @@ Use sustained low tones for distance and isolation. Bring in a recognizable inte
 
 Prioritize one expedition in which preparation changes a fight, a discovery changes a route and a person remembers a choice. Defer walkable hubs, a second full ground-combat engine and mass event production until that chain is fun. Test whether players can describe their own decision after a session, not just repeat the plot.
 
-See [game design](DESIGN.md) for rules and [source notes](SOURCES.md) for the evidence behind the references.
+See [game design](DESIGN.md) for rules and [source notes](../production/SOURCES.md) for the evidence behind the references.

@@ -9,4 +9,4 @@ Single-player narrative tactical roguelite set on a dying Earth in 2087.
 
 ## Documentation
 
-Start with [`knowledge/CONTEXT.md`](knowledge/CONTEXT.md) for the game overview, character bible, standalone dossier for the old man, and Egypt campaign treatment.
+Start with [`knowledge/CONTEXT.md`](knowledge/CONTEXT.md). Design, story, characters and production notes live in folders under `knowledge/`.

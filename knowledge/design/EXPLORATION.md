@@ -4,7 +4,7 @@ Exploration asks the commander to choose which part of Earth to investigate, wha
 
 ## World structure
 
-The Earth map establishes geography and the expedition objective. A region contains sectors; a sector presents reachable destinations; a destination resolves into an authored mission or encounter. The bridge connects these scales without requiring the player to walk between controls.
+The Earth map establishes geography and the expedition objective. The journey crosses sectors in story order, Egypt first; "region" in this document means the same thing. A sector presents reachable destinations, called stops; a stop resolves into an authored mission or encounter. The bridge connects these scales without requiring the player to walk between controls.
 
 Giza precedes Dahshur. The journey south connects two discoveries: a copper disc and a stone that fit together. Preserve that sequence across every route. The first visit must establish a question the second can answer even if the player skips every optional investigation.
 
@@ -28,13 +28,7 @@ Signal recovery allows one resolved attempt per region. Success and failure cons
 
 **Proposed stranded-state handling:** if no flight, purchase or remaining bridge action can restore range, explain why and offer an explicit expedition conclusion. Never leave the player cycling between an empty shop and an unusable map.
 
-### Proposed first-flight exception: reserve and range
-
-The Third Drum is one mission with multiple scenes. Charge one flight on departure for the south airstrip. Its approach, optional call and onward transit to Giza are encounters inside that flight, not additional map hops. The departure kit accounts for the two drums already loaded; do not grant them again. Litres are cockpit detail, not a second persistent currency.
-
-Track the return reserve separately as **unknown**, **secured** or **short**. A long approach spends the safety margin; a damaging short landing can also create a deficit. A sealed drum stays unknown until tested. Once measured, a full yield with intact margin secures the reserve. Otherwise secure the shortfall through trade, or turn back before committing to Giza. Returning to base preserves the shortfall and used contacts; it does not respawn fuel.
-
-At Giza a secured reserve authorizes the next leg. It earns no duplicate fuel payout. A short reserve requires a recovery action before Dahshur: the relay contact, barter or an explicit return to planning. Emergency flight cannot bypass this story requirement. Show the reason on the board and guarantee a no-cost fallback to planning. Resume must restore the drum state, damage, diverted call and paid flight together.
+The first sector's stops, fuel figures and fail-safes are specified in the [Egypt treatment](../story/CAMPAIGN_TREATMENT_EGYPT.md).
 
 ## Building a region
 
@@ -44,7 +38,7 @@ The current approach varies the placement of authored encounters. The following 
 2. Draw compatible encounters by terrain, faction presence, story stage and prior outcome. Exclude mutually contradictory states and repeated unique discoveries.
 3. Pair alternatives with different purposes. A reliable fuel stop against an uncertain record is a strategic choice. Two identical salvage offers with different illustrations rarely are.
 4. Check that a legal route reaches the exit from the expected starting reserves, including the final flight. Do not count a random victory bonus as guaranteed income. Player decisions may still exhaust the available margin.
-5. Validate the evidence route separately. If two required records occupy mutually exclusive destinations, reject the layout. Keep the ordinary ending routes viable without either record.
+5. Validate the evidence route separately. If two records required for the story's critical path occupy mutually exclusive destinations, reject the layout. Keep Reset and Refusal viable without any optional record. Optional records that deepen the challenge to the guide may sit on rival stops by design; see replay in [game design](DESIGN.md).
 6. Preserve the generated layout through save and resume. A new expedition can change the pairings without moving a landmark out of sequence.
 
 ## Mission design
@@ -71,17 +65,9 @@ Separate three kinds of information:
 
 A useful consequence has an immediate result and a later witness. Show the parts spent, damage taken or evidence gained now. Later, let a changed radio response, an altered site or a conversation demonstrate who noticed. If the player skipped the event, use a neutral alternative rather than assuming a refusal.
 
-## Proposed mission: Seventeen Seconds
+## Worked example: Seventeen Seconds
 
-On the route south from Giza, a pump turns above a dry channel. The other destination offers dependable salvage. The pump broadcasts every seventeen seconds. Show the flight cost and closed alternative before departure.
-
-On approach, Bogdan sees a fresh cable splice. Mira identifies a communal well marker. The guide asks them to listen between transmissions. A second pulse comes from under the ground.
-
-- **Repair the relay.** Quote the parts cost and disable the action if unaffordable. A settlement acknowledges the warning. Near Dahshur its operator reports hearing the same rhythm.
-- **Record the echo.** Warn that remaining exposed risks patrol contact. Save the pattern as optional evidence. At Dahshur the player can compare it with a chamber reading, even if a patrol interrupted departure after recording.
-- **Leave.** Preserve the initial observation without charging another flight or granting the detailed recording. The settlement does not call.
-
-All routes still lead to Dahshur. Without a recording or a call, the chamber supplies its own audible and visual pulse. The optional mission changes what the player recognizes, not whether the instrument works.
+The stop on the road south from Giza is specified in the [Egypt treatment](../story/CAMPAIGN_TREATMENT_EGYPT.md). It illustrates the rules above: it opens on an observable cue, pairs an uncertain record against dependable salvage, always offers a way to leave, and changes what the player recognizes at Dahshur without deciding whether the instrument works.
 
 ## Resolution and validation
 

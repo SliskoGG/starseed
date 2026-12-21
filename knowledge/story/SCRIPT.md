@@ -1,6 +1,8 @@
 # STARSEED — Opening narration and dialogue
 
-Verbatim spoken copy from the English review cut. Headings and timecodes are not spoken. The proposed playable continuation is in [Treatment](TREATMENT.md).
+> **Superseded recording.** This cut predates the current canon. Bogdan's shouted challenge, his question about the artifacts, the settlement well and the fuel drums no longer match the opening in the [Egypt treatment](CAMPAIGN_TREATMENT_EGYPT.md). Do not use it as a source for new material. A new script is needed before any re-recording.
+
+Verbatim spoken copy from the earlier English review cut. Headings and timecodes are not spoken.
 
 ## I. Hold Position
 

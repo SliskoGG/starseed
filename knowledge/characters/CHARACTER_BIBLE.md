@@ -83,9 +83,7 @@ Solitude suits him. He can strip an engine down across his workbench, sleep when
   - Checks gauges, cleans oil off his hands or inspects physical hardware while thinking.
   - Watches the horizon or the exits when absorbing bad news.
 
-**Writer Guardrails:**
-- **Bogdan WOULD say:** *"Two drums get us there. What gets us home?"* / *"Skip the speech. Tell me who holds the gate at noon."* / *"You paid for transport, not a say in how I fly."*
-- **Bogdan WOULD NOT say:** *"Maybe we were meant to save the world."* / *"If command says it’s necessary, we follow orders."* / *"Don’t bother checking the fuel—I trust your word."*
+**How he speaks:** *"Two drums get us there. What gets us home?"* / *"Skip the speech. Tell me who holds the gate at noon."* / *"You paid for transport, not a say in how I fly."* He talks fuel, gates and who flies the ship. He checks the seal himself.
 
 ## 1.5 Character Arc Across the Campaign
 
@@ -117,7 +115,7 @@ As far as Mira knows, she met the old man **by accident** while chasing one of h
 What hooked her was not blind faith—it was **verification**. The old man knew structural and historical details that existed in no surviving archive, details that lined up directly with the anomalies she had spent years trying to prove. When he pointed her toward Giza and Dahshur, she saw the chance to uncover physical, undeniable proof that her thesis was right. Hiring Bogdan was a calculated, practical move: she needed an armed pilot who could get them past the checkpoints and out alive.
 
 ### The Lone Wolf
-Like Bogdan, Mira is a **lone wolf**. She has spent years operating independently, moving between ruins, archives and hostile territories without belonging to any faction or institution. She has a real moral compass—she helps and protects people when it counts, and refuses to treat ordinary survivors as collateral—but **charity is not her primary engine**. Her deepest drive is the **obsession with proving the truth**: that human history has been orchestrated by an invisible hand of gods, demigods or ancient architects, and exposing the machinery behind it.
+Like Bogdan, Mira is a **lone wolf**. She has spent years operating independently, moving between ruins, archives and hostile territories without belonging to any faction or institution. She helps people when they are in immediate danger. Her engine is **proving the truth**: that human history has been orchestrated by an invisible hand of gods, demigods or ancient architects, and exposing the machinery behind it.
 
 ### Physicality & Practical Habits
 - **Gear & appearance:** Travels light and dressed for field work—a worn red overshirt layered over practical gear, a satchel packed with field notebooks, rubbings, annotated maps and reference fragments.
@@ -150,9 +148,7 @@ Like Bogdan, Mira is a **lone wolf**. She has spent years operating independentl
   - Stops mid-sentence and goes completely still when someone’s story contradicts physical evidence.
   - Looks directly at the person lying to her instead of looking away.
 
-**Writer Guardrails:**
-- **Mira WOULD say:** *"Every civilization that built here collapsed the same way. That’s not coincidence—that’s design."* / *"Don’t tell me what the factions believe. Show me what’s under the floor."* / *"You hired on to fly the ship, Commander. Let me read the site."*
-- **Mira WOULD NOT say:** *"If the archive says it’s settled, there’s no point digging further."* / *"Just tell me what you think this chamber means—I’ll take your word for it."* / *"Whatever you decide, Bogdan, I’m with you."*
+**How she speaks:** *"Every civilization that built here collapsed the same way. That’s not coincidence—that’s design."* / *"Don’t tell me what the factions believe. Show me what’s under the floor."* / *"You hired on to fly the ship, Commander. Let me read the site."* She asks for the floor, the inscription and a second source. She gives Bogdan her own answer.
 
 ## 2.5 Character Arc Across the Campaign
 
@@ -189,7 +185,7 @@ Bogdan and Mira are **two lone wolves locked inside the same hull**. Their relat
 
 ### Stage 3: Getting to Know Each Other (Mid-to-Late Act II)
 - **Tone:** Guarded honesty, dry humor, the first cracks in two lifelong walls.
-- **Dynamic:** Two solitary people slowly testing whether the other can actually be trusted—realizing the person across the table is the only one in this dying world who sees through the same lies. They begin trading real pieces of their past—Bogdan’s global campaigns, Mira’s break from the archive institute—and backing each other up instinctively. Hard-earned trust and quiet mutual recognition replace suspicion, without rushing ahead into domestic romance.
+- **Dynamic:** Two solitary people slowly testing whether the other can actually be trusted—realizing the person across the table is the only one in this dying world who sees through the same lies. They begin trading real pieces of their past—Bogdan’s global campaigns, Mira’s break from the archive institute—and backing each other up instinctively. Hard-earned trust and quiet mutual recognition replace suspicion, without rushing ahead into domestic romance. **Whether the bond becomes love is the player’s choice**, expressed through bridge conversations; trust is the baseline either way, and no ending requires a romance.
 
 ### Stage 4: The Poisoned Origin (Plot Point 2 — Rupture)
 - **Tone:** Raw, defensive, suspicious.
