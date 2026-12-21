@@ -32,7 +32,9 @@ The design draws on **Crying Suns** for the rhythm of command, expedition and di
 **Narrative** · internal spoilers
 
 - [Campaign](STORY.md) — world history, cause and effect, revelations and ending.
-- [Characters](CHARACTERS.md) — lives, private motives, relationships and changes over the journey.
+- [Characters](CHARACTERS.md) — narrative portraits of the cast, the household of Anu and the people of the mines.
+- [Character Bible (Bogdan & Mira)](CHARACTER_BIBLE.md) — deep behavioral, psychological, relationship and interaction baseline for the two human leads.
+- [The Old Man](THE_OLD_MAN.md) — standalone spoiler dossier covering the guide's dual identity, history, manipulation dynamics and writing rules.
 - [Opening treatment](TREATMENT.md) — the experience from first image through the first playable mission.
 - [Spoken script](SCRIPT.md) — exact lines of the recorded English preview, separate from new scene proposals.
 
