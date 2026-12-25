@@ -112,6 +112,9 @@ button small{color:var(--dim)}
 .node.mission.done i,.node.boss i{font-size:0}
 @keyframes pulse{50%{box-shadow:0 0 0 8px #ff7a5b33}}
 .jump{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#fff;box-shadow:0 0 12px 4px var(--blue);transition:left .7s ease-in-out,top .7s ease-in-out;pointer-events:none;z-index:3}
+.legend{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 0 4px;font-size:.72rem;color:var(--dim)}
+.legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;border:2px solid #8fb3bb;margin-right:5px}
+.legend .fight:before{border-color:var(--red)}.legend .trader:before{border-color:var(--gold)}.legend .artifact:before{border-color:#c79cff}
 .status{margin:0 0 8px;text-align:center;font-size:.85rem;color:var(--dim)}
 .status.alarm{color:var(--red)}
 .sector nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}

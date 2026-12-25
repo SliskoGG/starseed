@@ -25,7 +25,8 @@ function encounter(o,fx=()=>{}){
  const mods=new Set(o.upgrades||[]), cool=mods.has('echo')?.75:1
  const gain=.58*(1+.16*o.reactor+.035*(o.crew-1))*(easy?1.17:1)
  const mult=[(1+.15*o.attack)*(1+(o.morale-2)*.045)*(easy?(boss?1.07:1.18):1),(.86+rank*.065)*(easy?(boss?.92:.78):1)]
- const armor=(1-.12*o.armor)*(easy?(boss?.94:.82):1), maxEnemy=boss?[78,88,104,132][j-1]:Math.round(72+rank*14), units=[],tiles=[]
+ mult[1]*=easy?1.15:1.5
+ const armor=(1-.12*o.armor)*(easy?(boss?.94:.82):1), maxEnemy=boss?[86,100,120,146][j-1]:Math.round(72+rank*14), units=[],tiles=[]
  const S={t:0,hp:[o.hp,maxEnemy],max:[o.maxHp,maxEnemy],flash:[0,0],kills:0,energy:mods.has("flux")?9:7,cd:[0,0,0,0,0,12*cool],phase:1,ward:mods.has("ward"),frozen:0,rootTime:0,rootLanes:[],frozenType:-1,shield:0,units,tiles,won:false,end:false,warning:null,enemy:0,launched:0,gain}
  const cell=(x,y)=>tiles[y*9+x]
  for(let row=0;row<5;row++)for(let c=0;c<9;c++)tiles.push({row,c,x:c+offset(row),y:(row-2)*dy,kind:0})
@@ -34,9 +35,9 @@ function encounter(o,fx=()=>{}){
   cell(3+Math.floor(rnd()*3),row).kind=a%2?-1:1
  }
  let nextWave=5.7, nextBlast=boss?[8.4,10,8,7][j-1]:17, id=0, wave=0, baseCD=[0,0]
- const interval=(boss?5.85:6.25)-.51*(j-1)+(easy?.65:0)
+ const interval=(boss?4.3:4.4)-.51*(j-1)+(easy?.65:0)
  function spawn(side,type,row){
-  let d=types[type],m=side?1+rank*.055:1
+  let d=types[type],m=side?(1+rank*.055)*(easy?1.15:1.5):1
   const p=cell(side?8:0,row), dir=side?-1:1
   let x=p.x
   for(let u of units)if(u.side===side&&u.row===row&&(u.x-x)*dir<.74)x=u.x-.74*dir
@@ -261,14 +262,14 @@ function encounter(o,fx=()=>{}){
   for(let i=0;i<=1;i++){
    S.flash[i]=Math.max(0,S.flash[i]-dt);baseCD[i]-=dt
    if(baseCD[i]>0)continue
-   let v=null,b=2.3
+   let v=null,b=1.3
    for(let u of units)if(i!==u.side&&u.hp>0){
     let a=Math.abs(u.x-(i?8:0))
     if(a<b){b=a;v=u}
    }
    if(v){
     fx('shot',{from:{x:ENDS[i],y:0},to:v,side:i,type:3})
-    damage(v,(i?3.8+rank*.23:4.2)*mult[i]);baseCD[i]=i?1.5:1.35
+    damage(v,(i?3.8+rank*.23:2)*mult[i]);baseCD[i]=i?1.5:1.35
    }
   }
   for(let n=units.length-1;n>=0;n--)if(units[n].hp<=0)units.splice(n,1)
@@ -834,7 +835,7 @@ window.startBattle=function(el,opts,onEnd) {
   else if(k==='terrain'){effect('flare',.28,{size:.55,col:p.kind>0?BLUE:RED});bursts(8,.4)}
  }
  const S=encounter(o,event)
- if(!o.storm)slots[5].title='Not fitted on this ship.'
+ if(!o.storm){slots[5].hidden=true;slots[5].parentNode.style.gridTemplateColumns='repeat(2,1fr)'}
  let dirty=true,drag=null,held=null,compact=false,painted=0
  const coarse=window.matchMedia?.('(pointer: coarse)')?.matches
  function fit(){
@@ -897,7 +898,7 @@ window.startBattle=function(el,opts,onEnd) {
  }
  function hud(){
   for(let i=0;i<2;i++){
-   write(health[i],Math.ceil(S.hp[i]/(o.hullScale||1))+' / '+Math.round(S.max[i]/(o.hullScale||1)))
+   write(health[i],Math.ceil(S.hp[i]/(o.hullScale||1))+' / '+Math.ceil(S.max[i]/(o.hullScale||1)))
    health[i].classList.toggle('critical',S.hp[i]/S.max[i]<.25)
    hbars[i].style.transform='scaleX('+clamp(S.hp[i]/S.max[i],0,1)+')'
   }

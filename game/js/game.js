@@ -124,6 +124,7 @@
       '<p><b>The map.</b> Four routes lead from the Corridor to the Giza Gate. Each jump costs 1 fuel. You may cross between neighbouring routes, and you may turn back.</p>' +
       '<p><b>The radio alarm.</b> Nothing hunts you until the first mission is done. After that, every mission that makes noise brings the hunters one step closer behind you. Fly back into them and you fight two or three times in a row, with no repairs.</p>' +
       '<p><b>Battle.</b> Battles start paused. Choose a drone, tap a lane to launch it, then press Start. Scout beats Lancer, Lancer beats Gunship, Gunship beats Scout. Pause at any time to give orders.</p>' +
+      '<p><b>Crew and morale.</b> A bigger crew recharges battle energy faster. Higher morale makes your drones hit harder.</p>' +
       '<p><b>Damage stays.</b> Repair at traders, or patch the hull from the map using parts.</p>');
   }
 
@@ -215,7 +216,7 @@
     card({
       bg: img('airstrip'), tag: 'Egypt · Sector 1 of 3', title: 'The Giza Approach', stats: false,
       text: 'The coast comes up brown and flat. Between you and the plateau: the Corridor, four ways across the delta, and one Gate.',
-      lines: [['BOGDAN', 'Nobody knows we are here. Let us keep it that way as long as we can.']],
+      lines: [['BOGDAN', 'Nobody knows we are here. Let\'s keep it that way as long as we can.']],
       list: [{ label: 'Open the sector map', primary: true, run: map }]
     });
   }
@@ -258,7 +259,8 @@
     show('map', img('saltflats'), '<section class="sector">' +
       '<header><div><p class="tag">Egypt · Sector 1</p><h2>The Giza Approach</h2></div>' + hud() + '</header>' +
       '<div class="plot"><svg viewBox="0 0 100 100" preserveAspectRatio="none">' + lines + '</svg>' + routeNames + nodes + '</div>' +
-      '<p class="status ' + (g.alarm ? 'alarm' : '') + '">' + status + '</p>' +
+      '<p class="legend"><span class="fight">Combat</span><span class="trader">Trader</span><span class="artifact">Buried</span><span class="event">Unknown</span></p>' +
+      '<p class="status ' + (g.alarm ? 'alarm' : '') + '">' + status + ' Jumps to the Gate: ' + jumpsToGate() + '.</p>' +
       '<nav><button type="button" data-do="here">' + (D.nodes[g.node].shop && g.done[g.node] ? 'Trade here' : 'Look around') + '</button>' +
       '<button type="button" data-do="patch"' + (g.parts < 1 || g.hull >= MAXHULL ? ' disabled' : '') + '>Patch hull <small>1 part · +3</small></button>' +
       (owns('tablet') && !g.tabletUsed && g.alarm ? '<button type="button" data-do="storm">Call the storm</button>' : '') +
@@ -277,6 +279,16 @@
         g.tabletUsed = true; g.hunters = Math.max(0, g.hunters - 3); g.cleared = {}; save(); map(); window.sfx('thunder'); say('A wall of sand rises behind you. The hunters lose your trail.');
       }
     });
+  }
+
+  function jumpsToGate() {
+    const seen = new Set([g.node]);
+    let ring = [g.node], n = 0;
+    while (ring.length && !ring.includes('gate')) {
+      ring = ring.flatMap(neighbours).filter(id => !seen.has(id) && seen.add(id));
+      n++;
+    }
+    return n;
   }
 
   function lookAround() {
@@ -309,7 +321,7 @@
     const route = /^[a-d]\d/.test(id) ? D.routes[id[0].toUpperCase()] + ' · ' : '';
     let body = '<p class="tag">' + route + kinds[n.type] + '</p>';
     body += '<p>' + (known(id) || n.type === 'mission' || n.type === 'boss' ? n.text : 'Too far to make out. Land to learn more.') + '</p>';
-    if (known(id) && !g.done[id] && n.choices?.length) body += '<ul>' + n.choices.map(c => '<li>' + c.label + '</li>').join('') + '</ul>';
+    if (known(id) && !g.done[id] && n.choices?.length) body += '<ul>' + n.choices.map(c => '<li>' + c.label + (owns('shard') && c.gain ? ' <span class="dim">(' + describe(c.gain) + (c.risk ? ', ' + Math.round(c.risk.p * 100) + '% trouble' : '') + ')</span>' : '') + '</li>').join('') + '</ul>';
     if (hunted(id)) body += '<p class="danger">Hunters hold this place. Expect ' + gauntletSize(id) + ' fights in a row, with no repairs between them.</p>';
     if (!near) return sheet(n.name, body + '<p class="dim">Out of range. Fly there one stop at a time.</p>');
     const free = jumpFree();
@@ -421,7 +433,7 @@
     save();
     const list = n.choices.map(c => ({
       label: c.label,
-      hint: [costText(c.cost), c.fight ? 'Fight' : '', c.puzzle ? 'Puzzle' : '', c.risk ? 'Risky' : ''].filter(Boolean).join(' · '),
+      hint: [costText(c.cost), c.fight ? 'Fight' : '', c.puzzle ? 'Puzzle' : '', c.risk ? 'Risky' : '', c.gain && (c.fight || owns('shard')) ? describe(c.gain) : ''].filter(Boolean).join(' · '),
       disabled: !affordable(c.cost),
       run: () => choose(id, c)
     }));
@@ -547,13 +559,19 @@
       { label: 'Buy fuel (+1)', hint: '3 parts', disabled: g.parts < 3, run: trade(() => g.parts >= 3, () => { g.parts -= 3; g.fuel++; }, 'One drum loaded.') },
       ...n.shop.filter(m => !has(m)).map(m => ({ label: D.modules[m].name, hint: prices[m] + ' parts · ' + D.modules[m].info, disabled: g.parts < prices[m], run: trade(() => g.parts >= prices[m] && !has(m), () => { g.parts -= prices[m]; g.modules.push(m); }, D.modules[m].name + ' fitted.') }))
     ];
-    if (id === 'b1' && g.water) list.push({ label: 'Sell the clean water', hint: 'parts +6', run: trade(() => g.water, () => { g.water = false; g.parts += 6; }, 'Sold.') });
+    if (g.water) list.push({ label: 'Sell the clean water', hint: 'parts +6', run: trade(() => g.water, () => { g.water = false; g.parts += 6; }, 'Sold.') });
     list.push({ label: 'Leave', primary: true, run: map });
     card({ bg: img(n.img), tag: 'Trader', title: n.name, text: n.text, list });
   }
 
   /* ---------- battle ---------- */
   function startFight(f, bg, won) {
+    if (!g.taught) return card({
+      bg: img(bg), tag: 'Your first fight', title: 'How we fight', stats: false,
+      text: 'The battle starts paused. Choose a drone, tap the lane where you want it, then press Start. Pause whenever you need to think.',
+      lines: [['BOGDAN', 'Scout beats Lancer. Lancer beats Gunship. Gunship beats Scout.'], ['BOGDAN', 'Pulse for a crowd. Shield when something heavy is coming.']],
+      list: [{ label: 'Take me in', primary: true, run: () => { g.taught = true; save(); startFight(f, bg, won); } }]
+    });
     const before = g.hull;
     clearTimers();
     window.sound.hush();
@@ -579,7 +597,7 @@
       if (!r.won && !r.fled) {
         window.sfx('defeat');
         if (g.easy) return card({
-          bg: img(bg), tag: 'Explorer', title: 'The ship is going down', text: 'Bogdan has seen this before. Once.',
+          bg: img(bg), tag: 'Explorer', title: 'The ship is going down', text: 'Bogdan hauls her level at the last moment. There is one more chance at this fight.',
           list: [
             { label: 'Fight again', primary: true, run: () => { g.hull = before; startFight(f, bg, won); } },
             { label: 'End the expedition', run: () => lose('The cruiser breaks up over the delta.') }
@@ -614,7 +632,7 @@
         { label: 'Main menu', hint: 'Sector 2, The Nile, is not built yet.', run: title }
       ]
     });
-    screen.querySelector('.hud').insertAdjacentHTML('afterend', '<p class="dim">Jumps ' + g.jumps + ' · Fights ' + g.fights + ' · Artifacts ' + g.artifacts.length + '/4</p>');
+    screen.querySelector('h1').insertAdjacentHTML('afterend', '<p class="dim">Jumps ' + g.jumps + ' · Fights ' + g.fights + ' · Artifacts ' + g.artifacts.length + '/4</p>');
   }
 
   // reload lands on the same decision, never past it
