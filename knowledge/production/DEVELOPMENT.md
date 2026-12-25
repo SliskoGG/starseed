@@ -63,7 +63,7 @@ For a defect, include expected versus actual behavior, smallest reproduction, br
 
 ## Version 2 (`game/`)
 
-Version 2 is a separate build in `game/`; `demo/` stays as the version 1 prototype (tag `prototype-v1`). Open `game/index.html` directly in a browser; there is no build step. Save keys start with `starseed2.` and do not touch version 1 saves. The design it implements is [Sector 1](../design/SECTOR1.md).
+Version 2, in `game/`, is the official version: the top-level `index.html` forwards to it. It is a separate build; `demo/` stays as the version 1 prototype (tag `prototype-v1`). Open `game/index.html` directly in a browser; there is no build step. Save keys start with `starseed2.` and do not touch version 1 saves. The design it implements is [Sector 1](../design/SECTOR1.md).
 
 Regression path: new expedition, skip film, begin, skip flight, the Entry Point, one stop on each route, turn back into the hunters, the Giza Gate, reload in the middle of a fight and on a story card.
 
