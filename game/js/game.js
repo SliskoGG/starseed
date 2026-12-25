@@ -17,7 +17,7 @@
   const prefs = Object.assign({ sound: true, easy: true }, read(PREFS, {}));
   let g = read(SAVE, null);
   if (g && (g.v !== 2 || !D.nodes[g.node])) g = null;
-  let battle = null, puzzle = null, timers = [], busy = false, noteTimer = 0;
+  let battle = null, puzzle = null, timers = [], busy = false, noteTimer = 0, shownAt = 0, drawnTall = false;
 
   const img = name => 'assets/img/' + name + '.webp';
   const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
@@ -48,16 +48,17 @@
   function show(name, bg, html) {
     clearTimers();
     window.sound.hush();
+    app.dataset.page = name;
     closeSheet();
     const video = screen.querySelector('video');
     if (video) video.pause();
-    app.dataset.page = name;
     scenery.style.backgroundImage = bg ? 'url("' + bg + '")' : 'none';
     field.hidden = dish.hidden = true;
     screen.hidden = false;
     screen.innerHTML = html;
     screen.scrollTop = 0;
     busy = false;
+    shownAt = performance.now();
   }
 
   function buttons(list) {
@@ -66,8 +67,9 @@
       '<span>' + c.label + '</span>' + (c.hint ? '<small>' + c.hint + '</small>' : '') + '</button>').join('') + '</div>';
   }
   function bind(root, list) {
-    root.querySelectorAll('.choice').forEach(b => b.onclick = () => {
-      if (busy) return;
+    root.querySelectorAll('.choice').forEach(b => b.onclick = e => {
+      // the second click of a double-click must not press a button that has only just appeared
+      if (busy || (e.detail > 1 && performance.now() - shownAt < 500)) return;
       window.sfx('tap');
       list[+b.dataset.i].run();
     });
@@ -88,12 +90,15 @@
     over.innerHTML = '<section class="sheet" role="dialog" aria-modal="true" aria-label="' + esc(title) + '"><h2>' + title + '</h2>' + html + buttons(list) + '</section>';
     over.hidden = false;
     screen.inert = true;
+    shownAt = performance.now();
     bind(over, list);
   }
   function closeSheet() {
     over.hidden = true;
     over.innerHTML = '';
     screen.inert = false;
+    // the screen may have been turned while the sheet was open
+    if (app.dataset.page === 'map' && !busy && drawnTall !== portraitLayout()) map();
   }
 
   /* ---------- title, film, ship ---------- */
@@ -229,7 +234,7 @@
     if (!g) return title();
     if (g.over) return title();
     save();
-    const tall = portraitLayout();
+    const tall = drawnTall = portraitLayout();
     const pos = id => {
       const [x, y] = D.layout[id];
       return tall ? [14 + y * 24, 93 - x * 14.4] : [6 + x * 14.6, 15 + y * 23.4];
@@ -334,6 +339,7 @@
     window.sfx(id === 'gate' ? 'guardian' : 'travel');
     if (!from || !to) return arrive(id);
     busy = true;
+    screen.inert = true; // no patching, menus or second jumps while in flight
     const craft = document.createElement('div');
     craft.className = 'jump';
     craft.style.left = from.style.left;
@@ -361,24 +367,31 @@
 
   /* ---------- hunters ---------- */
   function hunters(id) {
-    g.pending = { arrive: id };
+    // won = fights of this chain already behind us, so that a reload resumes the chain
+    const chain = g.pending?.arrive === id && g.pending.won ? g.pending : null;
+    g.pending = chain || { arrive: id };
     save();
     const after = () => { g.cleared[id] = true; g.pending = null; save(); arrive(id); };
-    if (has('skimmer') && !g.skimmed && col(id) < col(g.from || id)) {
+    if (!chain && has('skimmer') && !g.skimmed && col(id) < col(g.from || id)) {
       g.skimmed = true;
       g.cleared[id] = true;
       save();
       say('The sand skimmer hides your turn. The hunters miss you, this once.');
       return arrive(id);
     }
-    const total = gauntletSize(id);
-    const run = k => startFight({ enemy: 'Hunter ' + (k + 1) + ' of ' + total, level: k === total - 1 ? 2 : 1, noFlee: true }, D.nodes[id].img, () => {
-      if (k + 1 < total) card({
-        bg: img('checkpoint'), tag: 'No time for repairs', title: 'Another one is closing', text: 'The wreck is still falling when the next contact comes over the ridge.',
-        list: [{ label: 'Fight', primary: true, run: () => run(k + 1) }]
-      });
-      else after();
+    const total = chain ? chain.total : gauntletSize(id);
+    const next = k => card({
+      bg: img('checkpoint'), tag: 'No time for repairs', title: 'Another one is closing', text: 'The wreck is still falling when the next contact comes over the ridge.',
+      list: [{ label: 'Fight', primary: true, run: () => run(k) }]
     });
+    const run = k => startFight({ enemy: 'Hunter ' + (k + 1) + ' of ' + total, level: k === total - 1 ? 2 : 1, noFlee: true }, D.nodes[id].img, () => {
+      if (k + 1 < total) {
+        g.pending = { arrive: id, won: k + 1, total };
+        save();
+        next(k + 1);
+      } else after();
+    });
+    if (chain) return next(chain.won);
     const list = [{ label: 'Stand and fight', hint: total + ' fights in a row', primary: true, run: () => run(0) }];
     if (has('engine') && !g.engineUsed) list.push({ label: 'Burn the port engine and run', hint: 'Once only', run: () => { g.engineUsed = true; after(); } });
     window.sfx('alarm');
@@ -423,18 +436,24 @@
     let outcome = c;
     if (c.risk && roll() < c.risk.p) outcome = c.risk;
     const paid = () => Object.entries(c.cost || {}).forEach(([k, v]) => { g[k] -= v; });
-    if (outcome.fight) {
-      paid();
-      const fight = () => startFight(outcome.fight, D.nodes[id].img, fled => {
-        if (fled) return finish(id, c, 'You break off with the hull intact enough to fly, and nothing to show for it.', {});
-        finish(id, c, outcome.text, outcome.gain || {});
-      });
-      // a surprise needs a beat before the battle opens
-      if (outcome !== c) return card({ bg: img(D.nodes[id].img), tag: 'Contact', title: 'It was not empty', text: 'Engines start behind you.', list: [{ label: 'Fight', primary: true, run: fight }] });
-      return fight();
-    }
     paid();
+    if (outcome.fight) {
+      // remember the choice: leaving or reloading restarts this fight, without a new roll
+      g.pending = { arrive: id, choice: D.nodes[id].choices.indexOf(c), risk: outcome !== c };
+      save();
+      return engage(id, c, outcome);
+    }
     finish(id, c, outcome.text, outcome.gain || {});
+  }
+
+  function engage(id, c, outcome) {
+    const fight = () => startFight(outcome.fight, D.nodes[id].img, fled => {
+      if (fled) return finish(id, c, 'You break off with the hull intact enough to fly, and nothing to show for it.', {});
+      finish(id, c, outcome.text, outcome.gain || {});
+    });
+    // a surprise needs a beat before the battle opens
+    if (outcome !== c) return card({ bg: img(D.nodes[id].img), tag: 'Contact', title: 'It was not empty', text: 'Engines start behind you.', list: [{ label: 'Fight', primary: true, run: fight }] });
+    fight();
   }
 
   function apply(gain) {
@@ -467,10 +486,11 @@
       g.hunters = 0;
       radio = 'The radio wakes up. Every Guard post now has your engine signature. From here on, noise brings them closer.';
     } else if (g.alarm && !quiet && id !== 'gate') {
-      if (owns('bell') && !g.bellUsed) { g.bellUsed = true; radio = 'The Silent Bell hums. No alarm goes out.'; }
+      // the bell covers the next mission, not the stop where it was found
+      if (owns('bell') && !g.bellUsed && gain.artifact !== 'bell') { g.bellUsed = true; radio = 'The Silent Bell hums. No alarm goes out.'; }
       else {
         g.hunters = Math.min(col(id) - 1, g.hunters + 1);
-        radio = 'The radio crackles. The hunters have moved up.';
+        if (g.hunters > before) radio = 'The radio crackles. The hunters have moved up.';
       }
     }
     if (g.alarm && gain.alert) g.hunters = Math.min(col(id) - 1, g.hunters + 1);
@@ -602,7 +622,12 @@
     window.sound.music(prefs.sound);
     if (!g) return title();
     if (!g.crossed) return crossing();
-    if (g.pending) return arrive(g.pending.arrive);
+    if (g.pending) {
+      const { arrive: id, choice, risk } = g.pending;
+      const c = D.nodes[id].choices?.[choice];
+      if (c && !g.done[id]) return engage(id, c, risk ? c.risk : c);
+      return arrive(id);
+    }
     map();
   }
 
@@ -617,12 +642,13 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !over.hidden) closeSheet();
   });
-  let tallBefore = portraitLayout();
   window.addEventListener('resize', () => {
-    const tall = portraitLayout();
-    if (tall !== tallBefore && app.dataset.page === 'map' && over.hidden && !busy) map();
-    tallBefore = tall;
+    if (portraitLayout() !== drawnTall && app.dataset.page === 'map' && over.hidden && !busy) map();
   });
+  // a held Enter or Space must not run through one card after another
+  document.addEventListener('keydown', e => {
+    if (e.repeat && (e.key === 'Enter' || e.key === ' ') && e.target.closest?.('button')) e.preventDefault();
+  }, true);
   // the first touch or key lets the browser start the music
   const unlock = () => { if (app.dataset.page !== 'film') window.sound.music(prefs.sound); };
   document.addEventListener('pointerdown', unlock, { once: true });
