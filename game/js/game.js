@@ -553,32 +553,83 @@
     const radio = complete(id, c, gain);
     g.log.push(D.nodes[id].name + ': ' + c.label + '.');
     save();
-    if (id === 'gate') return victory(text);
+    if (id === 'gate') {
+      g.talk = { id, title: window.TALK.gate.title, lines: window.TALK.gate.lines, at: 0 };
+      g.gateText = text;
+      save();
+      return talk(() => victory(g.gateText));
+    }
     if (radio) window.sfx(id === 'm01' ? 'alarm' : 'signal');
     // the medic kit can turn a lost crew member back into nobody lost
     const shown = gain.crew < 0 && g.crew === before ? { ...gain, crew: undefined } : gain;
     if (shown.crew === undefined) delete shown.crew;
+    const picked = (D.nodes[id].choices || []).indexOf(c);
+    const risked = picked >= 0 && c.risk && text === c.risk.text;
+    const key = fled ? 'fled' : id === 'd2' ? (picked === 1 ? 'd2.1' : gain.alert ? 'd2.lost' : 'd2.won') : id + '.' + picked + (risked ? '!' : '');
+    g.talk = compose(id, key);
+    save();
     result(id, c, text, ledger(c, shown, battle), radio, notes, fled);
   }
 
   const BACKDROPS = { won: ['result_ramp', 'result_river'], hurt: ['result_damaged', 'result_hull'], calm: ['result_river', 'result_ramp'] };
 
+  /* ---------- between the jobs ---------- */
+  // puts together what the crew says about this stop; the Old Man speaks only when something stirs him
+  function compose(id, key) {
+    const scene = window.TALK.scenes[key];
+    g.told = g.told || {};
+    if (!scene || g.told[id]) return null;
+    g.told[id] = true;
+    g.om = g.om || 0;
+    const stir = window.TALK.trigger[key], own = window.TALK.special[key];
+    let extra = [];
+    if (g.om < 3 && (own || stir)) {
+      extra = own || window.TALK.old[stir][g.om];
+      g.om++;
+    }
+    return { id, title: scene.title, lines: scene.lines.concat(extra), at: 0 };
+  }
+
+  const FACES = { BOGDAN: 'bogdan_close', MIRA: 'mira', 'OLD MAN': 'oldman' };
+  function talk(then) {
+    const t = g.talk;
+    if (!t) return then();
+    const [who, line] = t.lines[t.at], last = t.at === t.lines.length - 1;
+    const after = t.id === 'gate';
+    // action lines keep the last face on screen
+    let face = who;
+    for (let i = t.at; !face && i >= 0; i--) face = t.lines[i][0];
+    const art = FACES[face];
+    const leave = () => { g.talk = null; save(); then(); };
+    const list = [{ label: last ? (after ? 'Continue' : 'Back to the map') : 'Next', primary: true, run: () => { if (last) return leave(); t.at++; save(); talk(then); } }];
+    if (!last) list.push({ label: 'Skip', run: leave });
+    show('talk', art ? null : img(after ? 'gate' : D.nodes[t.id].img),
+      (art ? '<img class="portrait ' + art + '" src="' + img(art) + '" alt="">' : '') +
+      '<article class="talk"><p class="tag">' + (after ? 'After the Gate' : 'Between jobs · ' + D.nodes[t.id].name) + '</p><h1>' + t.title + '</h1>' +
+      (who ? '<p class="who">' + who + '</p><p class="said">' + line + '</p>' : '<p class="did">' + line + '</p>') +
+      hud() + buttons(list) + '</article>');
+    bind(screen, list);
+    screen.querySelector('.choice.primary').focus({ preventScroll: true });
+  }
+
   function result(id, c, text, led, radio, notes, fled) {
     const mood = fled || battleHurt(led) ? 'hurt' : led.mood;
     const head = { won: 'Job done', hurt: fled ? 'Broke off' : 'It cost you', calm: 'Moved on' }[mood];
     const relief = /fall back|Bell hums/.test(radio);
-    // the backdrop follows the mood and never repeats twice running
-    const pool = BACKDROPS[mood];
-    let art = pool[g.log.length % pool.length];
-    if (art === g.lastArt) art = pool[(g.log.length + 1) % pool.length];
-    g.lastArt = art;
+    // the stop's own darkened picture and the four paintings take turns
+    const own = g.log.length % 2 === 0, pool = BACKDROPS[mood];
+    let art = pool[(g.log.length >> 1) % pool.length];
+    if (art === g.lastArt) art = pool[((g.log.length >> 1) + 1) % pool.length];
+    if (!own) g.lastArt = art;
     save();
     card({
-      bg: img(art), tag: head + ' · ' + D.nodes[id].name, title: c.label, text, stats: false,
-      list: [{ label: 'Back to the map', primary: true, run: map }]
+      bg: img(own ? D.nodes[id].img : art), tag: head + ' · ' + D.nodes[id].name, title: c.label, text, stats: false,
+      list: [{ label: g.talk ? 'Continue' : 'Back to the map', primary: true, run: () => talk(map) }]
     });
-    app.dataset.page = 'result';
-    app.dataset.art = art;
+    if (!own) {
+      app.dataset.page = 'result';
+      app.dataset.art = art;
+    }
     const box = screen.querySelector('.card');
     box.classList.add('outcome', mood);
     box.querySelector('.choices').insertAdjacentHTML('beforebegin', led.html +
@@ -623,7 +674,7 @@
       ...n.shop.filter(m => !has(m)).map(m => ({ label: D.modules[m].name, hint: prices[m] + ' parts · ' + D.modules[m].info, disabled: g.parts < prices[m], run: trade(() => g.parts >= prices[m] && !has(m), () => { g.parts -= prices[m]; g.modules.push(m); }, D.modules[m].name + ' fitted.') }))
     ];
     if (g.water) list.push({ label: 'Sell the clean water', hint: 'parts +6', run: trade(() => g.water, () => { g.water = false; g.parts += 6; }, 'Sold.') });
-    list.push({ label: 'Leave', primary: true, run: map });
+    list.push({ label: 'Leave', primary: true, run: () => { g.talk = g.talk || compose(id, id); save(); talk(map); } });
     card({ bg: img(n.img), tag: 'Trader', title: n.name, text: n.text, list });
   }
 
@@ -689,7 +740,6 @@
     window.sfx('victory');
     card({
       bg: img('gate'), tag: 'Sector 1 complete', title: 'The Giza Gate is open', text,
-      lines: [['MIRA', 'There. The plateau.'], ['OLD MAN', 'You took the long way. So did they.']],
       list: [
         { label: 'Play Sector 1 again', primary: true, run: ships },
         { label: 'Main menu', hint: 'Sector 2, The Nile, is not built yet.', run: title }
@@ -703,6 +753,7 @@
     window.sound.music(prefs.sound);
     if (!g) return title();
     if (!g.crossed) return crossing();
+    if (g.talk) return talk(g.talk.id === 'gate' ? () => victory(g.gateText) : map);
     if (g.pending) {
       const { arrive: id, choice, risk } = g.pending;
       const c = D.nodes[id].choices?.[choice];

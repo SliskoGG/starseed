@@ -47,4 +47,8 @@ The film's music in this repository is an original synthesized bed. Voices are E
 
 ## Result screens
 
-Every job ends on a result screen that reads differently from the choice screen: gold for success, red when it cost something, blue-grey when the crew simply moved on. It lists gains, payments and losses. The backdrop comes from four pictures (`result_ramp`, `result_river`, `result_damaged`, `result_hull`) chosen by mood, never the same twice in a row.
+Every job ends on a result screen that reads differently from the choice screen: gold for success, red when it cost something, blue-grey when the crew simply moved on. It lists gains, payments and losses. The backdrop alternates between the stop's own darkened picture and four paintings (`result_ramp`, `result_river`, `result_damaged`, `result_hull`) chosen by mood.
+
+## Between the jobs
+
+A dialogue insert follows each job and the Gate: large portrait, speaker, one line at a time, skippable. The lines and the trigger rule are in [Between the Jobs](../story/INSERTS.md).

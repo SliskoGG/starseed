@@ -215,3 +215,23 @@ button small{color:var(--dim)}
 #app[data-page=result] #scenery:after{background:linear-gradient(90deg,#040b10ee 0,#040b10c4 34%,#040b1033 62%,#040b1000)}
 @media (max-width:760px){#app[data-page=result] #scenery:after{background:linear-gradient(0deg,#040b10fa 40%,#06121a88 62%,#06121a11)}}
 @media (max-width:760px){#app[data-page=result][data-art=result_river] #scenery{background-position:28% center}}
+
+/* between the jobs */
+.portrait{position:absolute;top:0;right:0;width:66%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%);animation:in .35s both;pointer-events:none}
+.portrait.bogdan_close{object-position:57% 30%}.portrait.mira{object-position:32% 30%}.portrait.oldman{object-position:53% 30%}
+#app[data-page=talk] #scenery:after{background:linear-gradient(90deg,#040b10f5,#06121acc 55%,#06121a99)}
+.talk{position:relative;width:min(640px,92%);min-height:100%;margin-left:6%;padding:24px 0;display:flex;flex-direction:column;justify-content:center;text-shadow:0 2px 8px #000}
+.talk h1{font-size:clamp(2rem,4.6vw,4rem);margin:.1em 0 .4em}
+.talk .who{margin:0 0 6px;color:var(--b);font-weight:700;letter-spacing:.06em}
+.talk .said{margin:0;font-size:clamp(1.15rem,1.7vw,1.55rem);line-height:1.55;min-height:6.4em}
+.talk .did{margin:0;font-size:1.1rem;font-style:italic;color:var(--dim);min-height:9.6em;line-height:1.6}
+.talk .hud{margin:14px 0 0}
+@media (max-width:760px){
+  .portrait{width:100%;height:52%;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+  .portrait.bogdan_close{object-position:53% top}.portrait.mira{object-position:47% top}.portrait.oldman{object-position:52% top}
+  .talk{margin:0 auto;justify-content:flex-end;padding:16px 0}
+  .talk h1{font-size:1.8rem}.talk .said,.talk .did{min-height:0;margin-bottom:8px}
+}
+@media (max-height:520px) and (min-aspect-ratio:1/1){
+  .talk h1{font-size:1.4rem;margin-bottom:.2em}.talk .said,.talk .did{font-size:.95rem;min-height:0}.talk .hud{display:none}
+}
