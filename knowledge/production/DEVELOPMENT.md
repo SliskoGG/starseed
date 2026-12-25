@@ -1,10 +1,10 @@
 # STARSEED · Browser demo development
 
-This guide describes the local multi-file demo. The GitHub `main` tree keeps scripts in `js/`, styles in `css/` and media in `assets/`, which the local copy may not yet do; matching filenames do not prove identical contents. Paths below are relative to the directory containing `index.html`. In the local distribution that is `Starseed/Projekat`, while these notes live in the enclosing workspace's `knowledge/`.
+This guide describes the local multi-file demo. The GitHub `main` tree keeps the demo in `demo/`, with scripts in `js/`, styles in `css/` and media in `assets/`, which the local copy may not yet do; matching filenames do not prove identical contents. Paths below are relative to the directory containing `index.html`. In the local distribution that is `Starseed/Projekat`, while these notes live in the enclosing workspace's `knowledge/`.
 
 ## Preview the right artifact
 
-From the demo root on Windows, run `py -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. Use `python` if the launcher is unavailable. Stop the server with Ctrl+C. No package installation or compilation is required for the multi-file version.
+From the demo root (`demo/` on GitHub) on Windows, run `py -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. Use `python` if the launcher is unavailable. Stop the server with Ctrl+C. No package installation or compilation is required for the multi-file version.
 
 Confirm the network panel shows separate requests for `js/game.js` and `js/world.js`. The standalone HTML export and the opening preview are separate artifacts. Do not assume a dialogue edit in one appears in another. Record the artifact and revision when reporting problems.
 

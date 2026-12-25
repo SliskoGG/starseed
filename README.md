@@ -15,9 +15,10 @@ Start with [`knowledge/CONTEXT.md`](knowledge/CONTEXT.md). Design, story, charac
 
 | Folder | What is in it |
 |---|---|
-| `js/` | The game's logic: story content, sound, battle, scanner puzzle |
-| `css/` | How the game looks: colours, fonts, layout, mobile view |
-| `assets/` | Pictures, fonts and app icons |
+| `demo/` | The playable prototype: everything it needs to run |
+| `demo/js/` | Story content, game controller, battle, scanner puzzle, sound |
+| `demo/css/` | Colours, fonts, layout, mobile view |
+| `demo/assets/` | Pictures, fonts and app icons |
 | `knowledge/` | Design, story, character and production notes |
 
-`index.html` starts the game and must stay in the top folder, as must `app.webmanifest`.
+The top-level `index.html` only forwards to `demo/`, so the Play link above keeps working.
