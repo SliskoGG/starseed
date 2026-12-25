@@ -473,9 +473,11 @@
   }
 
   function engage(id, c, outcome) {
+    const hull = g.hull;
     const fight = () => startFight(outcome.fight, D.nodes[id].img, fled => {
-      if (fled) return finish(id, c, 'You break off with the hull intact enough to fly, and nothing to show for it.', {});
-      finish(id, c, outcome.text, outcome.gain || {});
+      const lost = Math.max(0, hull - g.hull);
+      if (fled) return finish(id, c, 'You break off with the hull intact enough to fly, and nothing to show for it.', {}, lost, true);
+      finish(id, c, outcome.text, outcome.gain || {}, lost);
     });
     // a surprise needs a beat before the battle opens
     if (outcome !== c) return card({ bg: img(D.nodes[id].img), tag: 'Contact', title: 'It was not empty', text: 'Engines start behind you.', list: [{ label: 'Fight', primary: true, run: fight }] });
@@ -525,20 +527,56 @@
     return radio;
   }
 
-  function finish(id, c, text, gain) {
+  // what the job cost and brought, for the result screen
+  function ledger(c, gain, battle) {
+    const chips = [], add = (kind, label) => chips.push('<li class="' + kind + '">' + label + '</li>');
+    const names = { hull: 'Hull', fuel: 'Fuel', parts: 'Parts', morale: 'Morale', crew: 'Crew' };
+    Object.entries(c.cost || {}).forEach(([k, v]) => add('paid', names[k] + ' -' + v));
+    if (battle > 0) add('bad', 'Battle damage: hull -' + battle);
+    let good = false, bad = false;
+    for (const [k, v] of Object.entries(gain)) {
+      if (names[k]) {
+        add(v < 0 ? 'bad' : 'good', names[k] + (v < 0 ? ' ' : ' +') + v);
+        if (v < 0) bad = true; else good = true;
+      } else if (k === 'artifact') { add('find', 'Artifact: ' + D.artifacts[v].name); good = true; }
+      else if (k === 'module') { add('find', 'Module: ' + D.modules[v].name); good = true; }
+      else if (k === 'water') { add('good', 'Clean water aboard'); good = true; }
+      else if (k === 'reveal') { add('good', 'Route ahead revealed'); good = true; }
+      else if (k === 'alert') { add('bad', 'You were heard'); bad = true; }
+    }
+    return { mood: bad ? 'hurt' : good ? 'won' : 'calm', html: chips.length ? '<ul class="ledger">' + chips.join('') + '</ul>' : '' };
+  }
+
+  function finish(id, c, text, gain, battle = 0, fled = false) {
+    const before = g.crew;
     const notes = apply(gain);
     const radio = complete(id, c, gain);
     g.log.push(D.nodes[id].name + ': ' + c.label + '.');
     save();
     if (id === 'gate') return victory(text);
-    const summary = [describe(gain), ...notes].filter(Boolean).join(' · ');
     if (radio) window.sfx(id === 'm01' ? 'alarm' : 'signal');
-    card({
-      bg: img(D.nodes[id].img), tag: D.nodes[id].name, title: c.label, text,
-      lines: radio ? [['RADIO', radio]] : [],
-      list: [{ label: summary ? 'Take it and go' : 'Go', hint: summary, primary: true, run: map }]
-    });
+    // the medic kit can turn a lost crew member back into nobody lost
+    const shown = gain.crew < 0 && g.crew === before ? { ...gain, crew: undefined } : gain;
+    if (shown.crew === undefined) delete shown.crew;
+    result(id, c, text, ledger(c, shown, battle), radio, notes, fled);
   }
+
+  function result(id, c, text, led, radio, notes, fled) {
+    const mood = fled || battleHurt(led) ? 'hurt' : led.mood;
+    const head = { won: 'Job done', hurt: fled ? 'Broke off' : 'It cost you', calm: 'Moved on' }[mood];
+    const relief = /fall back|Bell hums/.test(radio);
+    card({
+      bg: img(D.nodes[id].img), tag: head + ' · ' + D.nodes[id].name, title: c.label, text, stats: false,
+      list: [{ label: 'Back to the map', primary: true, run: map }]
+    });
+    const box = screen.querySelector('.card');
+    box.classList.add('outcome', mood);
+    box.querySelector('.choices').insertAdjacentHTML('beforebegin', led.html +
+      notes.map(n => '<p class="note">' + n + '</p>').join('') +
+      (radio ? '<p class="radioline' + (relief ? ' relief' : '') + '"><b>Radio</b>' + radio + '</p>' : '') + hud());
+  }
+  // a fight that was won but left holes is still shown as a cost
+  const battleHurt = led => led.html.includes('Battle damage');
 
   function listen(id) {
     screen.hidden = true;

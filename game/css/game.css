@@ -192,3 +192,22 @@ button small{color:var(--dim)}
   .mapHint{bottom:calc(var(--bt) + 48px)}.mapHint p{font-size:.75rem}.mapHint small{display:none}
   .mapFooter{padding-top:4px}.shipStrip img{height:36px}.shipStrip h3{font-size:1rem}.navItems .outline{min-height:34px;font-size:.85rem;padding:5px 10px}
 }
+
+/* the result of a job: reads differently from the screen where you choose */
+.card.outcome{--mood:#a9c3cc;border-left:3px solid var(--mood);padding-left:26px}
+.card.outcome.won{--mood:var(--gold)}
+.card.outcome.hurt{--mood:var(--red)}
+.outcome .tag,.outcome h1{color:var(--mood)}
+.outcome h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+.outcome .action{color:#d5e6ea;font-style:italic;font-size:1.15rem}
+.outcome.won .action{color:#fff0c8}
+.outcome.hurt .action{color:#ffc4b3}
+.ledger{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:6px 0;padding:0}
+.ledger li{font:400 .82rem Mono,monospace;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;padding:6px 10px;background:#06121acc}
+.ledger .good{color:#93e6a8}.ledger .bad{color:var(--red)}.ledger .find{color:#d9c2ff}.ledger .paid{color:var(--dim)}
+.note{color:#93e6a8}
+.radioline{margin:10px 0 0;color:#ffb09a;font:400 .92rem/1.5 Mono,monospace}
+.radioline b{display:block;letter-spacing:.14em;text-transform:uppercase}
+.radioline.relief{color:var(--blue)}
+.outcome .hud{margin:16px 0 0}
+.outcome .choices .choice{align-items:center;text-align:center;border-color:var(--mood)}
