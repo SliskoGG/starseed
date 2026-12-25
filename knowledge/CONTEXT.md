@@ -41,6 +41,7 @@ Finish the story and you have one playthrough and one ending: **Reset**, **Refus
 
 - [Campaign](story/STORY.md) — history, revelations and the three endings.
 - [Egypt](story/CAMPAIGN_TREATMENT_EGYPT.md) — the opening and the first sector, scene by scene.
+- [Between the jobs](story/INSERTS.md) — the scene after Captain Rashid and the dialogue inserts.
 - [Spoken script](story/SCRIPT.md) — an earlier recording. The Egypt treatment replaces it.
 
 **Characters** · full plot · `characters/`

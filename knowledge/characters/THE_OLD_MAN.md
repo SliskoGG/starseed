@@ -77,6 +77,8 @@ This is the single most important writing rule for the old man:
 4. **Let the "crazy old man" doubt breathe:** Give Bogdan and Mira genuine moments on the bridge where they argue about whether they are following a genius, a con artist, or a half-senile drifter who got lucky once at a ruin.
 5. **Oblique truths:** He withholds context and lets people draw the comforting conclusion. Late in Act II, faced with the physical record, he speaks plainly, still calm.
 
+**Register:** high, formal English with the cadence of scripture, without contractions or slang. Profound and oblique, yet each line makes sense on first hearing. [Between the Jobs](../story/INSERTS.md) holds the working samples.
+
 **How he speaks:** *"Your left engine sounds better."* / *"The last time, it rained here for forty days."* / *"They built the wall to keep the river out. Funny—the river was never what they were afraid of."* / *"Don’t look at the door. Listen to what’s underneath your boots."* He talks about the engine, the weather and the ground underfoot. He names his house and states his plan in one plain speech, late, when Mira already has the record in her hands.
 
 ---
