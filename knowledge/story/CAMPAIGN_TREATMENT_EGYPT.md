@@ -1,5 +1,7 @@
 # STARSEED — Egypt Campaign Treatment (Chapter I)
 
+> **Version 2 note:** Sector 1 (The Giza Approach) is now defined in [`../design/SECTOR1.md`](../design/SECTOR1.md). It replaces the South Airstrip scene and the leg-by-leg fuel plan below.
+
 A clean, scene-by-scene treatment and Mission 1 gameplay breakdown covering the opening sequence, starting ship launch, and the streamlined Egypt sector from departure to exit.
 
 ---
@@ -14,7 +16,7 @@ A clean, scene-by-scene treatment and Mission 1 gameplay breakdown covering the 
 ### Scene 2 — The Contract *(Opening Cinematic)*
 - **Location:** Bogdan’s hangar.
 - **Goal:** Introduce Mira and the old man, establish the paid Egypt contract cleanly, and show their distinct personalities without forced drama.
-- **What happens:** Clients come to Bogdan for transport jobs all the time, so when footsteps approach the hangar, he stays calm and wipes his hands on a rag. **Mira** walks in first with a field satchel, followed by **the old man** in a heavy wool coat. Mira keeps it businesslike: she needs an armed pilot to fly them south to two sites in Egypt—**Giza**, then **Aswan**, 800 kilometers south. Bogdan does not interrogate her about what she is looking for or why; he is a paid pilot, not a researcher. He asks only about the route, checkpoints, and payment. Mira offers fuel canisters, a rifle, and ammunition up front, plus an extra hidden fuel canister waiting at the south airstrip. While Bogdan checks the numbers, the old man wanders near the cruiser’s hull and makes one strange, high-altitude remark about the metal and the desert below—something so sideways that Bogdan briefly wonders if Mira brought a senile old drifter along, then shrugs it off. Paid fuel is paid fuel. He accepts the contract and tells both passengers to keep to the passenger bay away from his flight controls.
+- **What happens:** Clients come to Bogdan for transport jobs all the time, so when footsteps approach the hangar, he stays calm and wipes his hands on a rag. **Mira** walks in first with a field satchel, followed by **the old man** in a heavy wool coat. Mira keeps it businesslike: she needs an armed pilot to fly them south to two sites in Egypt—**Giza**, then **Aswan**, 800 kilometers south. Bogdan does not interrogate her about what she is looking for or why; he is a paid pilot, not a researcher. He asks only about the route, checkpoints, and payment. Mira offers three drums of fuel, a rifle, and ammunition up front. While Bogdan checks the numbers, the old man wanders near the cruiser’s hull and makes one strange, high-altitude remark about the metal and the desert below—something so sideways that Bogdan briefly wonders if Mira brought a senile old drifter along, then shrugs it off. Paid fuel is paid fuel. He accepts the contract and tells both passengers to keep to the passenger bay away from his flight controls.
 
 ### Scene 3 — Beginning of the Game: Starting Ship & Map Launch *(Interactive — Hangar → Bridge)*
 - **Location:** Hangar bay → Commander’s Bridge (Egypt Sector Map).

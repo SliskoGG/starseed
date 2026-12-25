@@ -4,7 +4,7 @@ Single-player. You command a freight ship on Earth in 2087. Fuel is short. The m
 
 ## The opening job
 
-Bogdan Voss, 58, flies freight alone from his hangar. Mira, 31, a historian working on her own, hires him to fly her and an old man to two sites in Egypt: **Giza first, then Aswan, 800 kilometers south**. A copper disc is buried under the pyramid at Giza. A stone is buried in the quarries at Aswan. She says the two pieces fit. She pays with fuel, a rifle and ammunition, and tells him one more fuel canister is hidden at the south airstrip.
+Bogdan Voss, 58, flies freight alone from his hangar. Mira, 31, a historian working on her own, hires him to fly her and an old man to two sites in Egypt: **Giza first, then Aswan, 800 kilometers south**. A copper disc is buried under the pyramid at Giza. A stone is buried in the quarries at Aswan. She says the two pieces fit. She pays with three drums of fuel, enough to get there and back, plus food, a rifle and ammunition.
 
 That trip is the first playable sector. Five flights. Twice you pick one stop and the other stays closed for this attempt. The sector ends at Aswan, where the pieces are joined and the ship fights the sector guardian.
 

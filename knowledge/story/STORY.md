@@ -68,7 +68,7 @@ Clients come to his hangar all the time, so he stays calm when footsteps approac
 
 ### Mission 1 — The Egypt Run
 
-Five flights: the south airstrip, a fork on the approach to Giza, the Giza plateau, a fork on the road south, and the Aswan vault with the sector guardian.
+Five flights: the Corridor checkpoint, a fork on the approach to Giza, the Giza plateau, a fork on the road south, and the Aswan vault with the sector guardian.
 
 At Giza, recovering the copper disc starts a pulse on the cockpit instruments. Mira pushes into the cockpit uninvited and Bogdan is too rattled to throw her out. On the road south the two share their first doubt about the old man. At Aswan the disc and the stone lock together and a far stronger signal answers from other continents. Mira separates them. The local hum stops. The distant signals keep coming.
 

@@ -2,7 +2,7 @@
 
 *Chapter I · Opening screenplay · Earth, 2087*
 
-The opening of the [Egypt campaign](CAMPAIGN_TREATMENT_EGYPT.md), from the first image to the South Airstrip. The [earlier recording](SCRIPT.md) is preserved separately.
+The opening of the [Egypt campaign](CAMPAIGN_TREATMENT_EGYPT.md), from the first image to the Corridor checkpoint. The [earlier recording](SCRIPT.md) is preserved separately.
 
 ## I. Hold Position
 
@@ -262,27 +262,13 @@ Payment?</p>
 Mira places a brass key on the table.
 
 <p align="center">MIRA<br>
-Depot twelve. Across the runway. Two<br>
+Depot twelve. Across the runway. Three<br>
 drums of aviation fuel.</p>
 
 <p align="center">BOGDAN<br>
-Two drums get us there. What gets us<br>
-home?</p>
-
-<p align="center">MIRA<br>
-Another canister at the south airstrip.<br>
-Buried under the windsock.</p>
-
-<p align="center">BOGDAN<br>
-Who put it there?</p>
-
-<p align="center">MIRA<br>
-I did. Four days ago.</p>
+That covers there and back.</p>
 
 Bogdan picks up the key.
-
-<p align="center">BOGDAN<br>
-That's the flight covered.</p>
 
 <p align="center">MIRA<br>
 There's a month's worth of food in the<br>
@@ -314,13 +300,6 @@ Bogdan unlocks the depot. Light floods into the small storage building.
 He draws a sample of fuel into a glass container and holds it against the light. He checks the rifle, examines the ammunition and runs his thumb around the factory seal on one of the oil cans.
 
 He checks the second can.
-
-<p align="center">BOGDAN<br>
-We stop at the airstrip first. If that<br>
-fuel's missing, we turn around.</p>
-
-<p align="center">MIRA<br>
-Agreed.</p>
 
 <p align="center">BOGDAN<br>
 Giza. Aswan. Then I bring you back.<br>
@@ -559,44 +538,32 @@ Only the Standard Freight Cruiser is available on the first expedition. Courier,
 
 <p align="center"><b>Begin Expedition</b></p>
 
-## VII. The Bridge
+## VII. The Crossing
 
-The navigation display activates, revealing the Egypt sector map.
+**EXT. WORLD MAP - DAY**
 
-**Chapter I — A Simple Contract**
+The hangar is marked on the north shore. A flight line draws south across what is left of the sea, towards Egypt.
 
-Transport Mira and her guide to Giza and Aswan.
+<p align="center">MIRA (ON INTERCOM)<br>
+Voss? How long until we see land?</p>
 
-**Current objective: Recover the reserve fuel at the South Airstrip.**
+<p align="center">BOGDAN<br>
+An hour. Less, if the wind holds.</p>
 
-A short burst of interference comes through the intercom.
+<p align="center">MIRA (ON INTERCOM)<br>
+This used to be open sea.</p>
 
-**Mira:** Voss? Can you hear me?
+<p align="center">OLD MAN (ON INTERCOM)<br>
+It was deeper here.</p>
 
-**Bogdan:** Loud and clear.
+The line reaches the Egyptian coast. The view closes in on the Giza Approach.
 
-**Mira:** The windsock at the south strip. Red and white. The canister's buried at the base.
+## VIII. The Corridor
 
-**Bogdan:** Understood. Make sure you're both strapped in.
+**EXT. CORRIDOR CHECKPOINT - DAY**
 
-**Mira:** We are.
+The causeway emerges through the dust. Two gun batteries sit above it. To the west, the dry irrigation channel. The radio crackles.
 
-The intercom clicks off. The South Airstrip is highlighted on the navigation display. The player has control of the bridge.
+**Mission 01 — The Corridor**
 
-**First destination: The South Airstrip** · Flight cost: 1 Fuel
-
-## VIII. First flight
-
-The player confirms departure.
-
-The engines accelerate. The cruiser rises above the hangar and banks over the abandoned outskirts of the city.
-
-A low-altitude flight across fractured highways, dry riverbeds and isolated settlements.
-
-For a few seconds, there is no dialogue. Just flight.
-
-The South Airstrip emerges through the dust. A torn red-and-white windsock. A fallen radio mast. An empty runway.
-
-The cruiser lands.
-
-**Mission 01 — The South Airstrip**
+The player chooses: slip through the channel, or pay the toll. Once it is behind them, the radio alarm is raised and the Corridor Guard starts to follow.
