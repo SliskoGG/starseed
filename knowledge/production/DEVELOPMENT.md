@@ -60,3 +60,11 @@ These are expected checks, not a report of passed tests. Use disposable runs and
 6. **Responsive and audio:** rotate on the map, open and dismiss a sheet, enter and leave Signal and battle. Verify connectivity lines still meet nodes, controls remain reachable, overlays release input, and music and effects respect settings.
 
 For a defect, include expected versus actual behavior, smallest reproduction, browser and viewport, input method, motion setting, relevant run state and whether refresh changes the result. Use sanitized excerpts rather than exporting an entire browser profile.
+
+## Version 2 (`game/`)
+
+Version 2, in `game/`, is the official version: the top-level `index.html` forwards to it. It is a separate build; `demo/` stays as the version 1 prototype (tag `prototype-v1`). Open `game/index.html` directly in a browser; there is no build step. Save keys start with `starseed2.` and do not touch version 1 saves. The design it implements is [Sector 1](../design/SECTOR1.md).
+
+Regression path: new expedition, skip film, begin, skip flight, the Entry Point, one stop on each route, turn back into the hunters, the Giza Gate, reload in the middle of a fight and on a story card.
+
+The crossing is drawn live by `game/js/flight.js` over `assets/img/map.webp` (longitude 6–42, latitude 23–49, rendered from Natural Earth coastlines). The film has Pause and Skip only. Saves are stored under `starseed2.save.v3`.

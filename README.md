@@ -5,7 +5,7 @@ Single-player narrative tactical roguelite set on a dying Earth in 2087.
 ## Live Links
 
 - **[Play STARSEED (Launch Game)](https://sliskogg.github.io/starseed/)**
-- **[Interactive Mission 1: Egypt Map](https://sliskogg.github.io/starseed/egypt-mission-map.html)**
+- [Version 1 planning map of Mission 1](https://sliskogg.github.io/starseed/egypt-mission-map.html) (superseded by the game)
 
 ## Documentation
 
@@ -15,10 +15,11 @@ Start with [`knowledge/CONTEXT.md`](knowledge/CONTEXT.md). Design, story, charac
 
 | Folder | What is in it |
 |---|---|
-| `demo/` | The playable prototype: everything it needs to run |
-| `demo/js/` | Story content, game controller, battle, scanner puzzle, sound |
-| `demo/css/` | Colours, fonts, layout, mobile view |
-| `demo/assets/` | Pictures, fonts and app icons |
+| `game/` | The official game (version 2): everything it needs to run |
+| `game/js/` | Stops and content, game flow, dialogue, flight, battle, signal puzzle, sound |
+| `game/css/` | Layout, colours, mobile view |
+| `game/assets/` | Pictures, film, audio and fonts |
+| `demo/` | The first prototype (version 1), kept for reference |
 | `knowledge/` | Design, story, character and production notes |
 
-The top-level `index.html` only forwards to `demo/`, so the Play link above keeps working.
+The top-level `index.html` forwards to `game/`, so the Play link above opens the official version. The first prototype is still playable at [demo/](https://sliskogg.github.io/starseed/demo/).
