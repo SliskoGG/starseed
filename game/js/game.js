@@ -548,7 +548,7 @@
       chapter: f.level || 1, boss: !!f.boss, enemy: f.enemy, ship: 'Cruiser',
       hp: Math.max(1, Math.round(g.hull * scale)), maxHp: 100, hullScale: scale,
       attack: has('cannon') ? 2 : 0, armor: has('armor') ? 2 : 0, reactor: g.crew > 3 ? 1 : 0,
-      crew: g.crew, morale: g.morale, seed: (g.seed + g.fights * 7919) >>> 0, easy: g.easy, perun: false,
+      crew: g.crew, morale: g.morale, seed: (g.seed + g.fights * 7919) >>> 0, easy: g.easy, storm: false,
       noFlee: !!(f.noFlee || f.boss), upgrades: [], bg: img(bg), motion: true,
       playerArt: D.ship.art, enemyArt: img(f.boss ? 'ship2' : 'ship3')
     }, r => {

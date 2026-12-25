@@ -183,10 +183,10 @@ function encounter(o,fx=()=>{}){
    }
    for(let u of units)if(u.side&&dist(u,p)<1.57)damage(u,23*mult[0]*(mods.has('salvo')?1.55:1))
   } else if(k===4){S.shield=Math.max(S.shield,6);fx('shield',{})}
-  else if(k===5&&o.perun){
+  else if(k===5&&o.storm){
    if(!units.some(u=>u.hp>0&&u.side)&&S.warning?.kind!==2&&!S.rootTime)return false
    for(let u of units)if(u.side&&u.hp>0){fx('bolt',u);damage(u,26*mult[0])}
-   fx('perun',{})
+   fx('storm',{})
    if(S.warning?.kind===2)interrupt()
    if(S.rootTime>0){S.rootTime=0;fx('unroot',{})}
   }
@@ -735,7 +735,7 @@ function markup(o){
 
 
 window.startBattle=function(el,opts,onEnd) {
- const o=Object.assign({chapter:1,boss:false,enemy:'Raider',ship:'Cruiser',hp:100,maxHp:100,attack:0,armor:0,reactor:0,crew:3,morale:3,seed:7,easy:false,perun:false},opts)
+ const o=Object.assign({chapter:1,boss:false,enemy:'Raider',ship:'Cruiser',hp:100,maxHp:100,attack:0,armor:0,reactor:0,crew:3,morale:3,seed:7,easy:false,storm:false},opts)
  el.innerHTML=markup(o)
  const $=s=>el.querySelector(s), $$=s=>Array.from(el.querySelectorAll(s))
  const root=$('#sb-ui'),view=$('.sb-canvas'),c=view.getContext('2d'),slots=$$('.sb-slot'),guide=$('.sb-guide'),clock=$('.sb-clock span'),button=$('.sb-pause'),power=$('.sb-supply strong'),bar=$('.sb-supply i'),health=$$('.sb-hp'),hbars=$$('.sb-portrait .sb-bar i'),menus=$$('.sb-menu'),overlay=$('.sb-overlay'),box=$('.sb-dialog')
@@ -796,7 +796,7 @@ window.startBattle=function(el,opts,onEnd) {
    const points=[]
    for(let i=0;i<=13;i++)points.push({x:p.x+(i>0&&i<13?(Math.random()-.5)*.6:0),y:p.y-(4+p.y)*i/13})
    effect('bolt',.55,{points,col:GOLD})
-  }else if(k==='perun'){
+  }else if(k==='storm'){
    shake=.09;sfx('thunder');note('Storm cannon hit every hostile drone.')
   }else if(k==='shield'||k==='ward'){
    sfx('charge');note(k==='ward'?'Reserve shield up for 7 seconds.':'Shield up for 6 seconds.')
@@ -834,7 +834,7 @@ window.startBattle=function(el,opts,onEnd) {
   else if(k==='terrain'){effect('flare',.28,{size:.55,col:p.kind>0?BLUE:RED});bursts(8,.4)}
  }
  const S=encounter(o,event)
- if(!o.perun)slots[5].title='Not fitted on this ship.'
+ if(!o.storm)slots[5].title='Not fitted on this ship.'
  let dirty=true,drag=null,held=null,compact=false,painted=0
  const coarse=window.matchMedia?.('(pointer: coarse)')?.matches
  function fit(){
@@ -876,7 +876,7 @@ window.startBattle=function(el,opts,onEnd) {
    return when+(S.cd[4]<=0?'Strike on the red cells. Raise the Shield.':'Drones on the red cells are in danger.')
   }
   if(noteTime>age)return label
-  if(S.rootTime>0)return 'Gun lock · '+Math.ceil(S.rootTime)+' s. '+(o.perun&&S.cd[5]<=0?'Fire the Storm cannon.':'Send drones down another lane.')
+  if(S.rootTime>0)return 'Gun lock · '+Math.ceil(S.rootTime)+' s. '+(o.storm&&S.cd[5]<=0?'Fire the Storm cannon.':'Send drones down another lane.')
   if(S.frozen>0)return types[S.frozenType].name+' drones locked for '+Math.ceil(S.frozen)+' s. Send another type.'
   if(hover&&!drag?.active){
    let u=S.units.find(v=>v.side&&v.hp>0&&dist(v,hover)<.64)
@@ -911,7 +911,7 @@ window.startBattle=function(el,opts,onEnd) {
   write(power,Math.floor(S.energy)+' / 10')
   bar.style.transform='scaleX('+(S.energy/10)+')'
   slots.forEach((b,i)=>{
-   const off=(i===5&&!o.perun)||S.cd[i]>0||(i<3&&S.energy<types[i].cost)
+   const off=(i===5&&!o.storm)||S.cd[i]>0||(i<3&&S.energy<types[i].cost)
    b.classList.toggle('defer',!!off)
    b.classList.toggle('active',i===selected)
    b.classList.toggle('counter',counter(i)&&!off)
@@ -921,7 +921,7 @@ window.startBattle=function(el,opts,onEnd) {
    if(i>=3){
     const cool=b.lastElementChild
     cool.hidden=!off
-    const locked=i===5&&!o.perun
+    const locked=i===5&&!o.storm
     write(cool,locked?'II':Math.ceil(S.cd[i])+' s')
     if(off)cool.style.setProperty('--fill',locked?'0':String(Math.max(0,1-S.cd[i]/(types[i].cd*(o.upgrades?.includes('echo')?.75:1)))))
    }
@@ -939,7 +939,7 @@ window.startBattle=function(el,opts,onEnd) {
  function select(i){
   dirty=true
   if(!alive||S.end||!overlay.hidden)return
-  if(i===5&&!o.perun){note('No Storm cannon fitted on this ship.');return}
+  if(i===5&&!o.storm){note('No Storm cannon fitted on this ship.');return}
   if(S.cd[i]>0){note('Ready again in '+Math.ceil(S.cd[i])+' s.');return}
   if(i===5&&!S.rootTime&&S.warning?.kind!==2&&!S.units.some(u=>u.hp>0&&u.side)){note('Wait for a hostile.');return}
   if(i>=4){S.order(i);hud();return}
@@ -1034,7 +1034,7 @@ window.startBattle=function(el,opts,onEnd) {
   if(S.end)return
   if(overlay.hidden){resumeMenu=!paused;paused=true;noteTime=0;hud()}
   const loss=Math.min(Math.max(0,Math.ceil(S.hp[0])-1),12)
- const help=(guardian?'<p><b>'+guardian.name+'</b> · '+guardian.brief+' The commander\'s armour blunts direct hits. Every escort destroyed costs it hull, and an interrupt returns one energy.</p>':'')+'<p>Destroy the orange ship. Pick a drone, then a cell in the lane you want. On a touch screen you can drag it. Your drones leave from the blue side, advance and fight on their own.</p><p><b>Scout</b> beats Lancer, <b>Lancer</b> beats Gunship, <b>Gunship</b> beats Scout. Every hostile destroyed also damages their ship.</p><p>Blue cells heal and speed up, orange cells damage. <b>Pulse</b> hits an area. Raise the <b>Shield</b> before a strike.'+(o.perun?' <b>Storm</b> hits every hostile drone.':'')+'</p><p>'+(compact?'Pause stops time and still lets you launch. Tap 1× to double the speed.':'Space pauses, X changes speed, keys 1–6 choose drones and powers.')+'</p>'
+ const help=(guardian?'<p><b>'+guardian.name+'</b> · '+guardian.brief+' The commander\'s armour blunts direct hits. Every escort destroyed costs it hull, and an interrupt returns one energy.</p>':'')+'<p>Destroy the orange ship. Pick a drone, then a cell in the lane you want. On a touch screen you can drag it. Your drones leave from the blue side, advance and fight on their own.</p><p><b>Scout</b> beats Lancer, <b>Lancer</b> beats Gunship, <b>Gunship</b> beats Scout. Every hostile destroyed also damages their ship.</p><p>Blue cells heal and speed up, orange cells damage. <b>Pulse</b> hits an area. Raise the <b>Shield</b> before a strike.'+(o.storm?' <b>Storm</b> hits every hostile drone.':'')+'</p><p>'+(compact?'Pause stops time and still lets you launch. Tap 1× to double the speed.':'Space pauses, X changes speed, keys 1–6 choose drones and powers.')+'</p>'
   let title='Tactical pause',body='<p>Drones launched · '+S.launched+' &nbsp; / &nbsp; Destroyed · '+S.kills+'</p>',commands=[['Back to battle',closeMenu],['How to fight',()=>menu('help')]]
   if(!o.boss&&!o.noFlee)commands.push(['Break off',()=>menu('flee')])
   commands.push(['Main menu',()=>menu('leave')])
