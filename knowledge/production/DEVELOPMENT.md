@@ -65,4 +65,6 @@ For a defect, include expected versus actual behavior, smallest reproduction, br
 
 Version 2 is a separate build in `game/`; `demo/` stays as the version 1 prototype (tag `prototype-v1`). Open `game/index.html` directly in a browser; there is no build step. Save keys start with `starseed2.` and do not touch version 1 saves. The design it implements is [Sector 1](../design/SECTOR1.md).
 
-Regression path: new expedition, skip film, begin, skip flight, Mission 01, one stop on each route, turn back into the hunters, the Giza Gate, reload in the middle of a fight and on a story card.
+Regression path: new expedition, skip film, begin, skip flight, the Entry Point, one stop on each route, turn back into the hunters, the Giza Gate, reload in the middle of a fight and on a story card.
+
+The crossing is drawn live by `game/js/flight.js` over `assets/img/map.webp` (longitude 6–42, latitude 23–49, rendered from Natural Earth coastlines). The film has Pause and Skip only. Saves are stored under `starseed2.save.v3`.

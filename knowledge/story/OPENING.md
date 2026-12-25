@@ -564,6 +564,6 @@ The line reaches the Egyptian coast. The view closes in on the Giza Approach.
 
 The causeway emerges through the dust. Two gun batteries sit above it. To the west, the dry irrigation channel. The radio crackles.
 
-**Mission 01 — The Corridor**
+**Entry Point — The Corridor**
 
 The player chooses: slip through the channel, or pay the toll. Once it is behind them, the radio alarm is raised and the Corridor Guard starts to follow.

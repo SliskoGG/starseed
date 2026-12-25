@@ -4,7 +4,7 @@
   const D = window.DATA, $ = s => document.querySelector(s);
   const app = $('#app'), screen = $('#screen'), over = $('#over'), note = $('#notice');
   const field = $('#battle'), dish = $('#signal'), scenery = $('#scenery');
-  const SAVE = 'starseed2.save', PREFS = 'starseed2.prefs';
+  const SAVE = 'starseed2.save.v3', PREFS = 'starseed2.prefs';
   const MAXHULL = D.ship.hull;
 
   const read = (k, fallback) => {
@@ -17,7 +17,7 @@
   const prefs = Object.assign({ sound: true, easy: true }, read(PREFS, {}));
   let g = read(SAVE, null);
   if (g && (g.v !== 2 || !D.nodes[g.node])) g = null;
-  let battle = null, puzzle = null, timers = [], busy = false, noteTimer = 0, shownAt = 0, drawnTall = false;
+  let flying = null, battle = null, puzzle = null, timers = [], busy = false, noteTimer = 0, shownAt = 0, drawnTall = false;
 
   const img = name => 'assets/img/' + name + '.webp';
   const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
@@ -47,6 +47,8 @@
   /* ---------- screens ---------- */
   function show(name, bg, html) {
     clearTimers();
+    flying?.destroy();
+    flying = null;
     window.sound.hush();
     app.dataset.page = name;
     closeSheet();
@@ -121,23 +123,30 @@
   }
   function help() {
     sheet('How to play',
-      '<p><b>The map.</b> Four routes lead from the Corridor to the Giza Gate. Each jump costs 1 fuel. You may cross between neighbouring routes, and you may turn back.</p>' +
-      '<p><b>The radio alarm.</b> Nothing hunts you until the first mission is done. After that, every mission that makes noise brings the hunters one step closer behind you. Fly back into them and you fight two or three times in a row, with no repairs.</p>' +
+      '<p><b>The map.</b> Four routes lead from the entry point to the Giza Gate. Each jump costs 1 fuel. You may cross between neighbouring routes, and you may turn back.</p>' +
+      '<p><b>The radio alarm.</b> Nothing hunts you until you are through the entry point. After that, every mission that makes noise brings the hunters one step closer behind you. Fly back into them and you fight two or three times in a row, with no repairs.</p>' +
       '<p><b>Battle.</b> Battles start paused. Choose a drone, tap a lane to launch it, then press Start. Scout beats Lancer, Lancer beats Gunship, Gunship beats Scout. Pause at any time to give orders.</p>' +
       '<p><b>Crew and morale.</b> A bigger crew recharges battle energy faster. Higher morale makes your drones hit harder.</p>' +
-      '<p><b>Damage stays.</b> Repair at traders, or patch the hull from the map using parts.</p>');
+      '<p><b>Damage stays.</b> Repair at traders, or patch the hull from the Ship button using parts.</p>');
   }
 
   function film() {
-    show('film', null, '<div class="film"><video src="assets/video/opening.mp4" playsinline controls></video><button type="button" class="skip">Skip film</button></div>');
+    show('film', null, '<div class="film"><video src="assets/video/opening.mp4" playsinline disablepictureinpicture></video>' +
+      '<div class="filmbar"><button type="button" data-film="pause">Pause</button><button type="button" data-film="skip">Skip film</button></div></div>');
     window.sound.music(false);
-    const video = screen.querySelector('video');
-    const done = () => { window.sound.music(prefs.sound); ships(); };
+    const video = screen.querySelector('video'), pause = screen.querySelector('[data-film=pause]');
+    const done = () => { video.pause(); window.sound.music(prefs.sound); ships(); };
+    const toggle = () => { if (video.paused) video.play().catch(() => {}); else video.pause(); };
     video.muted = !prefs.sound;
+    video.onplay = () => { pause.textContent = 'Pause'; };
+    video.onpause = () => { pause.textContent = 'Play'; };
     video.onended = done;
     video.onerror = () => say('The film could not be played here. Use Skip film.');
-    screen.querySelector('.skip').onclick = done;
-    video.play().catch(() => say('Press play to start the film.'));
+    video.onclick = pause.onclick = toggle;
+    video.oncontextmenu = e => e.preventDefault();
+    screen.querySelector('[data-film=skip]').onclick = done;
+    pause.focus({ preventScroll: true });
+    video.play().catch(() => { pause.textContent = 'Play'; });
   }
 
   function ships() {
@@ -157,8 +166,8 @@
 
   function begin() {
     g = {
-      v: 2, easy: prefs.easy, node: 'start', hull: D.ship.hull, fuel: D.ship.fuel, parts: D.ship.parts, crew: 3, morale: 3,
-      modules: [], artifacts: [], visited: { start: true }, done: { start: true }, cleared: {}, alarm: false, hunters: -1,
+      v: 2, easy: prefs.easy, node: 'm01', hull: D.ship.hull, fuel: D.ship.fuel - 1, parts: D.ship.parts, crew: 3, morale: 3,
+      modules: [], artifacts: [], visited: { m01: true }, done: {}, log: ['Crossed from the hangar. One drum burned.'], talked: 0, scanned: false, cleared: {}, alarm: false, hunters: -1,
       water: false, reveal: false, skimmed: false, engineUsed: false, medUsed: false, tabletUsed: false,
       jumps: 0, discoveries: 0, fights: 0, seed: (Date.now() % 4294967295) >>> 0, pending: null, over: false, crossed: false
     };
@@ -168,57 +177,8 @@
 
   /* ---------- world map ---------- */
   function crossing() {
-    const path = 'M 566 112 C 610 190, 560 300, 640 405';
-    show('world', null, '<div class="world"><svg viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" aria-label="World map: from the hangar south to Egypt">' +
-      '<rect width="1000" height="560" fill="#0b1820"/>' +
-      // north shore
-      '<path class="land" d="M0 0H1000V78L940 92 880 74 820 104 760 90 700 128 668 108 640 150 612 142 590 118 552 108 520 130 505 172 488 182 470 142 448 120 430 150 455 196 478 218 452 222 420 190 386 150 340 128 300 146 270 196 232 214 196 204 150 236 96 232 40 252 0 244Z"/>' +
-      // old coastline and shrunken sea
-      '<path class="oldsea" d="M0 330 90 318 190 336 300 322 400 352 500 340 600 362 700 346 800 366 900 348 1000 362"/>' +
-      '<path class="sea" d="M90 282 180 258 290 272 380 244 470 268 560 252 650 284 760 262 870 286 930 268 900 312 780 318 660 330 540 310 420 318 300 296 190 308Z"/>' +
-      // Africa
-      '<path class="land" d="M0 392L90 378 170 396 260 386 330 420 390 452 470 440 520 410 565 414 600 392 640 384 668 396 700 388 742 398 790 392 800 420 836 470 860 560H0Z"/>' +
-      '<path class="land" d="M806 560L780 430 806 392 850 370 900 388 1000 380V560Z"/>' +
-      '<path class="nile" d="M642 392 648 405 640 422 652 455 646 490 660 520 655 560M642 392 622 386M642 392 662 387"/>' +
-      '<path class="flight ghost" d="' + path + '"/><path class="flight live" pathLength="1" d="' + path + '"/>' +
-      '<g class="pin"><circle cx="566" cy="112" r="7"/><text x="580" y="108">HANGAR</text></g>' +
-      '<g class="pin target"><circle cx="640" cy="405" r="7"/><text x="656" y="420">GIZA</text></g>' +
-      '<g class="craft"><path d="M14 0L-10 8-4 0-10-8Z"/></g>' +
-      '</svg><p class="subtitle" role="status"></p><button type="button" class="skip">Skip the flight</button></div>');
-    const craft = screen.querySelector('.craft'), line = screen.querySelector('.flight.live'), sub = screen.querySelector('.subtitle');
-    const svg = screen.querySelector('svg');
-    if (portraitLayout()) svg.setAttribute('viewBox', '430 40 360 430');
-    const arrive = () => { cancelAnimationFrame(frame); g.crossed = true; save(); sectorIntro(); };
-    let frame = 0, start = 0;
-    const length = line.getTotalLength(), duration = 20000;
-    const step = now => {
-      if (!screen.contains(line)) return;
-      start = start || now;
-      const p = clamp((now - start) / duration, 0, 1);
-      const real = line.getPointAtLength(p * length), ahead = line.getPointAtLength(Math.min(length, p * length + 2));
-      const back = line.getPointAtLength(Math.max(0, p * length - 2));
-      const angle = Math.atan2(ahead.y - back.y, ahead.x - back.x) * 180 / Math.PI;
-      craft.setAttribute('transform', 'translate(' + real.x + ' ' + real.y + ') rotate(' + angle + ')');
-      line.style.strokeDashoffset = 1 - p;
-      if (p < 1) frame = requestAnimationFrame(step);
-    };
-    frame = requestAnimationFrame(step);
-    window.sfx('travel');
-    D.crossing.forEach(c => later(() => {
-      sub.innerHTML = '<b>' + c.who + ' (ON INTERCOM)</b>' + c.text;
-      window.sound.say(c.voice);
-    }, c.at * 1000));
-    later(arrive, duration + 1500);
-    screen.querySelector('.skip').onclick = arrive;
-  }
-
-  function sectorIntro() {
-    card({
-      bg: img('airstrip'), tag: 'Egypt · Sector 1 of 3', title: 'The Giza Approach', stats: false,
-      text: 'The coast comes up brown and flat. Between you and the plateau: the Corridor, four ways across the delta, and one Gate.',
-      lines: [['BOGDAN', 'Nobody knows we are here. Let\'s keep it that way as long as we can.']],
-      list: [{ label: 'Open the sector map', primary: true, run: map }]
-    });
+    show('world', null, '');
+    flying = window.flight(screen, D.crossing, () => { flying = null; g.crossed = true; save(); map(); });
   }
 
   /* ---------- sector map ---------- */
@@ -231,53 +191,99 @@
   const jumpFree = () => has('recycler') && (g.jumps + 1) % 3 === 0;
   const known = id => g.visited[id] || g.reveal || (owns('shard') && neighbours(g.node).includes(id));
 
+  const ICONS = {
+    menu: 'M4 6h16M4 12h16M4 18h11', fuel: 'M12 2C10 6 5 10 5 14a7 7 0 0 0 14 0c0-4-5-8-7-12z M8 14q0 3 3 4',
+    crew: 'M5 21v-2a6 5 0 0 1 12 0v2M15 7a4 4 0 1 0-8 0 4 4 0 0 0 8 0M18 4q5 3 0 6m0 4q4 1 3 6', parts: 'M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M8 5l9 5',
+    morale: 'M3 12l9-6 9 6M3 18l9-6 9 6', relic: 'M12 1l7 11-7 11-7-11zM12 6v12M2 7v10M22 7v10', ship: 'M12 2L2 20l10-5 10 5zM12 2v13M9 18l3 4 3-4',
+    battle: 'M3 3l4 1 12 13-2 2L4 7zM14 20l6-6m-3 4 4 3M14 8l4-4 3-1-1 4-4 4M4 14l6 6m-3-3-4 4', trade: 'M3 9l2-5h14l2 5q-2 5-6 1-3 4-6 0-4 4-6-1zM5 12v8h14v-8M9 20v-5h6v5',
+    rescue: 'M9 3h6v6h6v6h-6v6H9v-6H3V9h6z', salvage: 'M3 19L8 9l4 7 3-14 6 17zM4 21h16', boss: 'M2 5l6 5 4-8 4 8 6-5-4 13H6zM7 21h10M12 11v3',
+    check: 'M4 12l5 5L20 6', gate: 'M4 21V8l8-5 8 5v13M9 21v-7h6v7', talk: 'M4 4h16v12H11l-5 4v-4H4zM8 10h.5m3.5 0h.5m3.5 0h.5',
+    radio: 'M12 10v11M9 21h6M12 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M8 12q-3-3.500 0-7m8 0q3 3.500 0 7M5 15q-5-6.500 0-13m14 0q5 6.500 0 13',
+    log: 'M4 4h14a2 2 0 0 1 2 2v15H6a2 2 0 0 1-2-2zM4 19q0-2 2-2h14M8 8h8M8 12h5', layers: 'M2 8l10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5',
+    info: 'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 12v5m0-10v1'
+  };
+  const icon = k => '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[k] + '"/></svg>';
+  const NODEICON = { m01: 'gate', gate: 'boss', a1: 'relic', a2: 'battle', a3: 'salvage', a4: 'radio', b1: 'trade', b2: 'rescue', b3: 'crew', b4: 'rescue', c1: 'battle', c2: 'battle', c3: 'trade', c4: 'battle', d1: 'relic', d2: 'radio', d3: 'relic', d4: 'relic' };
+
   function map() {
-    if (!g) return title();
-    if (g.over) return title();
+    if (!g || g.over) return title();
     save();
-    const tall = drawnTall = portraitLayout();
+    const tall = portraitLayout();
+    drawnTall = tall;
     const pos = id => {
       const [x, y] = D.layout[id];
-      return tall ? [14 + y * 24, 93 - x * 14.4] : [6 + x * 14.6, 15 + y * 23.4];
+      return tall ? [11 + y * 26, 100 - (x - 1) * 20] : [(x - 1) * 20, 6 + y * 29.3];
     };
-    const near = neighbours(g.node);
+    const near = neighbours(g.node), open = !!g.done.m01;
     const lines = D.edges.map(([a, b]) => {
       const [x1, y1] = pos(a), [x2, y2] = pos(b);
-      const cls = (a === g.node || b === g.node) ? 'open' : (g.visited[a] && g.visited[b]) ? 'flown' : '';
+      const cls = open && (a === g.node || b === g.node) ? 'active' : (g.visited[a] && g.visited[b]) ? 'flown' : '';
       return '<line class="' + cls + '" x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '"/>';
     }).join('');
     const nodes = Object.keys(D.layout).map(id => {
-      const n = D.nodes[id], [x, y] = pos(id), here = id === g.node;
-      const cls = ['node', n.type, here ? 'here' : '', near.includes(id) ? 'near' : '', g.done[id] ? 'done' : '', hunted(id) ? 'hunted' : ''].join(' ');
-      const label = id === 'm01' ? 'Mission 01' : n.name;
-      return '<button type="button" class="' + cls + '" data-node="' + id + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(n.name + (here ? ', you are here' : '') + (hunted(id) ? ', hunters here' : '')) + '"><i>' + (here ? '' : hunted(id) ? '!' : g.done[id] ? '✓' : '') + '</i><span>' + label + '</span></button>';
+      const n = D.nodes[id], [x, y] = pos(id), here = id === g.node, avail = open && near.includes(id);
+      const cls = ['node', n.type, here ? 'here' : '', avail ? 'avail' : '', g.done[id] ? 'done' : '', hunted(id) ? 'hunted' : ''].join(' ');
+      const mark = here ? (g.done[id] ? 'ship' : NODEICON[id]) : hunted(id) ? 'battle' : g.done[id] ? 'check' : NODEICON[id];
+      return '<button type="button" class="' + cls + '" data-node="' + id + '" style="left:' + x + '%;top:' + y + '%" aria-label="' +
+        esc(n.name + (here ? ', you are here' : '') + (hunted(id) ? ', hunters here' : '')) + '"><i>' + icon(mark) + '</i><span>' + n.name + '</span></button>';
     }).join('');
-    const routeNames = tall ? '' : Object.values(D.routes).map((name, i) =>
-      '<span class="route" style="left:35.2%;top:' + (6.5 + i * 23.4) + '%">' + name + '</span>').join('');
-    const status = !g.alarm ? 'Radio quiet. Nobody is hunting you.' :
-      g.hunters < 1 ? 'Alarm raised. The hunters are leaving the coast.' : 'Hunters are behind you. Places marked ! are theirs.';
-    show('map', img('saltflats'), '<section class="sector">' +
-      '<header><div><p class="tag">Egypt · Sector 1</p><h2>The Giza Approach</h2></div>' + hud() + '</header>' +
-      '<div class="plot"><svg viewBox="0 0 100 100" preserveAspectRatio="none">' + lines + '</svg>' + routeNames + nodes + '</div>' +
-      '<p class="legend"><span class="fight">Combat</span><span class="trader">Trader</span><span class="artifact">Buried</span><span class="event">Unknown</span></p>' +
-      '<p class="status ' + (g.alarm ? 'alarm' : '') + '">' + status + ' Jumps to the Gate: ' + jumpsToGate() + '.</p>' +
-      '<nav><button type="button" data-do="here">' + (D.nodes[g.node].shop && g.done[g.node] ? 'Trade here' : 'Look around') + '</button>' +
-      '<button type="button" data-do="patch"' + (g.parts < 1 || g.hull >= MAXHULL ? ' disabled' : '') + '>Patch hull <small>1 part · +3</small></button>' +
-      (owns('tablet') && !g.tabletUsed && g.alarm ? '<button type="button" data-do="storm">Call the storm</button>' : '') +
-      '<button type="button" data-do="kit">Ship and finds</button><button type="button" data-do="menu">Menu</button></nav></section>');
+    const stat = (key, label, value, warn) => '<span class="' + (warn ? 'warn' : '') + '" title="' + label + '">' + icon(key) + '<em>' + label + '</em><b>' + value + '</b></span>';
+    const hint = !open ? 'Open the entry point' : g.node === 'gate' ? 'Break through the Gate' :
+      'Choose a stop <span>·</span> ' + (jumpFree() ? 'No fuel cost' : g.fuel > 0 ? 'Fuel -1' : 'Reserve burn, hull -6') + ' <span>·</span> Gate in ' + jumpsToGate();
+    const alarm = !g.alarm ? 'Radio quiet' : g.hunters < 1 ? 'Radio alarm: the hunters are leaving the coast' : 'Radio alarm: the hunters are behind you';
+    const tool = (key, glyph, label, used) => '<button type="button" class="outline" data-do="' + key + '"' + (used ? ' disabled' : '') + '>' + icon(glyph) + '<span>' + label + '</span></button>';
+    show('map', img('saqqara'), '<section class="map">' +
+      '<div class="mapHead"><div class="titlerow"><button type="button" class="round" data-do="menu" aria-label="Menu">' + icon('menu') + '</button>' +
+      '<div><p class="eyebrow">Egypt · Sector 01 / 03</p><h2>Giza Approach</h2></div></div>' +
+      '<div class="stats">' + stat('fuel', 'Fuel', g.fuel, g.fuel < 2) + stat('parts', 'Parts', g.parts) + stat('crew', 'Crew', g.crew) +
+      stat('morale', 'Morale', g.morale, g.morale < 2) + stat('relic', 'Finds', g.artifacts.length) + '</div></div>' +
+      '<div class="plot"><svg class="paths" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">' + lines + '</svg>' + nodes + '</div>' +
+      '<div class="mapHint"><p>' + hint + '</p><small class="' + (g.alarm ? 'alarm' : '') + '">' + alarm + '</small></div>' +
+      '<div class="mapFooter"><div class="shipStrip"><img src="' + D.ship.art + '" alt=""><div><div class="between"><h3>Freight Cruiser</h3><small>' + g.hull + ' / ' + MAXHULL + '</small></div>' +
+      '<div class="hpbar"><i style="width:' + (g.hull / MAXHULL * 100) + '%;background:' + (g.hull <= 10 ? 'var(--red)' : 'var(--b)') + '"></i></div></div></div>' +
+      '<div class="navItems">' + tool('mira', 'talk', 'Mira') + tool('signal', 'radio', 'Signal', g.scanned) + tool('log', 'log', 'Log') + tool('kit', 'layers', 'Ship') + '</div></div></section>');
     screen.querySelectorAll('[data-node]').forEach(b => b.onclick = () => inspect(b.dataset.node));
     screen.querySelectorAll('[data-do]').forEach(b => b.onclick = () => {
+      if (busy) return;
       window.sfx('tap');
-      const what = b.dataset.do;
-      if (what === 'menu') return menu();
-      if (what === 'kit') return kit();
-      if (what === 'here') return lookAround();
-      if (what === 'patch' && g.parts > 0 && g.hull < MAXHULL) {
-        g.parts--; g.hull = Math.min(MAXHULL, g.hull + 3); save(); map(); say('Hull patched.');
-      }
-      if (what === 'storm') {
-        g.tabletUsed = true; g.hunters = Math.max(0, g.hunters - 3); g.cleared = {}; save(); map(); window.sfx('thunder'); say('A wall of sand rises behind you. The hunters lose your trail.');
-      }
+      ({ menu, kit, mira, log: journal, signal: scan })[b.dataset.do]();
+    });
+  }
+
+  function mira() {
+    const line = !g.done.m01 ? 'That is their checkpoint. Whatever we do here, do it once.' :
+      g.hull <= 10 ? 'She will not take much more. Find somewhere to patch her up.' :
+      g.fuel <= 1 ? 'We are nearly dry. Do not turn back for anything.' :
+      g.hunters >= 1 ? 'They are on our old track. Forward is the only direction I like.' :
+      ['The disc is under the plateau. All four roads end at the same wall.', 'He keeps looking south. I have stopped asking him why.', 'You fly, I read. So far that is working.'][g.talked++ % 3];
+    save();
+    sheet('Mira', '<p class="quote">' + line + '</p>');
+  }
+  function journal() {
+    sheet('Log', '<ol class="log">' + g.log.slice().reverse().map(x => '<li>' + x + '</li>').join('') + '</ol>');
+  }
+  function scan() {
+    if (g.scanned) return;
+    screen.hidden = true;
+    dish.hidden = false;
+    app.dataset.page = 'puzzle';
+    puzzle = window.signalPuzzle(dish, {
+      chapter: 1, seed: (g.seed % 9973) + 11, easy: g.easy, bg: img('dish'), motion: true, label: 'Bridge scanner',
+      reward: 'parts +3 · fuel +1',
+      winText: 'A cache marker answers under the static. Two minutes on the winch and it is aboard.',
+      loseText: 'The signal folds into noise.'
+    }, r => {
+      puzzle?.destroy();
+      puzzle = null;
+      dish.innerHTML = '';
+      dish.hidden = true;
+      screen.hidden = false;
+      app.dataset.page = 'map';
+      if (r.aborted) return;
+      g.scanned = true;
+      if (r.won) { g.parts += 3; g.fuel++; g.log.push('Bridge scanner: found a cache. Parts +3, fuel +1.'); }
+      else g.log.push('Bridge scanner: lost the signal.');
+      map();
     });
   }
 
@@ -295,7 +301,7 @@
     const n = D.nodes[g.node];
     if (!g.done[g.node]) return encounter(g.node);
     if (n.shop) return trader(g.node);
-    say(g.node === 'start' ? n.text : 'Nothing more to do at ' + n.name + '.');
+    say('Nothing more to do at ' + n.name + '.');
   }
   function menu() {
     sheet('Menu', '<p class="dim">The expedition is saved automatically.</p>', [
@@ -308,22 +314,30 @@
   function kit() {
     const row = x => '<li><b>' + x.name + '</b> ' + x.info + '</li>';
     const mods = g.modules.map(m => row(D.modules[m])).join(''), arts = g.artifacts.map(a => row(D.artifacts[a])).join('');
-    sheet('Ship and finds', '<p>' + D.ship.name + '</p><h3>Modules</h3><ul>' + (mods || '<li class="dim">None fitted.</li>') +
-      '</ul><h3>Artifacts</h3><ul>' + (arts || '<li class="dim">Nothing recovered.</li>') + '</ul>' + (g.water ? '<p>Clean water aboard. A market would buy it.</p>' : ''));
+    const list = [
+      { label: 'Patch the hull (+3)', hint: '1 part', disabled: g.parts < 1 || g.hull >= MAXHULL, run: () => { g.parts--; g.hull = Math.min(MAXHULL, g.hull + 3); save(); map(); kit(); } }
+    ];
+    if (owns('tablet') && !g.tabletUsed && g.alarm) list.push({ label: 'Call the storm', hint: 'Blinds the hunters, once', run: () => {
+      g.tabletUsed = true; g.hunters = Math.max(0, g.hunters - 3); g.cleared = {}; save(); map(); window.sfx('thunder'); say('A wall of sand rises behind you. The hunters lose your trail.');
+    } });
+    if (D.nodes[g.node].shop && g.done[g.node]) list.push({ label: 'Trade here', run: () => trader(g.node) });
+    list.push({ label: 'Close', primary: true, run: closeSheet });
+    sheet('Ship', '<p>' + D.ship.name + ' · hull ' + g.hull + ' / ' + MAXHULL + ' · parts ' + g.parts + '</p><h3>Modules</h3><ul>' + (mods || '<li class="dim">None fitted.</li>') +
+      '</ul><h3>Artifacts</h3><ul>' + (arts || '<li class="dim">Nothing recovered.</li>') + '</ul>' + (g.water ? '<p>Clean water aboard. A trader would buy it.</p>' : ''), list);
   }
 
   function inspect(id) {
     window.sfx('page');
     const n = D.nodes[id];
     if (id === g.node) return lookAround();
-    const near = neighbours(g.node).includes(id);
-    const kinds = { start: 'Home', mission: 'Mission', fight: 'Combat likely', trader: 'Trader', artifact: 'Something buried', event: 'Unknown business', boss: 'Commander' };
+    const near = !!g.done.m01 && neighbours(g.node).includes(id);
+    const kinds = { mission: 'Sector entry', fight: 'Combat likely', trader: 'Trader', artifact: 'Something buried', event: 'Unknown business', boss: 'Commander' };
     const route = /^[a-d]\d/.test(id) ? D.routes[id[0].toUpperCase()] + ' · ' : '';
     let body = '<p class="tag">' + route + kinds[n.type] + '</p>';
     body += '<p>' + (known(id) || n.type === 'mission' || n.type === 'boss' ? n.text : 'Too far to make out. Land to learn more.') + '</p>';
     if (known(id) && !g.done[id] && n.choices?.length) body += '<ul>' + n.choices.map(c => '<li>' + c.label + (owns('shard') && c.gain ? ' <span class="dim">(' + describe(c.gain) + (c.risk ? ', ' + Math.round(c.risk.p * 100) + '% trouble' : '') + ')</span>' : '') + '</li>').join('') + '</ul>';
     if (hunted(id)) body += '<p class="danger">Hunters hold this place. Expect ' + gauntletSize(id) + ' fights in a row, with no repairs between them.</p>';
-    if (!near) return sheet(n.name, body + '<p class="dim">Out of range. Fly there one stop at a time.</p>');
+    if (!near) return sheet(n.name, body + '<p class="dim">' + (g.done.m01 ? 'Out of range. Fly there one stop at a time.' : 'Get through the entry point first.') + '</p>');
     const free = jumpFree();
     const cost = free ? 'No fuel cost' : g.fuel > 0 ? 'Fuel -1' : 'No fuel: burn the reserve, hull -6';
     sheet(n.name, body, [
@@ -334,7 +348,7 @@
   }
 
   function travel(id) {
-    if (busy || !neighbours(g.node).includes(id)) return;
+    if (busy || !g.done.m01 || !neighbours(g.node).includes(id)) return;
     closeSheet();
     const free = jumpFree();
     if (!free) {
@@ -440,7 +454,7 @@
     // the Corridor must never be a dead end
     if (list.every(x => x.disabled)) list.push({ label: 'Back off and try later', run: () => { g.pending = null; map(); } });
     window.sfx(id === 'gate' ? 'guardian' : 'page');
-    card({ bg: img(n.img), tag: id === 'gate' ? 'Commander' : id === 'm01' ? 'Mission' : D.routes[id[0].toUpperCase()], title: n.name, text: n.text, lines: n.lines, list });
+    card({ bg: img(n.img), tag: id === 'gate' ? 'Commander' : id === 'm01' ? 'Sector entry · The Corridor' : D.routes[id[0].toUpperCase()], title: n.name, text: n.text, lines: n.lines, list });
   }
 
   function choose(id, c) {
@@ -514,6 +528,7 @@
   function finish(id, c, text, gain) {
     const notes = apply(gain);
     const radio = complete(id, c, gain);
+    g.log.push(D.nodes[id].name + ': ' + c.label + '.');
     save();
     if (id === 'gate') return victory(text);
     const summary = [describe(gain), ...notes].filter(Boolean).join(' · ');

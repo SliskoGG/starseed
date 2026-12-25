@@ -14,7 +14,7 @@ Standard Freight Cruiser: Hull 30, Fuel 6, Parts 5. Courier, Escort and Survey u
 
 ## Map
 
-Start → Mission 01 (The Corridor) → four routes of four stops → the Giza Gate (Captain Rashid). Neighbouring routes are linked after the second and third stop. Movement is allowed both ways. A straight run is six jumps.
+Entry Point (The Corridor checkpoint) → four routes of four stops → the Giza Gate (Captain Rashid). Neighbouring routes are linked after the second and third stop. Movement is allowed both ways. A straight run is five jumps from the Entry Point. The hangar is not a stop on this map: the crossing flight ends at the Entry Point and burns one drum, and the routes stay locked until it is resolved. The sector map uses the interface of the first prototype (title, supply bar, round stations, ship strip with Mira, Signal, Log and Ship). Signal is one scanner puzzle per sector (parts +3, fuel +1).
 
 | Route | Stops |
 | --- | --- |
@@ -25,7 +25,7 @@ Start → Mission 01 (The Corridor) → four routes of four stops → the Giza G
 
 ## Radio alarm and hunters
 
-- Nothing hunts the ship until Mission 01 is finished. Finishing it raises the alarm.
+- Nothing hunts the ship until the Entry Point is resolved. Finishing it raises the alarm.
 - After that, every new stop that makes noise moves the hunters one column forward. Traders and quiet choices do not.
 - The hunters stay at least one column behind the last noisy stop. Flying back into their ground means two or three fights in a row with no repairs.
 

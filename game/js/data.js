@@ -42,12 +42,8 @@
   const routes = { A: 'The Dead Coast', B: 'The Dry River', C: 'Desert Road', D: 'Buried Road' };
 
   const nodes = {
-    start: {
-      name: 'The Hangar', type: 'start', img: 'hangar',
-      text: 'The doors stand open behind you. Across the water, out of sight, Egypt.'
-    },
     m01: {
-      name: 'Mission 01 - The Corridor', type: 'mission', img: 'checkpoint', quiet: true,
+      name: 'Entry Point', type: 'mission', img: 'checkpoint', quiet: true,
       text: 'The causeway emerges through the dust. Two gun batteries sit above it. To the west, the dry irrigation channel. The radio crackles.',
       lines: [['GUARD', 'Unregistered freighter. Heave to and pay the toll.'], ['BOGDAN', 'Channel or toll. Either way, after this they know our engine.']],
       choices: [
@@ -205,8 +201,8 @@
   };
 
   // layout: x = column, y = route row
-  const layout = { start: [0, 1.5], m01: [1, 1.5], gate: [6, 1.5] };
-  const edges = [['start', 'm01']];
+  const layout = { m01: [1, 1.5], gate: [6, 1.5] };
+  const edges = [];
   'abcd'.split('').forEach((r, i) => {
     for (let k = 1; k <= 4; k++) layout[r + k] = [k + 1, i];
     edges.push(['m01', r + '1'], [r + '1', r + '2'], [r + '2', r + '3'], [r + '3', r + '4'], [r + '4', 'gate']);
