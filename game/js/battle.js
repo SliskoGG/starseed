@@ -276,9 +276,9 @@ function encounter(o,fx=()=>{}){
  }
  return Object.assign(S,{order,tick,cell,canPulse,locked})
 }
-function paintVessel(ctx, side, chapter, boss, time, hpFraction, shieldFraction, damageFlash, ship='Vidra') {
+function paintVessel(ctx, side, chapter, boss, time, hpFraction, shieldFraction, damageFlash, ship='Cruiser') {
   const end = side && chapter===4 && boss;
-  const zora=!side && ship==='Zora', sokol=!side && ship==='Soko';
+  const zora=!side && ship==='Courier', sokol=!side && ship==='Escort';
   const t = Number(time)||0, hp=Math.max(0,hpFraction), tau=Math.PI*2;
   const bright = end?'#ffe3a1':side?'#ff915a':'#79efff', hot=end?'#ffba38':side?'#fa471a':'#16a6da';
   const rim = end?'#ffcf7a':side?'#bd6d50':'#8db2bb';

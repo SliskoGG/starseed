@@ -246,8 +246,8 @@
       const label = id === 'm01' ? 'Mission 01' : n.name;
       return '<button type="button" class="' + cls + '" data-node="' + id + '" style="left:' + x + '%;top:' + y + '%" aria-label="' + esc(n.name + (here ? ', you are here' : '') + (hunted(id) ? ', hunters here' : '')) + '"><i>' + (here ? '' : hunted(id) ? '!' : g.done[id] ? '✓' : '') + '</i><span>' + label + '</span></button>';
     }).join('');
-    const routeNames = Object.values(D.routes).map((name, i) =>
-      '<span class="route" style="' + (tall ? 'left:' + (14 + i * 24) + '%;top:93%' : 'left:35.2%;top:' + (6.5 + i * 23.4) + '%') + '">' + name + '</span>').join('');
+    const routeNames = tall ? '' : Object.values(D.routes).map((name, i) =>
+      '<span class="route" style="left:35.2%;top:' + (6.5 + i * 23.4) + '%">' + name + '</span>').join('');
     const status = !g.alarm ? 'Radio quiet. Nobody is hunting you.' :
       g.hunters < 1 ? 'Alarm raised. The hunters are leaving the coast.' : 'Hunters are behind you. Places marked ! are theirs.';
     show('map', img('saltflats'), '<section class="sector">' +
@@ -301,7 +301,8 @@
     if (id === g.node) return lookAround();
     const near = neighbours(g.node).includes(id);
     const kinds = { start: 'Home', mission: 'Mission', fight: 'Combat likely', trader: 'Trader', artifact: 'Something buried', event: 'Unknown business', boss: 'Commander' };
-    let body = '<p class="tag">' + kinds[n.type] + '</p>';
+    const route = /^[a-d]\d/.test(id) ? D.routes[id[0].toUpperCase()] + ' · ' : '';
+    let body = '<p class="tag">' + route + kinds[n.type] + '</p>';
     body += '<p>' + (known(id) || n.type === 'mission' || n.type === 'boss' ? n.text : 'Too far to make out. Land to learn more.') + '</p>';
     if (known(id) && !g.done[id] && n.choices?.length) body += '<ul>' + n.choices.map(c => '<li>' + c.label + '</li>').join('') + '</ul>';
     if (hunted(id)) body += '<p class="danger">Hunters hold this place. Expect ' + gauntletSize(id) + ' fights in a row, with no repairs between them.</p>';
@@ -544,7 +545,7 @@
     save();
     const scale = 100 / MAXHULL;
     battle = window.startBattle(field, {
-      chapter: f.level || 1, boss: !!f.boss, enemy: f.enemy, ship: 'Vidra',
+      chapter: f.level || 1, boss: !!f.boss, enemy: f.enemy, ship: 'Cruiser',
       hp: Math.max(1, Math.round(g.hull * scale)), maxHp: 100, hullScale: scale,
       attack: has('cannon') ? 2 : 0, armor: has('armor') ? 2 : 0, reactor: g.crew > 3 ? 1 : 0,
       crew: g.crew, morale: g.morale, seed: (g.seed + g.fights * 7919) >>> 0, easy: g.easy, perun: false,
