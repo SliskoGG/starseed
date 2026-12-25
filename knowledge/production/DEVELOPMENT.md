@@ -1,26 +1,26 @@
 # STARSEED · Browser demo development
 
-This guide describes the local multi-file demo. The GitHub `main` root tree has the same runtime filenames plus `knowledge/`; matching filenames do not prove identical contents. Paths below are relative to the directory containing `index.html`. In the local distribution that is `Starseed/Projekat`, while these notes live in the enclosing workspace's `knowledge/`.
+This guide describes the local multi-file demo. The GitHub `main` tree keeps scripts in `js/`, styles in `css/` and media in `assets/`, which the local copy may not yet do; matching filenames do not prove identical contents. Paths below are relative to the directory containing `index.html`. In the local distribution that is `Starseed/Projekat`, while these notes live in the enclosing workspace's `knowledge/`.
 
 ## Preview the right artifact
 
 From the demo root on Windows, run `py -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. Use `python` if the launcher is unavailable. Stop the server with Ctrl+C. No package installation or compilation is required for the multi-file version.
 
-Confirm the network panel shows separate requests for `game.js` and `world.js`. The standalone HTML export and the opening preview are separate artifacts. Do not assume a dialogue edit in one appears in another. Record the artifact and revision when reporting problems.
+Confirm the network panel shows separate requests for `js/game.js` and `js/world.js`. The standalone HTML export and the opening preview are separate artifacts. Do not assume a dialogue edit in one appears in another. Record the artifact and revision when reporting problems.
 
 Keep host and port stable when testing resume: browser storage belongs to an origin. A different port or switching between `localhost` and `127.0.0.1` can look like a lost save. Use a disposable browser profile for destructive tests, especially permanent defeat.
 
 ## Code map
 
-`index.html` provides the screen containers and loads classic scripts in dependency order. Preserve `world.js` → `sound.js` → `battle.js` → `signal.js` → `game.js`. Moving a declaration into a module changes its visibility to later scripts.
+`index.html` provides the screen containers and loads classic scripts in dependency order. Preserve `js/world.js` → `js/sound.js` → `js/battle.js` → `js/signal.js` → `js/game.js`. Moving a declaration into a module changes its visibility to later scripts.
 
-- `world.js`: authored content and ship definitions. Start here for regional encounters and story text. Check consumers in `game.js` for behavior that depends on array position rather than a property.
-- `sound.js`: audio implementation. `audioOn()` in `game.js` gates startup on preferences; `tuning()` applies music and effects levels. Test after a user gesture before diagnosing silence. Check music mode when leaving a battle or puzzle.
-- `battle.js`: `window.startBattle(field, options, callback)` owns the live tactical field. `fight()` in `game.js` supplies campaign state and handles the outcome. `practice()` is the simulator entry point. Check both callers when changing a combat option.
-- `signal.js`: `window.signalPuzzle` runs the scanner. A tile uses four direction bits; rotation wraps the high bit back to the low bit. Check reciprocal connections and side boundaries when changing path or hint logic. Fixed source and receiver are on opposite rails.
-- `game.js`: campaign controller, persistence, menu, guide, equipment, rewards, screen rendering and input dispatch. Trace a button from its action string through `act()` and `navAction()` to the state change. `page()` renders a screen; `sheet()`, `hide()` and `closeOver()` handle overlays and return behavior.
-- `style.css`, `voyage.css`, `mobile.css`: cascade in that order. Inspect the winning rule on the affected viewport. `verticalMap()` also changes layout in JavaScript; CSS alone does not determine route orientation.
-- `img/`, `img/small/`, `fonts/`: local resources. Check both full and thumbnail paths and preserve font licenses. `app.webmanifest` and icons describe installation metadata; their presence alone does not establish offline caching.
+- `js/world.js`: authored content and ship definitions. Start here for regional encounters and story text. Check consumers in `js/game.js` for behavior that depends on array position rather than a property.
+- `js/sound.js`: audio implementation. `audioOn()` in `js/game.js` gates startup on preferences; `tuning()` applies music and effects levels. Test after a user gesture before diagnosing silence. Check music mode when leaving a battle or puzzle.
+- `js/battle.js`: `window.startBattle(field, options, callback)` owns the live tactical field. `fight()` in `js/game.js` supplies campaign state and handles the outcome. `practice()` is the simulator entry point. Check both callers when changing a combat option.
+- `js/signal.js`: `window.signalPuzzle` runs the scanner. A tile uses four direction bits; rotation wraps the high bit back to the low bit. Check reciprocal connections and side boundaries when changing path or hint logic. Fixed source and receiver are on opposite rails.
+- `js/game.js`: campaign controller, persistence, menu, guide, equipment, rewards, screen rendering and input dispatch. Trace a button from its action string through `act()` and `navAction()` to the state change. `page()` renders a screen; `sheet()`, `hide()` and `closeOver()` handle overlays and return behavior.
+- `css/style.css`, `css/voyage.css`, `css/mobile.css`: cascade in that order. Inspect the winning rule on the affected viewport. `verticalMap()` also changes layout in JavaScript; CSS alone does not determine route orientation.
+- `assets/img/`, `assets/img/small/`, `assets/fonts/`: local resources. Check both full and thumbnail paths and preserve font licenses. `app.webmanifest` and `assets/icons/` describe installation metadata; their presence alone does not establish offline caching.
 
 ## Follow an expedition through the controller
 

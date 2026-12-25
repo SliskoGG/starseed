@@ -28,7 +28,7 @@ const path={
 const I=k=>'<svg class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="'+path[k]+'"/></svg>';
 const seal='<svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.35"><circle cx="26" cy="26" r="18"/><ellipse cx="26" cy="26" rx="25" ry="8" transform="rotate(-34 26 26)"/><path d="M26 2v48M14 26h24M26 13l3 10 8 3-8 2-3 11-3-11-8-2 8-3z" fill="currentColor"/><circle cx="38" cy="12.5" r="2" fill="currentColor"/></svg>';
 const titleArt='<svg viewBox="0 0 765 83" class="wordmark" fill="currentColor" role="img" aria-label="Starseed"><defs><path id="letterS" d="M82 2H21Q2 2 2 20v9q0 15 17 16l46 4q7 1 7 8v3q0 9-11 9H3v12h61q21 0 21-20v-9q0-15-18-16l-44-4q-8-1-8-8v-2q0-8 10-8h57Z"/><path id="letterE" d="M2 2h76v12H2zm0 33h67v12H15v22h63v12H2z"/></defs><use href="#letterS"/><path d="M99 2h84v12h-35v67h-14V14H99zM173 81 216 2h13l44 79h-16l-35-64-34 64z"/><path fill="#ffa462" d="m222 39 3.5 13 12 3-12 3-3.5 13-3.5-13-12-3 12-3z"/><path d="M286 2h59q23 0 23 22v7q0 18-19 21l24 29h-18l-24-29h-31v29h-14V40h57q11 0 11-10v-6q0-10-11-10h-57z"/><use href="#letterS" x="389"/><use href="#letterE" x="492"/><use href="#letterE" x="587"/><path d="M684 2h38q41 0 41 38v4q0 37-41 37h-38V35h14v34h23q28 0 28-26v-3q0-26-28-26h-37z"/></svg>';
-const clip=(v,a,b)=>Math.min(b,Math.max(a,v)),pad=n=>('0'+n).slice(-2),img=(s,i)=>'img/'+s+(i??'')+'.webp';
+const clip=(v,a,b)=>Math.min(b,Math.max(a,v)),pad=n=>('0'+n).slice(-2),img=(s,i)=>'assets/img/'+s+(i??'')+'.webp';
 const pocket=matchMedia('(max-width:980px)').matches;
 const poster=img(pocket?'small/cover':'cover');
 const thumb=(kind,i)=>img((pocket?'small/':'')+kind,i);

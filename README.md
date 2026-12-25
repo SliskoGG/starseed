@@ -10,3 +10,14 @@ Single-player narrative tactical roguelite set on a dying Earth in 2087.
 ## Documentation
 
 Start with [`knowledge/CONTEXT.md`](knowledge/CONTEXT.md). Design, story, characters and production notes live in folders under `knowledge/`.
+
+## Folders
+
+| Folder | What is in it |
+|---|---|
+| `js/` | The game's logic: story content, sound, battle, scanner puzzle |
+| `css/` | How the game looks: colours, fonts, layout, mobile view |
+| `assets/` | Pictures, fonts and app icons |
+| `knowledge/` | Design, story, character and production notes |
+
+`index.html` starts the game and must stay in the top folder, as must `app.webmanifest`.
