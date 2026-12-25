@@ -44,3 +44,7 @@ Explorer: softer fights, a lost fight can be retried. Captain: a lost ship ends 
 ## Open before public release
 
 The film's music in this repository is an original synthesized bed. Voices are ElevenLabs renders and most location art is AI generated; review licences and art before release.
+
+## Result screens
+
+Every job ends on a result screen that reads differently from the choice screen: gold for success, red when it cost something, blue-grey when the crew simply moved on. It lists gains, payments and losses. The backdrop comes from four pictures (`result_ramp`, `result_river`, `result_damaged`, `result_hull`) chosen by mood, never the same twice in a row.

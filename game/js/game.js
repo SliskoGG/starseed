@@ -561,14 +561,24 @@
     result(id, c, text, ledger(c, shown, battle), radio, notes, fled);
   }
 
+  const BACKDROPS = { won: ['result_ramp', 'result_river'], hurt: ['result_damaged', 'result_hull'], calm: ['result_river', 'result_ramp'] };
+
   function result(id, c, text, led, radio, notes, fled) {
     const mood = fled || battleHurt(led) ? 'hurt' : led.mood;
     const head = { won: 'Job done', hurt: fled ? 'Broke off' : 'It cost you', calm: 'Moved on' }[mood];
     const relief = /fall back|Bell hums/.test(radio);
+    // the backdrop follows the mood and never repeats twice running
+    const pool = BACKDROPS[mood];
+    let art = pool[g.log.length % pool.length];
+    if (art === g.lastArt) art = pool[(g.log.length + 1) % pool.length];
+    g.lastArt = art;
+    save();
     card({
-      bg: img(D.nodes[id].img), tag: head + ' · ' + D.nodes[id].name, title: c.label, text, stats: false,
+      bg: img(art), tag: head + ' · ' + D.nodes[id].name, title: c.label, text, stats: false,
       list: [{ label: 'Back to the map', primary: true, run: map }]
     });
+    app.dataset.page = 'result';
+    app.dataset.art = art;
     const box = screen.querySelector('.card');
     box.classList.add('outcome', mood);
     box.querySelector('.choices').insertAdjacentHTML('beforebegin', led.html +

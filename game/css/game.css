@@ -211,3 +211,7 @@ button small{color:var(--dim)}
 .radioline.relief{color:var(--blue)}
 .outcome .hud{margin:16px 0 0}
 .outcome .choices .choice{align-items:center;text-align:center;border-color:var(--mood)}
+#app[data-page=result] #scenery{background-position:70% center}
+#app[data-page=result] #scenery:after{background:linear-gradient(90deg,#040b10ee 0,#040b10c4 34%,#040b1033 62%,#040b1000)}
+@media (max-width:760px){#app[data-page=result] #scenery:after{background:linear-gradient(0deg,#040b10fa 40%,#06121a88 62%,#06121a11)}}
+@media (max-width:760px){#app[data-page=result][data-art=result_river] #scenery{background-position:28% center}}
