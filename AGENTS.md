@@ -19,3 +19,7 @@ Twenty eighty-seven.</p>
 
 - Do not write dialogue as `**Name:** line`.
 - When reformatting, keep the wording unchanged.
+
+## Chapter writing
+
+Before writing or changing story, events, choices or dialogue, read [the chapter writing rules](knowledge/production/CHAPTER_WRITING.md) and follow them.
